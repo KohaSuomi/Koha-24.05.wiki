@@ -48,13 +48,13 @@ This enhancement adds a new TICKET_RESOLUTION authorized value type. You may use
 
 This enhancement adds a new TICKET_STATUS authorized value type. You may use it to optionally add new statuses to the catalog concerns workflow.
 
-## Kuvailuvirheiden tiketille mahdollisuus lisätä käsittelijä
+### Kuvailuvirheiden tiketille mahdollisuus lisätä käsittelijä
 
 [35657](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35657) Add ability to assign tickets to librarians for catalog concerns
 
 This enhancement adds to the ability to assign tickets to librarians in the catalog concerns feature.
 
-## Kentän kopiointi ei kopioi auktorisoitua arvoa uuteen kenttään
+### Kentän kopiointi ei kopioi auktorisoitua arvoa uuteen kenttään
 
 [36156](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36156) Don’t duplicate selected value when a field or subfield linked to an authorized value is repeated
 
