@@ -59,3 +59,40 @@ This enhancement adds to the ability to assign tickets to librarians in the cata
 [36156](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36156) Don’t duplicate selected value when a field or subfield linked to an authorized value is repeated
 
 When a field or subfield is linked to a list of authorized values and repeated in the cataloging editor, the selected value was repeated in the copied field. This makes it so the copied field will be empty.
+
+## Lainaus ja palautus
+
+### Palautusilmoitusten merkitseminen automaattisesti ratkaistuksi
+
+[27753](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27753) Automate resolution of return claim when checking in an item
+
+This patch adds two new system preferences, ‘AutoClaimReturnStatusOnCheckin’ and ‘AutoClaimReturnStatusOnCheckout’, to allow automatic resolution of return claims on checkin and/or on checkout of the item claimed as returned. Both system preferences allow choosing between “Found in library” or “Returned by patron” as reasons for the resolution. The default value for both preferences is empty, meaning automatic resolution on checkin/checkout is turned off by default.
+
+### Siirto-sivulle mahdollisuus tulostaa kuljetuskuitti
+
+[31671](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31671) Add button to print transfer slips to the ‘Transfer items’ page
+
+    [33174](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33174) Have better indication when one is cancelling multiple holds on a record
+
+        This improves the confirmation message when multiple holds are cancelled to include the number of holds to be cancelled.
+
+    [33737](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33737) Add bookings to patron details
+
+        This enhancement exposes a patron’s bookings in their details page in the staff interface.
+
+    Sponsored by PTFS Europe and ByWater Solutions
+    [34668](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34668) Notify staff with a pop-up about waiting holds for a patron when checking out
+
+        This enhancement adds a new system preference, WaitingNotifyAtCheckout, that generates a pop-up in the circulation module alerting staff that the patron they are checking out items to also has holds waiting for them.
+
+    [35813](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35813) When placing a booking, we should feedback successful placements
+    [36074](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36074) Make materials specified note easier to customize, part 2
+    [36096](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36096) Add ability to select default sort and display length for tables on ‘Holds awaiting pickup’ page
+    [36120](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36120) Add pickup locations to bookings
+
+        This enhancement adds the requirement to pick a pickup location when placing a booking.
+
+    Sponsored by Cuyahoga County Public Library
+    [36373](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36373) Show existing bookings in datepicker
+
+        With this change it’s possible to see the dates an item is already booked for within the calendar widget when creating a new booking. The booked dates will show with a little blue dot.
