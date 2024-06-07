@@ -42,7 +42,7 @@ This enhancement adds a new TICKET_RESOLUTION authorized value type. You may use
 
 [35034](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35034) Add link to the bibliographic records when they are selected for merging
 
-## Kuvailuvirheille tiketin tilalle auktorisoituja arvoja
+### Kuvailuvirheille tiketin tilalle auktorisoituja arvoja
 
 [35628](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35628) Add optional statuses to catalog concerns
 
