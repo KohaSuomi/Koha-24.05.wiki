@@ -153,3 +153,50 @@ Meillä ei käytetä tätä, mutta mielenkiinnosta muistiin.
 [36559](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36559) Transport cost matrix update helpers
 
 With a lot of columns and rows the transport cost matrix got hard to edit. This patch makes it so that the header column and row are fixed and will always remain visible while editing.
+
+## Viestit
+
+### Mahdollisuus lähettää asiakkaalle viesti Tiedot-sivulta
+
+[29393](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29393) Ability to send emails from patron details page
+
+This new feature allows staff with appropriate permissions, send_messages_to_borrowers, to email patrons from the patron details pages.
+
+Notice templates can be defined, and used for defaults, using the new Patrons (custom message) module.
+
+### Ilmoitukset-välilehdelle näkyviin lähettäjä- ja vastaanottajatieto
+
+[18397](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18397) Add recipient/sender information to notices tab in staff interface
+
+This enhancement adds from, to and cc addresses to the ‘Delivery note’ column in the patron’s notices table, once the notice is sent.
+
+### Viesteihin ID
+
+[31627](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31627) Add ability to embed the letter ID in outgoing email notices
+
+This enhancement adds two new email headers to notices sent by Koha.
+
+X-Koha-Template-ID to contain the ID of the template used to generate the notice, and X-Koha-Message-ID to contain the ID of the specific message as defined by Koha.
+
+This allows staff to easily trace issues with message content back to their source. Headers are not displayed to end users by default, but are easily accessible to support staff.
+
+### Mahdollisuus säätää tulostettavien viestien ulkonäköä
+
+[33478](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33478) Customise the format of notices when they are printed
+
+Ei ehkä tarpeellinen?
+
+This implements a style field for each template to allow for advanced CSS customisations of printed notices and slips. There are links to insert selectors as helpers. Styles can be applied for an individual notice or all notices at once.
+
+### WELCOME-viestille fallback-viestityypiksi print
+
+[35279](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35279) Add fallback for WELCOME notice to allow ‘print’ when patrons are missing email address
+
+### Viestipohjia muutettu tukemaan Template Toolkitia
+
+[35925](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35925) Port default NEW_SUGGESTION, REJECTED, ACCEPTED, and ORDERED notices to Template Toolkit
+[36106](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36106) Port default PREDUE and DUE notices to Template Toolkit
+[36113](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36113) Port default RENEWAL notice to Template Toolkit syntax
+[36125](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36125) Port default HOLD_SLIP notice to Template Toolkit syntax
+[36126](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36126) Port default HOLD notice to Template Toolkit syntax
+[36608](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36608) Port default TO_PROCESS and AVAILABLE notices to Template Toolkit syntax
