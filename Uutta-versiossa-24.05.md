@@ -330,3 +330,81 @@ This new feature enables facets for Elasticsearch (and Open Search) to be manage
 You can add new facets when the search field options for ‘Facetable’ and ‘Searchable’ are set to “Yes”.
 
 [35138](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35138) Enable configuration of facets with Elasticsearch
+
+### Hakuindeksien lisäysmahdollisuus käyttöliittymän kautta
+
+[20388](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20388) Ability to add search fields from UI
+
+This enhancement for Elasticsearch (and Open Search) lets you add search fields using the staff interface (Administration > Catalog > Search engine configuration (Elasticsearch)). Previously, you needed to edit a YAML file on the server to change the search fields.
+
+### Tuki määritellä uudelleenindeksoitavat bibliot rebuild_elasticsearch.pl -skriptille
+
+ [35345](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35345) Pass custom SQL to rebuild_elasticsearch.pl to determine which records to index
+
+This adds a --where parameter to the rebuild_elasticsearch.pl script that allows to flexibly select the records for reindexing with SQL. Examples would be the authority type or ranges and lists of biblionumbers and authids.
+
+### Fasetin kytkeminen auktorisoituun arvoon
+
+[36396](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36396) Link facet with authorised value category
+
+This new feature adds the ability to link an Elasticsearch facet to an authorized value category in order to display a description instead of the code.
+An example could be a code for the resource type (book, e-journal, database, etc.) if this code is in a local MARC 9xx field.
+
+### Aktiivisille ja virheellisille isbn:lle yhteinen indeksi
+
+[36574](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36574) Canceled/invalid ISBN not indexed for MARC21
+
+This adds a new search index isbn-all to the default Elasticsearch search mappings that includes the valid, canceled and invalid ISBNs.
+
+## Kohan itsepalvelulainaus
+
+### Erälainaus
+
+[32256](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32256) Self checkout batch mode
+
+This new feature allows more than one item to be scanned and processed at once in Koha’s self-checkout module. This feature uses the existing BatchCheckouts and BatchCheckoutsValidCategories system preferences to determine if batch checkouts should be allowed.
+
+NOTE: The items in the batch are handled one-by-one, so if any item in the batch requires confirmation (for example, to be renewed or returned) or is impossible to check out, the process will stop at that item. Any items earlier in the list will be processed, but any items coming after in the list will be ignored.
+
+This feature depends on Bug 35138 – configuration of facets with Elasticsearch
+
+## Kausijulkaisut
+
+### Mahdollisuus ohittaa numeroita kun otetaan vastaan tupla (tai enempiä) numeroita
+
+[32392](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32392) Ability to skip forward serial issues when receiving double (or more) issue
+
+This adds a new button to the serial collection page that allows to create a new issue while skipping several issues in between. The skipped issues will not be created. This can help when multiple issues need to be combined into one.
+
+### Numerointikaavaan tuki julkaisupäivälle
+
+[35646](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35646) Allow using the publication date parts for serial numbering
+
+This adds some new placeholders to be used within the numbering pattern of a subscription: {Year}, {Day}, {DayName}, {Month}, {MonthName}. They will be automatically replaced with the corresponding value derived from the publication date of the issue when its received.
+
+## Virkailijaliittymä
+
+### Käyttäjäoikeuksien kopioiminen käyttäjältä toiselle
+
+[30623](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30623) Copy permissions from one user to another
+
+This enhancement makes it a lot easier to create staff users with similar or identical permission profiles by allowing it to copy the permission settings from one user to another.
+
+### Niteiden nouto REST APIn kautta tietueen perustiedot-näytöllä
+
+[33568](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33568) Use the REST API to display items on the biblio detail view
+
+This enhancement completely rewrites the display of the items table on the bibliographic record detail view.The filtering, ordering and pagination of this table are now done using the REST API endpoint which will fix performance issues for records with many items.
+
+### Asiakashaut modaaliin popparin sijaan
+
+[35329](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35329) Move patron searches to a modal
+
+The patron searches that formerly used a pop-up windows have been moved into a modal. Examples: patron search for routing lists, manager search for suggestions, guarantor search.
+
+### Lähetettävät kuljetukset -raportti piiloon, jos Kiertokokoelma-toiminto on epäaktivoitu
+
+[35389](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35389) Hide ‘Transfers to send’ on circulation home page when stock rotation is disabled
+
+Currently, Transfers to send (on circulation) is only relevant when you enable StockRotation. To lower confusion, we hide the option if you did not enable that sytem preference.
+
