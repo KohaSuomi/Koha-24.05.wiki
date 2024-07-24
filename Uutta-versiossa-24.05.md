@@ -408,3 +408,43 @@ The patron searches that formerly used a pop-up windows have been moved into a m
 
 Currently, Transfers to send (on circulation) is only relevant when you enable StockRotation. To lower confusion, we hide the option if you did not enable that sytem preference.
 
+### Nidetilat erillisille riveille
+
+[35707](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35707) Item statuses in the holdings table on biblio details should appear one per line
+
+This fixes the display of item status column in the staff interface holdings table for a record. If there is more than one status to display, they are now displayed on separate lines, instead of running together as one continuous line.
+
+### Takaisin ylös -nappula
+
+[35810](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35810) Add back to top button to the staff interface
+
+This adds a ‘back to the top’ button to the staff interface, similar to the one in the OPAC, that appears in the bottom right corner when scrolling down on pages.
+
+Tämä näkyy meillä vasemmalla alhaalla, kun mennään ihan sivun loppuun.
+
+### Kortti kadonnut -rajoitusilmoituksen kohdalle muokkaa-nappi
+
+[36440](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36440) Add edit buttons for patron flags in attention box
+
+### Käyttäjä-valikkoon mahdollisuus vaihtaa kirjasto
+
+[36582](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36582) Add option to set library, desk, and register from user menu
+
+## Ylläpito
+
+### Tietuelähteet
+
+[35919](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35919) Add record sources CRUD
+
+This development creates a new entity in Koha, the record sources.
+
+They will be used to define policies for records based on their source.
+
+## Työkalut
+
+### Muutoslokille tallentuu muutos JSON-muodossa diffinä
+
+[25159](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25159) Action logs should be stored in JSON (and as a diff of the change)
+
+This is the first step to improve and standardize the way we log information in the action log tables. In order to achieve this a new column diff is added to the action_logs table. This is used to store a diff of the changes to an object in JSON syntax.
+
