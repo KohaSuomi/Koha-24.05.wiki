@@ -200,3 +200,48 @@ This implements a style field for each template to allow for advanced CSS custom
 [36125](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36125) Port default HOLD_SLIP notice to Template Toolkit syntax
 [36126](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36126) Port default HOLD notice to Template Toolkit syntax
 [36608](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36608) Port default TO_PROCESS and AVAILABLE notices to Template Toolkit syntax
+
+## Asiakkaat
+
+### Muutokset rajoituksiin lokittumaan
+
+This adds logging of adding, updating and lifting of patron restrictions. It’s controlled by the BorrowersLog system preference.
+
+[25996](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25996) Changes to restrictions should be logged
+
+### Takaajan tietojen kopioituminen taattavalle, kun takaaja lisätään olemassaolevalle asiakkaalle
+
+[26597](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26597) Transfer information from guarantor when adding a guarantor to an existing patron
+
+### Rajoitustyyppi näkyviin
+
+This patch allows the display of patron restriction types and expiry dates directly in the checkout area and in the patron details as well as in the OPAC when patron restriction types are in use and also uses a newline for each restriction. Previously only the comment was displayed.
+
+[31097](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31097) Patron restriction types should display in staff interface and OPAC
+
+### Asiakasmääre mahdollista määrittää päivämääräksi
+
+This makes it possible to add patron attribute fields as dates. The field will then display as any other date field including the calendar widget.
+
+[32610](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32610) Add ability to specify patron attribute as a date
+
+### Päivämäärien syöttöön lisää syöttömuotoja
+
+This makes entering dates directly into the date field a bit more flexible by allowing to omit the delimiters (‘/’ or ‘-‘, or ‘.’) for the set date format.
+
+[33703](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33703) Entering dates should be more flexible accepting different entry formats
+
+### Tekstiviesti numeroon -kenttä pois näkyvistä, jos numeroa ei ole
+
+Tiedot-sivulla piilotetaan Tekstiviesti numeroon -otsikko, jos asiakkaalla ei ole kyseisessä kentässä numeroa.
+
+[35356](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35356) SMS number field shows on moremember.pl even when null
+
+## Liitännäiset
+
+### Uusi liitännäistyyppi
+
+This adds a new type of administrative plugin that supplements the existing tool and report plugins. When installed, an entry for this plugin will be shown on the administration module start page.
+
+[36206](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36206) Administrative plugins
+
