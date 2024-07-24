@@ -245,3 +245,34 @@ This adds a new type of administrative plugin that supplements the existing tool
 
 [36206](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36206) Administrative plugins
 
+## REST API
+
+### Mahdollisuus yhdistää tietueita APIn kautta
+
+A new endpoint of REST API /biblios to merge two bibliographic records. You need to pass parameters with a JSON file.
+Complete endpoint: /api/v1/biblios//merge
+Parametes of json file:
+
+* biblio_id_to_merge (mandatory)
+* rules (optional)
+* framework_to_use (optional)
+* datarecord (optional)
+* More info in the Swagger/OpenAPI specification of the API
+
+[33036](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33036) Add route to merge bibliographic records
+
+## Raportit
+
+### HTML:n poisto, kun raportti ladataan CSV-muotoisena
+
+When choosing the CSV option of downloading a report from the reports module, any HTML used for creating links etc. will automatically be removed from the exported file.
+
+[5920](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=5920) Remove HTML from downloaded reports in CSV format
+
+### Usean vaihtoehdon valintamahdollisuus IN-funktiossa
+
+This enhancement adds the ability for report runtime parameters to allow selecting multiple options from the list of authorized values.
+
+Usage: WHERE branchcode IN <<Select branches|branches:in>>
+
+[35746](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35746) Multiple selections for parameters used in the IN function
