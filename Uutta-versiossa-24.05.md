@@ -276,3 +276,57 @@ This enhancement adds the ability for report runtime parameters to allow selecti
 Usage: WHERE branchcode IN <<Select branches|branches:in>>
 
 [35746](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35746) Multiple selections for parameters used in the IN function
+
+### Ajonaikaiseen parametriin tuki :all-vaihtoehdolle
+
+This patch adds radio checkboxes to the runtime parameter modal menu used in creating SQL reports to allow the runtime parameter to use multiple values (“… in the following list of values”) or to allow choosing all values (“… in all the values”).
+Now when you use the modal menu for inserting a runtime parameter while creating an SQL report you can simply click on the radio button for “single parameter only”, “include option for all” or “allow multiple selections” after choosing the runtime parameter you want to add.
+
+[35856](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35856) Runtime parameter modal should provide option of “:all”
+
+### Raportin report_id tiedostonimeen, kun tuloksia ladataan
+
+[36555](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36555) Add report_id to file name when exporting report results
+
+## Tiedonhaku
+
+### Nidenumero eli itemnumber mukaan csv-tiedostoon nidehaussa
+
+[26654](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26654) Add item number column to item search results and CSV export
+
+### Mahdollisuus estää hakutuloksen ohjaaminen tietueeseen, kun tuloksia on yksi
+
+This enhancement to catalog searching enables choosing what happens for a single search result (for both the OPAC and staff interface): redirect to the record details page (the current behavour), or show only one result.
+
+New system preference RedirectToSoleResult is used to manage this (enabled by default to match Koha’s current behaviour).
+
+[35728](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35728) Add option to NOT redirect to result when search returns only one record
+
+### Nidehakuun uusi sarake viimisimmälle lainauspäivälle
+
+[36499](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36499) Add last checkout date column to the item search results
+
+### Nidehakuun parannettu useamman vaihtoehdon valintaa valikosta
+
+This patch modifies all multi-select fields in the item search to use the jQuery select2 framework. Previously selecting multiple values in the item search fields was unintuitive as you had to hold down Ctrl while clicking the next value. In libraries with a high amount of values (e.g. a library with hundreds of different branches or itemtypes), selecting multiple values from the long list was extra difficult and time consuming. Using select2 allows for fast selection of multiple values, better display of the selected values and even allows you to start typing the specific value you are looking for in order to find it much faster than previously possible.
+
+[36545](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36545) Use select2 to improve multi-select in item search
+
+### Tuki koordinaateilla haulle
+
+This lays the groundwork for geographical searching using Elasticsearch 7+. This includes:
+
+New search types for Elasticsearch search mappings to store latitude and longitude values and index them (using values from 034$s and 034$t).
+Extending the QueryBuilder to allow for building advanced Elasticsearch queries (for example, geo_distance) that cannot be represented in a simple string query.
+
+To use this new feature now in the OPAC, install and enable the HKS3GeoSearch plugin (https://github.com/HKS3/HKS3GeoSearch).
+
+[31652](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31652) Add geo-search
+
+### Fasetit konfiguroitavaksi käyttöliittymän kautta
+
+This new feature enables facets for Elasticsearch (and Open Search) to be managed from the search engine configuration page. Prior to this, the facet fields were hard-coded in the codebase.
+
+You can add new facets when the search field options for ‘Facetable’ and ‘Searchable’ are set to “Yes”.
+
+[35138](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35138) Enable configuration of facets with Elasticsearch
