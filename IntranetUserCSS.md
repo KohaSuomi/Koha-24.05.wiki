@@ -162,6 +162,20 @@ body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { displa
 #guarantees_finesandcharges-tab { display: none; }
 ```
 
+```
+/* Piilota taattavien maksut Tiedot-sivun Taattavat-osiosta */
+#pat_moremember li.guarantees-fines { display: none; }
+```
+
+Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kaikille asiakkaille reklamaatiot-välilehdehti. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
+```
+/* Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta*/
+a#return-claims-tab { display:none; }
+```
+
+## Maksut
+
+### Suositeltavat
 
 
 
