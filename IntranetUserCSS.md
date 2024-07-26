@@ -173,6 +173,13 @@ Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kai
 a#return-claims-tab { display:none; }
 ```
 
+Uusi versioon 24.05. Liittyy [tikettiin #1330](https://github.com/KohaSuomi/Koha/issues/1330).
+```
+/* Piilota Lajittelu 1/2 -laatikot Takaajan haku -modaalissa. */
+body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(4),
+body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(5) { display: none; }
+```
+
 ## Maksut
 
 ### Suositeltavat
@@ -222,6 +229,35 @@ Uusi versioon 24.05
 ```
 /* Piilota Poista-välilehden linkki Maksu-sivulta kun maksetaan valittuja maksuja. */
 body#pat_paycollect ul.nav-pills { display: none;}
+```
+
+## Lainaus ja palautus
+
+### Suositeltavat
+
+Suositeltava, parantaa suorituskykyä. (Voi myös testata [LoadCheckoutsTableDelay-järjestelmäasetusta](https://github.com/KohaSuomi/Koha-23x/wiki/Uutta-23.x%E2%80%90versiossa#n%C3%A4yt%C3%A4-aina-lainat-reaaliaikaisesti--valintaan-mahdollisuus-lis%C3%A4t%C3%A4-viive))
+```
+/* Piilota Näytä aina lainat reaaliaikaisesti / Always show checkouts immediately -täppä. Piilottaa sekä lainaus- että tiedot-näytöltä. */
+body#circ_circulation.circ input#issues-table-load-immediately { display: none; }
+body#circ_circulation.circ label[for="issues-table-load-immediately"] { display: none; }
+body#pat_moremember.pat input#issues-table-load-immediately { display: none; }
+body#pat_moremember.pat label[for="issues-table-load-immediately"] { display: none; }
+```
+
+```
+/* Piilota Uusinta-nappi Lainaus ja palautus -näkymässä */
+body#circ_circulation-home a[href="/cgi-bin/koha/circ/renew.pl"] {
+display: none;
+}
+```
+
+
+```
+/* Piilota Palautukset-sivulla palautusasetukset - varmista, ettei piilota muita vastaavia asetussäätöjä. */
+body#circ_returns.circ i.fa-solid.fa-sliders { display: none; }
+body#circ_returns.circ div#forgive-overdue-fines.circ-setting { display: none; }
+body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
+body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none; }
 ```
 
 
