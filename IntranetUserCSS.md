@@ -97,6 +97,75 @@ Salasana vanhenee -kenttä näkyy asiakkaan muokkauksessa vain superlibrarian-oi
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
 ```
 
+```
+/* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
+body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
+```
+
+```
+/* Noutomuistutuksen piilotus asiakkaan muokkauksesta */
+body#pat_memberentrygen #memberentry_messaging_prefs table tbody tr:last-child { display:none; }
+```
+
+```
+/* Piilota asiakkaan ikä tiedot-näytöllä */
+body#pat_moremember.pat span.age_years { display: none; }
+```
+
+```
+/* Asiakkaan viestiasetukset, ennakkoilmoituksen viive-vaihtoehdoista arvot 0 ja 8-30 piiloon */
+body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value='9'], [value='10'],
+ [value='11'], [value='12'], [value='13'], [value='14'], [value='15'], [value='16'], [value='17'], [value='18'], [value='19'], [value='20'],
+ [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
+```
+
+```
+/* Piilota asiakastietojen Muita toimintoja -valikosta Päivitä lapsi aikuiseksi */ 
+body#pat_moremember.pat a#updatechild { display: none; }
+```
+
+```
+/* Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista */
+div#add_message_form #message_type option[value='B'] { display:none; }
+```
+
+Uusi versioon 24.05
+```
+/* Piilota Sähköposti-vaihtoehto Viestin lisäys-popupista */
+div#add_message_form #message_type option[value='E'] { display:none; }
+```
+
+```
+/* Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa */
+body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
+```
+
+```
+/* Varaustunnisteen ja sotuavaimen kenttien korkeus yhdeksi riviksi. Tarkista, että attribuuttien arvot vastaavat oman kimpan arvoja. */
+#patron_attr_3 { height: 2em; }
+#patron_attr_2 { height: 2em; }
+```
+
+```
+/* Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta. Voi olla tarpeen, jos kaikki määreet on siirretty toiseen kohtaan lomakkeella. Huomioi, että jotkin määreet saatetaan näyttää vain tietyillä asiakastyypeillä, jolloin piilotusta ei voi tehdä. */
+body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
+```
+
+```
+/* Piilota Perheen lainat -välilehti */
+#relatives-issues-tab { display: none; }
+```
+
+```
+/* Piilota Taattavien maksut -välilehti asiakkaan Tiedot-välilehdellä. */
+#guarantees_finesandcharges-tab { display: none; }
+```
+
+
+
+
+
 ## Ei enää tarpeen
 
 Tämä siirretty osaksi Sotu-siilon liitännäistä.
