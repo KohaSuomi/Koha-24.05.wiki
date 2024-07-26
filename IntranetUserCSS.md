@@ -177,7 +177,52 @@ a#return-claims-tab { display:none; }
 
 ### Suositeltavat
 
+```
+/* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
+li.manualcredit { display: none; }
+body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
+  display: none;}
+```
 
+Muuttunut versioon 24.05
+```
+/* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
+body#pat_borraccount button.discount-action { display: none; }
+body#pat_borraccount button.cancel-action { display: none; }
+body#pat_borraccount button.refund-action { display: none; }
+body#pat_borraccount button.void-action { display: none; }
+```
+
+### Vapaaehtoiset
+
+Maksutyyppien näkyvyyttä voi muokata myös Ylläpidossa Maksutyypit-osiossa. Jos maksutyypiltä ottaa pois rastin Voidaan lisätä maksu käsin? -kohdasta, niin se katoaa Lisää maksu -välilehdeltä.
+```
+/* Piilota maksutyyppejä asiakkaan lisää maksu -toiminnosta. Muuta tarpeen mukaan muiksi maksutyypeiksi. */
+body#pat_maninvoice.pat option[value='NEW_CARD'] { display:none; }
+body#pat_maninvoice.pat option[value='LOST'] { display:none; }
+```
+
+```
+/* Maksun tietojen tulostus-napin piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount a.btn.btn-default.btn-xs.invoice-print-action { display: none; }
+```
+
+```
+/* Maksutapahtuman tai maksun poiston kuitin tulostuksen piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount a.btn.btn-default.btn-xs.receipt-print-action { display: none; }
+```
+
+Muuttunut versioon 24.05
+```
+/* Maksa-napin piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount button.btn.btn-default.btn-xs.pay-action { display: none; }
+```
+
+Uusi versioon 24.05
+```
+/* Piilota Poista-välilehden linkki Maksu-sivulta kun maksetaan valittuja maksuja. */
+body#pat_paycollect ul.nav-pills { display: none;}
+```
 
 
 ## Ei enää tarpeen
