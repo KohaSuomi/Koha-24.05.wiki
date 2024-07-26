@@ -260,6 +260,43 @@ body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
 body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none; }
 ```
 
+```
+/* Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen HoldsAutoFill ei ole päällä. */
+body#circ_returns.circ.modal-open ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ.modal-open ul li:nth-child(5) { display: none; }  /* Kuljetettava muualle, sähköpostiosoite piiloon */
+body#circ_returns.circ.modal-open li.patronaddress1 { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open li.patroncity { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open a#boremail { display: none; } /* Varaus palautuskirjastossa, sähköpostiosoite piiloon */
+```
+
+```
+/* Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä on automaattinen varauksen kiinni jääminen HoldsAutoFill */ 
+body#circ_returns.circ div.dialog.message.hold-auto-filled ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ li.patronaddress1 { display: none; } 
+body#circ_returns.circ li.patroncity { display: none; } 
+body#circ_returns.circ a#boremail { display: none; }
+```
+
+
+```
+/* Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi. Käytössä on varausten automaattinen kiinni jääminen. */
+body#circ_returns.circ.modal-open button.btn.btn-default { display: none; } 
+body#circ_returns.circ.modal-open button.btn.btn-default.deny.cancel-hold { display: none; } 
+body#circ_returns.circ.modal-open button.btn.btn-default.approve { display: initial; }
+body#circ_returns.circ.modal-open button.btn.btn-default.print { display: initial; }
+body#circ_returns.circ.modal-open button.btn.btn-default.deny { display: initial; }
+body#circ_returns.circ.modal-open button.btn.btn-default.submit.openWin { display: initial; }
+```
+
+Jos käytössä on nidepaketit, kannattaa edelliseen rimpsuun lisätä vielä loppuun tämä, jotta nidepaketin palautuksessa näkyvät Vahvista palautus ja Merkkaa puuttuvat niteet kadonneiksi -napit.
+```
+body#circ_returns.circ.modal-open div#bundle-needsconfirmation-modal.modal.fade.audio-alert-action.block.in button.btn.btn-default { display: initial; } /* Tuo näkyville nidepaketin palautuksessa Vahvista palautus ja merkkaa puuttuvat niteet kadonneiksi -nappi. Se piilottuu ensimmäisen rimpsun vuoksi */
+```
+
+Jos niteen kuljetuksen vahvistuspopparista puuttuu yllä olevien rimpsujen vuoksi OK- ja Tulosta kuitti -napit, saa ne näkyville tällä:
+```
+body#circ_returns.circ.modal-open div#item-transfer-modal.modal.fade.audio-alert-action.noblock.in button.btn.btn-default { display: initial; } /* Tuo näkyville Ok- ja Tulosta kuitti -napit kun nide pitää kuljettaa palautuksessa. Se piilottuu ensimmäisen rimpsun vuoksi */
+```
 
 ## Ei enää tarpeen
 
