@@ -92,7 +92,10 @@ body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 body#pat_moremember.pat li#patron-checkprev { display: none; }
 ```
 
-
+Salasana vanhenee -kenttä näkyy asiakkaan muokkauksessa vain superlibrarian-oikeuksilla, joten sen piilottaminen ei ole normikäyttäjien kannalta tarpeen. Kenttä noudattaa triggerillä asiakkaan vanhenemispäivää, joten kentän sisällön muuttaminen on turhaa sen palautuessa aina tallennettaessa vastaamaan tilin vanhenemispäivää. Kentän näkymisestä ei kuitenkaan ole haittaa, joten sen voi halutessaan piilottaa.
+```
+/* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
+```
 
 ## Ei enää tarpeen
 
@@ -108,3 +111,7 @@ body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556
 Ei tarpeen enää, piilota Tarkista osoite -valinta BorrowerUnwantedFields-asetuksella, koska siitä ei saa tulla lainauskieltoa.
 /* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
 #pat_memberentrygen #memberentry_account_flags { display:none; }
+
+Salasana vanhenee -kenttä näkyy vain superlibrarian-oikeuksilla, joten sen piilottaminen ei ole normikäyttäjien kannalta tarpeen.
+/* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
+body#pat_memberentrygen.pat fieldset#memberentry_userid.rows { display: none; }
