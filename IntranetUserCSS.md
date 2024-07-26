@@ -52,6 +52,47 @@ form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
 }
 ```
 
+Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126). Jos on käytössä sitten muita sarakkeita (esim. suomi.fi), niin muuta sulkeissa olevaa lukua sen mukaan. Yo. piilottaa 5. sarakkeen.
+```
+/* Piilota Kooste-sarake Kohan viestiasetustaulusta Tiedot-sivulla ja asiakkaan muokkauksessa. */
+fieldset#memberentry_messaging_prefs th:nth-child(5),
+fieldset#memberentry_messaging_prefs td:nth-child(5),
+div#patron-messaging-prefs th:nth-child(5),
+div#patron-messaging-prefs td:nth-child(5) {
+  display:none;
+}
+```
+
+### Vapaaehtoiset
+
+```
+/* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
+#patron-privacyguarantor + li { display: none; }
+#patron-privacyguarantor { display: none; }
+```
+
+Muuttunut (täydennetty) versioon 24.05
+```
+/* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+body#pat_pay.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+body#pat_notices.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+body#pat_statistics.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+```
+
+```
+/* Piilota Tarkasta edelliset lainat -kohta Kirjastonhallinta-osiosta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
+body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
+```
+
+```
+/* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */
+body#pat_moremember.pat li#patron-checkprev { display: none; }
+```
+
+
 
 ## Ei enää tarpeen
 
