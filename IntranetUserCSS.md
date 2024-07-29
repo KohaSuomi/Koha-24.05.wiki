@@ -298,9 +298,56 @@ Jos niteen kuljetuksen vahvistuspopparista puuttuu yllä olevien rimpsujen vuoks
 body#circ_returns.circ.modal-open div#item-transfer-modal.modal.fade.audio-alert-action.noblock.in button.btn.btn-default { display: initial; } /* Tuo näkyville Ok- ja Tulosta kuitti -napit kun nide pitää kuljettaa palautuksessa. Se piilottuu ensimmäisen rimpsun vuoksi */
 ```
 
+### Vapaaehtoiset
+
+Tämä tulostaa nykyään oikean asiaakkaan tiedoilla ja oikealla viimeisellä noutopäivällä olevan infokuitin. Eli sen asiakkaan, jolle varaus on noudettavissa.
+```
+/* Piilota Älä lainaa ja tulosta kuitti -nappula, jos yritetään lainata noudettava varaus toiselle asiakkaalle kuin varaajalle */
+body#circ_circulation.circ button.print { display: none; }
+```
+
+```
+/* Säädä Laskutettu-merkintä palautuksessa huomautuksessa isommaksi */
+p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
+```
+
+Jos Palauta-sarake on piilossa, kannattaa myös Palauta valitut niteet -nappula piilottaa
+```
+/* Piilota Palauta valitut niteet -nappula asiakkaan lainat -taulussa */
+body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none; }
+body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
+```
+
+```
+/* Piilota Myöhässä -raportti Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/overdue.pl"] {
+display: none;
+}
+```
+
+```
+/* Piilota Myöhässä ja maksuja -raportti Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/branchoverdues.pl"] {
+display: none;
+}
+```
+
+Otsikko kannattaa piilottaa, jos asetukseen laittaa yllä olevat raporttien piilotukset.
+```
+/* Piilota Overdues/Myöhässä-otsikko Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { display: none; }
+```
+
+```
+/* Asiakaslistat välilehden piilotus Lainaus- ja Tiedot-välilehdillä. */
+a#pat_lists-tab { display:none; }
+```
+
+
 ## Ei enää tarpeen
 
 Tämä siirretty osaksi Sotu-siilon liitännäistä.
+
 /* Kirjoitussuojaa sotu-avain kenttä asiakkaan muokkauksessa. Vaihda patron_attr-kohtaan sopiva numero kimpan mukaan. */
 body#pat_memberentrygen.pat textarea#patron_attr_3 { pointer-events: none; }
 
@@ -310,9 +357,11 @@ body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556
 
 
 Ei tarpeen enää, piilota Tarkista osoite -valinta BorrowerUnwantedFields-asetuksella, koska siitä ei saa tulla lainauskieltoa.
+
 /* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
 #pat_memberentrygen #memberentry_account_flags { display:none; }
 
 Salasana vanhenee -kenttä näkyy vain superlibrarian-oikeuksilla, joten sen piilottaminen ei ole normikäyttäjien kannalta tarpeen.
+
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
 body#pat_memberentrygen.pat fieldset#memberentry_userid.rows { display: none; }
