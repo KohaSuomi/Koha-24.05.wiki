@@ -391,6 +391,42 @@ body#pat_member.pat select.searchfieldstype_filter option[value='sort1'] { displ
 body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { display:none; }
 ```
 
+## Tiedonhaku
+
+### Suositeltavat
+
+```
+/* Rivien otsikot boldilla perustiedot-näytöllä. Selkeyttää näkymää. */
+.results_summary .label { color: #333; font-weight: bold }
+body#catalog_detail.catalog h5.author { font-weight: bold }
+```
+
+### Vapaaehtoiset
+
+```
+/* Piilota perustiedot-näytöltä kentät 336-338 */
+body#catalog_detail #content_type.results_summary { display: none; }
+```
+
+```
+/* Piilota perustiedot-näytöltä Osakohteet ja Näytä osakohteet -kohta kuvailutietojen osiosta. */
+body#catalog_detail span.results_summary.analytics.analytic_monograph { display: none; }
+body#catalog_detail span.results_summary.analytics.analytic_undefined { display: none; }
+```
+
+```
+/* Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä */
+span.results_summary.actionnote { display: none; }
+```
+
+```
+/* Tarkan haun Lisärajaukset-laatikon piilotus. Jos tämän laittaa päälle, menettää valikoihin lisätyt hakuehdot */
+#catalog_advsearch #subtype { display:none; }
+```
+
+
+
+
 ## Ei enää tarpeen
 
 Tämä siirretty osaksi Sotu-siilon liitännäistä.
