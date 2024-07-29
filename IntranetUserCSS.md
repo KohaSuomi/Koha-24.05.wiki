@@ -343,6 +343,53 @@ body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { displa
 a#pat_lists-tab { display:none; }
 ```
 
+## Asiakashaku
+
+### Suositeltavat
+
+```
+/* Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi ja harvemmaksi */
+#pcard_members_search div.browse a,
+body#pat_member.pat div.browse a {
+  padding:0 0.35em;
+  font-size:larger;
+}
+```
+
+```
+/* Säädä Selaa sukunimen mukaan -kohdan kirjaimien taustaväri toiseksi, kun hiiri viedään kirjaimen kohdalle */
+#pcard_members_search .browse a:hover,
+#pat_member .browse a:hover {
+  background-color: #f3f4f4;
+}
+```
+
+
+```
+/* Piilota asiakashaun määrävalikosta "Kaikki"-vaihtoehto*/
+#memberresultst_length select option:last-child { display: none; }
+```
+
+```
+/* Piilota Asiakkaan pikalisäys -nappi */
+body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
+```
+
+### Vapaaehtoiset
+
+Muuttunut versioon 24.05
+```
+/* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
+body#pat_member.pat .searchfieldstype option[value='full_address'] { display:none; }
+body#pat_member.pat .searchfieldstype_filter option[value='full_address'] { display:none; }
+```
+
+Muuttunut versioon 24.05
+```
+/* Piilota asiakashausta valikosta Lajittelu-vaihtoehdot */
+body#pat_member.pat select.searchfieldstype_filter option[value='sort1'] { display:none; }
+body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { display:none; }
+```
 
 ## Ei enää tarpeen
 
