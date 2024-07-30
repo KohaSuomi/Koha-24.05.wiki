@@ -543,6 +543,18 @@ body#tools_tools-home.tools div.col-sm-6 li:nth-child(1) { display: none; }
 body#tools_tools-home.tools div.col-sm-6 li:nth-child(2) { display: none; }
 ```
 
+Levennetään kaikkia otsikkokenttiä, jotta kenttien nimet mahtuvat paremmin niille käytettävissä olevaan tilaan.
+```
+/* Levennä otsikkokenttiä */
+fieldset.rows label { width: 15rem; }
+```
+
+Tai vaihtoehtoisesti levennetään otsikkokenttiä vain asiakkaan muokkauksessa:
+```
+/* Levennä otsikkokenttiä asiakkaan muokkauksessa */
+body#pat_memberentrygen fieldset.rows label { width: 13rem; }
+```
+
 ### Vapaaehtoiset
 
 ```
