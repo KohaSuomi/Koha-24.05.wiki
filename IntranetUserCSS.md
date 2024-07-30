@@ -371,7 +371,7 @@ div#navmenulist a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 ```
 
 
-
+```
 /* Asiakaslistat välilehden piilotus Lainaus- ja Tiedot-välilehdillä. */
 a#pat_lists-tab { display:none; }
 ```
