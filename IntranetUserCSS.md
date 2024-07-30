@@ -343,6 +343,12 @@ body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { displa
 a#pat_lists-tab { display:none; }
 ```
 
+Uusi versioon 24.05
+```
+/* Piilota Bookings/Ennakkovaraukset -välilehti lainauksessa/tiedot-sivulla */
+ a#bookings-tab { display: none; }
+```
+
 ## Asiakashaku
 
 ### Suositeltavat
