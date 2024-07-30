@@ -3,6 +3,7 @@ Tähän wikiin on kerätty kaikki IntranetUserCSS-asetuksen CSS-rimpsut. Jos rim
 Pvm | Huomautus
 ---|---
 30.7.2024 | Kaikki version 23.xx IntranetUserCSS-wikin rimpsut käyty läpi ja testattu. Lisätty mukaan muutamia uusia.
+30.7.2024 | Käyty läpi myös IntranetUserCSS-kirjasto
 
 ## Asiakkaat
 
@@ -343,6 +344,34 @@ body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { displa
 ```
 
 ```
+/* Piilota Myöhässä-osio Lainaus ja palautus -sivuvalikosta, jos se on käytössä */
+body.circ div#navmenulist h5:nth-of-type(4),
+body.circ div#navmenulist a[href="/cgi-bin/koha/circ/overdue.pl"],
+body.circ div#navmenulist a[href="/cgi-bin/koha/circ/branchoverdues.pl"] { display: none; }
+```
+
+```
+/* Piilota Myöhässä-osio Lainaus ja palautus -sivuvalikosta */
+body.circ div#navmenulist h5:nth-of-type(4),
+body.circ div#navmenulist a[href="/cgi-bin/koha/circ/overdue.pl"],
+body.circ div#navmenulist a[href="/cgi-bin/koha/circ/branchoverdues.pl"] { display: none; }
+```
+
+```
+/* Piilota Varausjono-linkki Lainaus ja palautus -sivulla */
+a.circ-button[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] { display: none;}
+
+/* Piilota Varausjono-linkki Lainaus ja palautus -sivupalkista valikosta */
+div#navmenulist a[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] {display: none;}
+```
+
+```
+/* Uusinta-linkin piilotus Lainaus ja palautus -osion vasemman reunan valikosta */
+div#navmenulist a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
+```
+
+
+
 /* Asiakaslistat välilehden piilotus Lainaus- ja Tiedot-välilehdillä. */
 a#pat_lists-tab { display:none; }
 ```
@@ -468,6 +497,12 @@ body#catalog_detail.catalog img#custom-img { height: 90%; max-width: 180% }
 ```
 /* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
 body#catalog_results.catalog img { max-width: 200px; }
+```
+
+```
+/* Isoiksi kirjaimiksi MARC21-kenttien otsikot */
+body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfield  {
+        text-transform: uppercase; }
 ```
 
 ## Varaukset
