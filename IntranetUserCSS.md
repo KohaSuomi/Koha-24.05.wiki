@@ -1,4 +1,8 @@
+Tähän wikiin on kerätty kaikki IntranetUserCSS-asetuksen CSS-rimpsut. Jos rimpsuun on tullut muutoksia edelliseen versioon verrattuna, on se kerrottu rimpsun yläpuolella. Jos rimpsu on uusi, on sekin kerrottu sen yläpuolella.
 
+Pvm | Huomautus
+---|---
+30.7.2024 | Kaikki version 23.xx IntranetUserCSS-wikin rimpsut käyty läpi ja testattu. Lisätty mukaan muutamia uusia.
 
 ## Asiakkaat
 
