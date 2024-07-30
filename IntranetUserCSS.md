@@ -424,8 +424,83 @@ span.results_summary.actionnote { display: none; }
 #catalog_advsearch #subtype { display:none; }
 ```
 
+```
+/* Poista kansikuvasarakkeen tekstit hakutuloslistalta */
+body#catalog_results.catalog div.no-image {display: none;}
+body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
+```
 
+```
+/* Piilota Nidetyyppi-sarake korissa */
+#cart_basket th:nth-child(3),
+#cart_basket td:nth-child(3) { display: none; }
+```
 
+Tämä piilottaa Niteet-sivulta koko Piilota Sija jonossa -kohdan eli piiloon menee Jätä pois paikallistan varausten jonosta ja Ennakkovarattavissa -kohdat. Alla vaihtoehto.
+```
+/* Piilota Sija jonossa -kohta Niteet-sivulla */
+body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) { display: none; }
+```
+
+Tai jos haluaa piilottaa vain Ennakkovarattavissa-kohdan, niin voi käyttää tätä:
+```
+/* Piilota Ennakkovarattavissa -kohta Niteet-sivulla */
+body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) li:nth-child(2) { display: none; }
+```
+
+```
+/* Säädä perustiedot-näytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
+body#catalog_detail.catalog div#custom-coverimg.cover-image { height: 380px; width: 300px; }
+body#catalog_detail.catalog div#biblio-cover-slider.cover-slider.cover-slides { height: 380px; width: 300px; }
+body#catalog_detail.catalog img#custom-img { height: 90%; max-width: 180% }
+```
+
+```
+/* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
+body#catalog_results.catalog img { max-width: 200px; }
+```
+
+## Varaukset
+
+### Suositeltavat
+
+```
+/* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
+body#circ_request.catalog div.browse { display: none; }
+```
+
+```
+/* Säädetään sitä, kuinka leveä näytön pitää olla, että taulukoista piilotetaan siirtyminen sivulta toiselle sivunumeroiden perusteella esim. varaustenteko-sivulla. Eli piilotetaan numerolinkit. */
+@media only screen and (min-width: 1000px) {
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
+                .paginate_button,
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
+                .ellipsis {
+                    display: inline-block;
+                }
+}
+```
+
+```
+/* Piilota valintaruudut (1. sarake) monivarauksessa (request.pl). Tällä estetään rastien ottaminen pois, jolloin varaaminen ei onnistu. */
+#requesttitles th:first-child,
+#requesttitles td:first-child { display: none; }
+```
+
+### Vapaaehtoiset
+
+Ei enää niin tärkeä, koska varauksenteko sivu on muuttunut erilaiseksi ja noutokirjastoa ei enää voi valita sivun yläreunasta. Ei tästä toki haittaakaan ole.
+```
+/* Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus. */
+body#circ_request.catalog div#requestspecific_filter:after {
+  content: " Valitse noutokirjasto niteen kohdalta, jos teet nidevarauksen.";
+  color:red;
+}
+```
 
 ## Ei enää tarpeen
 
