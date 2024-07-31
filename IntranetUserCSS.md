@@ -6,6 +6,7 @@ Pvm | Huomautus
 30.7.2024 | Käyty läpi myös IntranetUserCSS-kirjasto.
 30.7.2024 | Lisätty Muita-osioon rimpsu, jolla saa kimpan logon kirjautumissivulle base64-muodossa.
 31.7.2024 | Lisätty Asiakastietojen suositeltaviin Piilota Poista myöhästymismaksut palautettaessa -täppä -rimpsut.
+31.7.2024 | Lisätty Varausten suositeltaviin Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi.
 
 ## Asiakastiedot
 
@@ -526,6 +527,13 @@ body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfi
 ```
 /* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
 body#circ_request.catalog div.browse { display: none; }
+```
+
+```
+/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
+body#circ_request.catalog label[for="always_show_holds"] { display:none; }
+body#circ_request.catalog input#always_show_holds { display:none; }
+body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
 ```
 
 ```
