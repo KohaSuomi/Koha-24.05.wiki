@@ -9,6 +9,8 @@ Pvm | Huomautus
 31.7.2024 | Lisätty Varausten suositeltaviin Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi.
 31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet.
 31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Noutomuistutuksen piilotus tiedot-sivulta.
+31.7.2024 | Lisätty Tiedonhaun vapaaehtoisiin Piilota inventaarionumero-sarake nidehaun tuloksissa.
+
 
 ## Asiakastiedot
 
@@ -490,6 +492,12 @@ span.results_summary.actionnote { display: none; }
 ```
 /* Tarkan haun Lisärajaukset-laatikon piilotus. Jos tämän laittaa päälle, menettää valikoihin lisätyt hakuehdot */
 #catalog_advsearch #subtype { display:none; }
+```
+
+```
+/* Piilota inventaarionumero-sarake nidehaun tuloksissa */
+body#catalog_itemsearch.catalog td:nth-child(13) { display: none; }
+body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 ```
 
 ```
