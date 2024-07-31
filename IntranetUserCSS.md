@@ -7,6 +7,7 @@ Pvm | Huomautus
 30.7.2024 | Lisätty Muita-osioon rimpsu, jolla saa kimpan logon kirjautumissivulle base64-muodossa.
 31.7.2024 | Lisätty Asiakastietojen suositeltaviin Piilota Poista myöhästymismaksut palautettaessa -täppä -rimpsut.
 31.7.2024 | Lisätty Varausten suositeltaviin Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi.
+31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet.
 
 ## Asiakastiedot
 
@@ -84,6 +85,12 @@ div#patron-messaging-prefs td:nth-child(5) {
 ```
 
 ### Vapaaehtoiset
+
+```
+/* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+```
 
 ```
 /* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
