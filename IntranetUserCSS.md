@@ -8,6 +8,7 @@ Pvm | Huomautus
 31.7.2024 | Lisätty Asiakastietojen suositeltaviin Piilota Poista myöhästymismaksut palautettaessa -täppä -rimpsut.
 31.7.2024 | Lisätty Varausten suositeltaviin Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi.
 31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet.
+31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Noutomuistutuksen piilotus tiedot-sivulta.
 
 ## Asiakastiedot
 
@@ -133,6 +134,12 @@ body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none;
 ```
 /* Noutomuistutuksen piilotus asiakkaan muokkauksesta */
 body#pat_memberentrygen #memberentry_messaging_prefs table tbody tr:last-child { display:none; }
+```
+
+
+```
+/* Noutomuistutuksen piilotus tiedot-sivulta */
+body#pat_moremember #patron-messaging-prefs table tbody tr:last-child { display:none; }
 ```
 
 ```
