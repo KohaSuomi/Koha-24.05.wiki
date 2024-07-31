@@ -5,8 +5,9 @@ Pvm | Huomautus
 30.7.2024 | Kaikki version 23.xx IntranetUserCSS-wikin rimpsut käyty läpi ja testattu. Lisätty mukaan muutamia uusia.
 30.7.2024 | Käyty läpi myös IntranetUserCSS-kirjasto.
 30.7.2024 | Lisätty Muita-osioon rimpsu, jolla saa kimpan logon kirjautumissivulle base64-muodossa.
+31.7.2024 | Lisätty Asiakastietojen suositeltaviin Piilota Poista myöhästymismaksut palautettaessa -täppä -rimpsut.
 
-## Asiakkaat
+## Asiakastiedot
 
 ### Suositeltavat
 
@@ -67,6 +68,18 @@ div#patron-messaging-prefs th:nth-child(5),
 div#patron-messaging-prefs td:nth-child(5) {
   display:none;
 }
+```
+
+```
+/* Asiakkaan tiedot -sivulla lainat-taulu */
+/* Piilota Poista myöhästymismaksut palautettaessa -täppä */
+#pat_moremember #issues-table label[for="exemptfine"] { display:none; }
+#pat_moremember #issues-table input#exemptfine { display:none; }
+
+/* Lainaus-sivulla Asiakkaan lainat-taulu */
+/* Piilota Poista myöhästymismaksut palautettaessa -täppä */
+#circ_circulation #issues-table label[for="exemptfine"] { display:none; }
+#circ_circulation #issues-table input#exemptfine { display:none; }
 ```
 
 ### Vapaaehtoiset
