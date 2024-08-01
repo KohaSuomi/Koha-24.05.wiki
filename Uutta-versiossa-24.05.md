@@ -452,9 +452,9 @@ Tämä näkyy meillä vasemmalla alhaalla, kun mennään ihan sivun loppuun.
 
 [35919](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35919) Add record sources CRUD
 
-This development creates a new entity in Koha, the record sources.
+Uusi ominaisuus, jolla tietueelle voi määrittää lähteen (esim. Melinda, Täti) ja voiko määritetyistä lähteistä tulleita tietueita muokata Kohan käyttöliittymässä. Tällä hetkellä tietueen lähteen voi asettaa vain REST-rajapinnan kautta biblio_metadata-tauluun record_source_id-sarakkeeseen. Tulossa on myös ominaisuus, jolla tietueen lähteen voi määrittää myös virkailijaliittymän kautta.
 
-They will be used to define policies for records based on their source.
+Tietuelähteille on Ylläpidossa oma osionsa, jossa ne voi määrittää. Tietuelähteelle määritetään tunnus ja voiko sieltä tulleita tietueita muokata.
 
 ## Työkalut
 
