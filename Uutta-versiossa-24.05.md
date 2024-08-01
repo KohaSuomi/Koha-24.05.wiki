@@ -90,6 +90,8 @@ This enhancement exposes a patron’s bookings in their details page in the staf
 
 Huom! Tämä toimii ainakin sandboxissa väärin. Ilmoitus tulee kaikille asiakkaille aina lainatessa, vaikka asiakkaalla ei olisi edes varausta.
 
+1.8.2024: Tähän on korjaus bugissa [37055](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37055), tällä hetkellä viety versioon 24.11.
+
 This enhancement adds a new system preference, WaitingNotifyAtCheckout, that generates a pop-up in the circulation module alerting staff that the patron they are checking out items to also has holds waiting for them.
 
 ### Noutoa odottavien varausten raportin taulukoille voi määrittää oletusjärjestämissarakkeen
