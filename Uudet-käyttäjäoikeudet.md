@@ -1,11 +1,23 @@
-manage_record_sources
+* manage_record_sources Manage record sources
 
-delete_all_items
+Antaa oikeuden muokata ylläpidossa Tietuelähteitä
 
-delete_shared_macros
+* delete_all_items Delete all items at once
 
-edit_locked_records
+Antaa oikeuden poistaa kaikki niteet kerralla.
 
-set_record_sources
+* delete_shared_macros Delete shared macros
 
-admin
+Antaa oikeuden poistaa jaettuja makroja Edistyneessä editorissa (Rancor) kuvailussa.
+
+* edit_locked_records Edit locked records
+
+Antaa oikeuden muokata lukittuja tietueita kuvailussa.
+
+* set_record_sources Set record source for records 
+
+Antaa oikeuden asettaa tietuelähteen tunnisteen tietueelle.
+
+* admin Use administrative plugins
+
+Antaa oikeuden käyttää ylläpitoliitännäisiä.
