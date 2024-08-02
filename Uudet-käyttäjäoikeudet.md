@@ -1,0 +1,6 @@
+manage_record_sources
+delete_all_items
+delete_shared_macros
+edit_locked_records
+set_record_sources
+admin
