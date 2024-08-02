@@ -22,7 +22,7 @@ Perutut tilausrivit pystyy jatkossa poistamaan avoimesta tilauskorista.
 
 [33393](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33393) Modify sentence above the order table in English 1-page order PDF
 
-Tämä lisää uuden 1PageOrderPDFText-järjestelmäasetuksen, jolla voi lisätä yksisivuiseen englantilaiseen pdf-tilaukseen tekstiä.
+Tämä lisää uuden 1PageOrderPDFText-järjestelmäasetuksen, jolla voi lisätä yksisivuiseen englantilaiseen pdf-tilaukseen kolme riviä omaa tekstiä.
 
 ## Kuvailu
 
@@ -30,23 +30,27 @@ Tämä lisää uuden 1PageOrderPDFText-järjestelmäasetuksen, jolla voi lisät�
 
 [31791](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31791) Add the ability to lock records to prevent modification through the Koha staff interface
 
-This feature adds a way to lock records from being manually edited, if their defined source is marked as such.
-
-The record source can only be set (so far) when adding records using the API (or a dedicated plugin using the new code). A future enhancement (bug 36372) will allow privileged users to set the record source manually, as well.
+Uusi toiminnallisuus, jolla pystytään estämään tietueiden muokkaus, kun ne tulevat määritetyistä tietuelähteistä. Tietuelähteen tunnuksen pystyy tällä hetkellä lisäämään tietueelle vain APIn kautta. Tulossa on myös joskus tulevaisuudessa ominaisuus, jolla tarpeellisella käyttäjäoikeudella olevat käyttäjät voivat määrittää tietuelähteen tietueelle manuaalisesti.
 
 ### Kuvailuvirheisin ratkaisutyypit
 
 [32435](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32435) Add resolution types to catalog concerns
 
-This enhancement adds a new TICKET_RESOLUTION authorized value type. You may use it to optionally add new resolution values to the catalog concerns workflow.
+Tämä lisää uuden TICKET_RESOLUTION -auktorisoidun arvon tyypin. Sitä voi käyttää tarvittaessa, kun kuvailutietojen virheilmoituksia ratkaisee.
 
 ### Ratkaistujen kuvailuvirheilmoitusten piilotusmahdollisuus
 
 [33494](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33494) Catalog concerns – Toggle ‘Hide resolved’ and ‘Show all’
 
+Kuvailuvirheiden ylläpitoon on lisätty mahdollisuus piilottaa ja tuoda esille ratkaistut virheilmoitukset.
+
 ### Linkki teokseen tietueiden yhdistelyssä
 
 [35034](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35034) Add link to the bibliographic records when they are selected for merging
+
+Kuvailutietojen yhdistelyyn on lisätty linkit yhdistämisen alla oleviin tietueisiin.
+
+![kuva](https://github.com/user-attachments/assets/60c37e29-ab36-48ae-9226-102a8ea1e2de)
 
 ### Kuvailuvirheille tiketin tilalle auktorisoituja arvoja
 
