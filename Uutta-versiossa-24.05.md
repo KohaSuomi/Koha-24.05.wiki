@@ -38,12 +38,6 @@ Uusi toiminnallisuus, jolla pystytään estämään tietueiden muokkaus, kun ne 
 
 Tämä lisää uuden TICKET_RESOLUTION -auktorisoidun arvon tyypin. Sitä voi käyttää tarvittaessa, kun kuvailutietojen virheilmoituksia ratkaisee.
 
-### Ratkaistujen kuvailuvirheilmoitusten piilotusmahdollisuus
-
-[33494](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33494) Catalog concerns – Toggle ‘Hide resolved’ and ‘Show all’
-
-Kuvailuvirheiden ylläpitoon on lisätty mahdollisuus piilottaa ja tuoda esille ratkaistut virheilmoitukset.
-
 ### Linkki teokseen tietueiden yhdistelyssä
 
 [35034](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35034) Add link to the bibliographic records when they are selected for merging
@@ -52,23 +46,41 @@ Kuvailutietojen yhdistelyyn on lisätty linkit yhdistämisen alla oleviin tietue
 
 ![kuva](https://github.com/user-attachments/assets/60c37e29-ab36-48ae-9226-102a8ea1e2de)
 
+### Ratkaistujen kuvailuvirheilmoitusten piilotusmahdollisuus
+
+[33494](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33494) Catalog concerns – Toggle ‘Hide resolved’ and ‘Show all’
+
+Kuvailuvirheiden ylläpitoon on lisätty mahdollisuus piilottaa ja tuoda esille ratkaistut virheilmoitukset.
+
+![kuva](https://github.com/user-attachments/assets/fc0bb9d7-a547-4f40-a30c-aa6465e4d273)
+
 ### Kuvailuvirheille tiketin tilalle auktorisoituja arvoja
 
 [35628](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35628) Add optional statuses to catalog concerns
 
-This enhancement adds a new TICKET_STATUS authorized value type. You may use it to optionally add new statuses to the catalog concerns workflow.
+Tämä ominaisuus lisää uuden TICKET_STATUS -auktorisoidun arvon tyypin. Sitä voi käyttää, kun kuvailuvirheiden ilmoituksia käsitellään.
 
 ### Kuvailuvirheiden tiketille mahdollisuus lisätä käsittelijä
 
 [35657](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35657) Add ability to assign tickets to librarians for catalog concerns
 
-This enhancement adds to the ability to assign tickets to librarians in the catalog concerns feature.
+Kuvailuvirheiden tiketeille on lisätty mahdollisuus lisätä tiketille käsittelijä.
+
+Käsittelijän lisääminen Tiedot-modaalissa:
+![kuva](https://github.com/user-attachments/assets/b11de6b9-b1c9-4ded-b292-2488fc3b15af)
+
+Käsittelijä näkyy Tila-sarakkeessa:
+![kuva](https://github.com/user-attachments/assets/107657a0-85ba-40ed-9171-d4bdbb79aa1e)
+
 
 ### Kentän kopiointi ei kopioi auktorisoitua arvoa uuteen kenttään
 
 [36156](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36156) Don’t duplicate selected value when a field or subfield linked to an authorized value is repeated
 
-When a field or subfield is linked to a list of authorized values and repeated in the cataloging editor, the selected value was repeated in the copied field. This makes it so the copied field will be empty.
+Aiemmin, jos osakenttään oli linkitetty auktorisoitu arvo ja kenttä sitten kopioitiin tietueen muokkauksessa, valittuna ollut auktorisoitu arvo kopioitui myös uuteen kenttään. Nyt auktorisoitu arvo ei enää kopioidu uuteen kenttään. Kopioitu kenttä on siis tyhjä.
+
+![kuva](https://github.com/user-attachments/assets/3ad5279e-d6da-42aa-a5db-63822ae1f462)
+
 
 ## Lainaus ja palautus
 
