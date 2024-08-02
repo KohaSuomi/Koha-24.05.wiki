@@ -157,16 +157,13 @@ Nidevarauksia voi jatkossa tehdä useamman kerralla valitsemalla haluamansa nite
 
 ![kuva](https://github.com/user-attachments/assets/64d1b1ac-b017-4129-8068-56755f8377cb)
 
-Allow borrowers to place multiple item-level holds on a record in the staff interface and OPAC.
-Item radio buttons are replaced with checkboxes.
-This feature is enabled/disabled via the system preference “DisplayMultiItemHolds”.
-
 ### Varauksia per nide -raportille oletusarvo varausten suhteelle
 
 [23208](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23208) Ability to set default ratio in holds ratio report
 
-This patch adds the new system preference ‘HoldRatioDefault’ to allow setting a different default value for the holds ratio report found in Circulation -> Holds -> Hold ratios.The default value for the new system preference is 3.
+Uudella ‘HoldRatioDefault’-järjestelmäasetuksella voi määrittää Varauksia per nide -raportille oletusarvon varausten suhteelle. Oletusarvo on lähtökohtaisesti 3, mutta sen voi muuttaa toiseksi.
 
+![kuva](https://github.com/user-attachments/assets/6d655c61-dd7e-4b8e-a96f-7707240a5650)
 
 ### Vahvistusviesteihin viestikohtaiset tunnisteet
 
