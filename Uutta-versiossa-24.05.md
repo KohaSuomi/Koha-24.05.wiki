@@ -141,9 +141,21 @@ With this change it’s possible to see the dates an item is already booked for 
 
 ## Varaukset
 
+### Varauksenteko-sivulle rakennemuutoksia
+
+[30579](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30579) When placing item level hold, some options that are not used are not disabled
+
+Seuraava vapaa nide / tietty nide / nideryhmä eriytetty omiksi osioiksi varauksenteko-sivulla ja selkiytetty sitä, minkä tyyppistä varausta ollaan tekemässä. Noutokirjasto valitaan aina siinä osiossa, minkä tyyppistä varausta ollaan tekemässä. Kerralla voi tehdä vain yhdentyyppisen varauksen.
+
+![kuva](https://github.com/user-attachments/assets/f4360a7a-d6dc-4d52-b8c9-97ae3af8703b)
+
 ### Useamman nidevarauksen tekeminen kerralla
 
 [15565](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=15565) Place multiple item-level holds at once for the same record
+
+Nidevarauksia voi jatkossa tehdä useamman kerralla valitsemalla haluamansa niteet. Ominaisuuden voi ottaa käyttöön järjestelmäasetuksella _DisplayMultiItemHolds_.
+
+![kuva](https://github.com/user-attachments/assets/64d1b1ac-b017-4129-8068-56755f8377cb)
 
 Allow borrowers to place multiple item-level holds on a record in the staff interface and OPAC.
 Item radio buttons are replaced with checkboxes.
@@ -155,17 +167,6 @@ This feature is enabled/disabled via the system preference “DisplayMultiItemHo
 
 This patch adds the new system preference ‘HoldRatioDefault’ to allow setting a different default value for the holds ratio report found in Circulation -> Holds -> Hold ratios.The default value for the new system preference is 3.
 
-### Varauksenteko-sivulle rakennemuutoksia
-
-Tietuetason/nidetason/nideryhmän varauksenteko eriytetty toisistaan selkeämmin.
-
-[30579](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30579) When placing item level hold, some options that are not used are not disabled
-
-This is part of improvements to placing holds from the record page in the staff interface.It improves the structure of the page to make it clear that the different type of holds (“Hold next available item”, “Hold next available item from an item group” (when enabled), and “Hold a specific item”) are mutually-exclusive options, including:
-Simplifying the hold details section at the start of the page
-Putting the information and options for each type of hold in their own selectable section of the page
-
-Note: additional improvements to the design were made in bugs 36864 and 36899.
 
 ### Vahvistusviesteihin viestikohtaiset tunnisteet
 
