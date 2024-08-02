@@ -88,11 +88,18 @@ Aiemmin, jos osakenttään oli linkitetty auktorisoitu arvo ja kenttä sitten ko
 
 [27753](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27753) Automate resolution of return claim when checking in an item
 
-This patch adds two new system preferences, ‘AutoClaimReturnStatusOnCheckin’ and ‘AutoClaimReturnStatusOnCheckout’, to allow automatic resolution of return claims on checkin and/or on checkout of the item claimed as returned. Both system preferences allow choosing between “Found in library” or “Returned by patron” as reasons for the resolution. The default value for both preferences is empty, meaning automatic resolution on checkin/checkout is turned off by default.
+Kohaan on lisätty kaksi uutta järjestelmäasetusta ‘AutoClaimReturnStatusOnCheckin’ ja ‘AutoClaimReturnStatusOnCheckout’, joilla voi määrittää palautusilmoituksen automaattisesti ratkaistuksi palautettaessa/lainattaessa. Kummatkin asetukset antavat valita "Löytyi kirjastosta" tai "Asiakas palautti" -vaihtoehtojen välillä ratkaisuksi. Oletuksena on tyhjä, eli ominaisuus on silloin pois käytöstä.
+
+Palautusilmoitukset käytössä ainakin Lumme-kirjastoissa.
+
 
 ### Siirto-sivulle mahdollisuus tulostaa kuljetuskuitti
 
 [31671](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31671) Add button to print transfer slips to the ‘Transfer items’ page
+
+Lainaus ja palautus -osiossa Siirto-toiminnossa on mahdollista tulostaa kuljetuskuitti niteille, jotka on juuri laitettu kuljetukseen toiseen kirjastoon.
+
+![kuva](https://github.com/user-attachments/assets/56058007-498b-4c81-a1d0-89490247c738)
 
 ### Selkeämpi ilmoitus useampaa varausta peruuttaessa
 
