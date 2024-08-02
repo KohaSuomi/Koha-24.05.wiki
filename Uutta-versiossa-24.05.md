@@ -4,19 +4,25 @@
 
 [10758](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=10758) Show bibliographic information of deleted records in acquisition baskets
 
-This makes the title of a deleted bibliographic record visible in the basket summary page. Please note that this will only work on records, where the biblionumber of the deleted record has been stored. – A feature that was introduced with Koha 23.05.
+
+![kuva](https://github.com/user-attachments/assets/5d07bf05-ba9f-4fda-8832-a15f77cc0afa)
+
+Tilauskorin yhteenvedossa näkyy jatkossa myös poistettujen tietueiden nimeke. Huomioi, että nimeke näkyy vain, jos poistetun tietueen biblionumber on tallennettu - ominaisuus on tullut Kohaan mukaan versiossa 23.05. Koha-Suomessa tämä tarkoittaa niitä tietueita, jotka on poistettu toukokuun 2024 päivityksen jälkeen.
+
 
 ### Peruttujen tilausrivien poistomahdollisuus
 
 [18360](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18360) Allow deletion of cancelled order lines
 
-This patch set allows you to delete cancelled order lines from an open acquisition basket.
+![kuva](https://github.com/user-attachments/assets/f1fc6f04-cb27-4b65-adb4-a68b62e81b13)
 
-### Yksisivuinen PDF tilauskorista
+Perutut tilausrivit pystyy jatkossa poistamaan avoimesta tilauskorista.
+
+### Tilauskorin yksisivuiseen pdf:ään muokattavuutta
 
 [33393](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33393) Modify sentence above the order table in English 1-page order PDF
 
-This enhancement adds the new 1PageOrderPDFText system preference allowing librarians to customise the output of PDF orders.
+Tämä lisää uuden 1PageOrderPDFText-järjestelmäasetuksen, jolla voi lisätä yksisivuiseen englantilaiseen pdf-tilaukseen tekstiä.
 
 ## Kuvailu
 
