@@ -185,19 +185,17 @@ With a lot of columns and rows the transport cost matrix got hard to edit. This 
 
 ## Viestit
 
-### Send notices using several email addresses 
+### Viestien lähetys asiakkaalle useampaan sähköpostiosoitteeseen 
 
-[[12802(external link)](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31652)]
+[31652](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31652)]
 
-Koha patrons can have multiple email addresses stored. Previously libraries couldn’t specify which email address Koha notices should be sent to, or if notices could be sent to multiple addresses for each recipient. 
+Kohassa asiakkaalle voi tallentaa useamman sähköpostiosoitteen, mutta tähän mennessä vain yhteen niistä on voinut lähettää asiakkaan viestit. Myöskään ei ole voinut valita, mihin osoitteeseen viestit lähetetään. Nyt on mahdollista lähettää viestit useampaan osoitteeseen ja valita, mihin osoitteeseen/osoitteisiin viestit lähetetään.
 
-Both options are now possible with this enhancement.
+Järjestelmäasetuksessa _EmailFieldPrimary_ voidaan valita, mihin sähköpostikenttään tallennettuun osoitteeseen viestit lähetetään. Esim. _sähköpostia_ tai _toissijaista sähköpostia_.
 
-Using the new system preference ‘EmailFieldPrimary’ librarians can choose a singular patron email field to receive notices, for example, ‘Primary email’.
+Jos asetukseen asetetaan _Valittuja sähköpostiosoitteita_, tarkistaa Koha toisen järjestelmäasetuksen _EmailFieldSelection_ sisällön. Asetuksessa voidaan valita, mihin osoitteisiin viestit lähetetään. Esim. _sähköpostia_ ja/tai _toissijaista sähköpostia_.
 
-If the library sets ‘EmailFieldPrimary’ to ‘Selected addresses’ then Koha checks another system preference ‘EmailFieldSelection’. ‘EmailFieldSelection’ enables libraries to check multiple email address fields to receive notices. For example, both the primary and secondary email addresses for a patron could be selected to receive notices.
-
-This can be especially helpful for young library members, ensuring both they and their parents receive notices about overdue items and holds.
+Tätä ominaisuutta voi hyödyntää esim. lisäämällä toissijaiseen sähköpostiosoitteeseen huoltajan osoitteen, jolloin viestit varauksista ja palautuskehotuksista menevät myös hänelle.
 
 ### Mahdollisuus lähettää asiakkaalle viesti Tiedot-sivulta
 
