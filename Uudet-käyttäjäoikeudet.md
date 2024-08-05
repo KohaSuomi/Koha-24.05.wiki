@@ -1,4 +1,4 @@
-## admin - Use administrative plugins
+## admin
 
 * Antaa oikeuden käyttää ylläpitoliitännäisiä.
 
@@ -14,7 +14,7 @@
 
 * Antaa oikeuden hakea, listata ja katsella asiakkaita, mutta ei muokata niitä.
 
-## manage_record_sources - Manage record sources
+## manage_record_sources
 
 * Antaa oikeuden muokata ylläpidossa Tietuelähteitä
 
@@ -22,7 +22,7 @@
 
 * Lähettää viestejä asiakkaille asiakastietojen Lisää viesti -toiminnossa.
 
-set_record_sources Set record source for records 
+set_record_sources
 
 * Antaa oikeuden asettaa tietuelähteen tunnisteen tietueelle.
 
