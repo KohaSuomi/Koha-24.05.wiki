@@ -197,9 +197,26 @@ Jos asetukseen asetetaan _Valittuja sähköpostiosoitteita_, tarkistaa Koha tois
 
 Tätä ominaisuutta voi hyödyntää esim. lisäämällä toissijaiseen sähköpostiosoitteeseen huoltajan osoitteen, jolloin viestit varauksista ja palautuskehotuksista menevät myös hänelle.
 
-### Mahdollisuus lähettää asiakkaalle viesti Tiedot-sivulta
+### Mahdollisuus lähettää asiakkaalle viesti asiakkaan tiedoissa
 
 [29393](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29393) Ability to send emails from patron details page
+
+Uusi ominaisuus, jolla pystyy lähettämään asiakkaalle sähköpostiviestin asiakkaan tiedoissa Lisää viesti -toiminnossa. Aiempien vaihtoehtojen lisäksi on tullut Lisää viesti kohteelle -valikkoon uusi vaihtoehto _Sähköposti - asiakkaan sähköpostiosoitteet_.
+
+Toiminnolla voi lähettää joko täysin vapaasisältöisen viestin tai valita Asiakasviesti-valikosta esitäytetyn viestin. Esitäytetyt viestit voi luoda Ilmoitukset ja kuitit -> Uusi ilmoitus -> Asiakkaat (räätälöity viesti)
+![kuva](https://github.com/user-attachments/assets/043f308d-87ed-4126-ba3e-a4ac6792d657)
+
+![kuva](https://github.com/user-attachments/assets/6078be8e-689a-4ff4-9f6f-5dd0d84001e8)
+
+Kun lähetetään esitäytetty viesti, viestin sisältöä ei pysty muokkaamaan lähetettäessä:
+![kuva](https://github.com/user-attachments/assets/e9751ebd-40b2-49ea-80be-55b5e5de6933)
+
+Lähetetyt viestit näkyvät asiakkaan Ilmoitukset-välilehdellä:
+![kuva](https://github.com/user-attachments/assets/5bc9640d-b27e-41cd-80ed-c1cf6f30cb07)
+
+
+Vapaasisältöinen viesti:
+![kuva](https://github.com/user-attachments/assets/ae9187b6-4f0b-444e-a671-313f66013dd3)
 
 This new feature allows staff with appropriate permissions, send_messages_to_borrowers, to email patrons from the patron details pages.
 
