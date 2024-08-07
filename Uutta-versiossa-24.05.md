@@ -211,12 +211,11 @@ Toiminnolla voi lähettää joko täysin vapaasisältöisen viestin tai valita A
 Kun lähetetään esitäytetty viesti, viestin sisältöä ei pysty muokkaamaan lähetettäessä:
 ![kuva](https://github.com/user-attachments/assets/e9751ebd-40b2-49ea-80be-55b5e5de6933)
 
-Lähetetyt viestit näkyvät asiakkaan Ilmoitukset-välilehdellä:
-![kuva](https://github.com/user-attachments/assets/5bc9640d-b27e-41cd-80ed-c1cf6f30cb07)
-
-
 Vapaasisältöinen viesti:
 ![kuva](https://github.com/user-attachments/assets/ae9187b6-4f0b-444e-a671-313f66013dd3)
+
+Lähetetyt viestit näkyvät asiakkaan Ilmoitukset-välilehdellä:
+![kuva](https://github.com/user-attachments/assets/5bc9640d-b27e-41cd-80ed-c1cf6f30cb07)
 
 This new feature allows staff with appropriate permissions, send_messages_to_borrowers, to email patrons from the patron details pages.
 
