@@ -267,9 +267,10 @@ This implements a style field for each template to allow for advanced CSS custom
 
 ### Muutokset rajoituksiin lokittumaan
 
-This adds logging of adding, updating and lifting of patron restrictions. It’s controlled by the BorrowersLog system preference.
-
 [25996](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25996) Changes to restrictions should be logged
+
+Asiakkaan rajoituksiin tehdyt muutokset, kuten lisäys, päivitys ja poistaminen lokittuu jatkossa, jos järjestelmäasetus BorrowersLog on päällä.
+
 
 ### Takaajan tietojen kopioituminen taattavalle, kun takaaja lisätään olemassaolevalle asiakkaalle
 
