@@ -225,11 +225,12 @@ Jotta käyttäjä voi lähettää sähköpostiviestejä, pitää hänellä olla 
 
 [18397](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18397) Add recipient/sender information to notices tab in staff interface
 
-Tämä muutos lisää asiakkaan Ilmoitukset-välilehdelle Toimitushuomautus-sarakkeeseen tiedon lähettäjästä ja vastaanottajasta (osoite).
+Tämä muutos lisää asiakkaan Ilmoitukset-välilehdelle Toimitushuomautus-sarakkeeseen tiedon lähettäjästä ja vastaanottajasta (osoite), kun viesti on lähetetty.
 
 Huom! Käännökset From ja To kääntyvät Alkaen ja Päättyen, koska niihin tarttuu raporteissa käytettäviä käännöksiä.
 
-This enhancement adds from, to and cc addresses to the ‘Delivery note’ column in the patron’s notices table, once the notice is sent.
+Huom2! Osassa viestejä ei kirjaudu lähettäjä-osoite message_queue-tauluun, jolloin se ei myöskään näy Toimitushuomautus-sarakkeessa.
+
 
 ### Viesteihin ID
 
@@ -255,11 +256,11 @@ This implements a style field for each template to allow for advanced CSS custom
 
 ### Viestipohjia muutettu tukemaan Template Toolkitia
 
-[35925](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35925) Port default NEW_SUGGESTION, REJECTED, ACCEPTED, and ORDERED notices to Template Toolkit
-[36106](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36106) Port default PREDUE and DUE notices to Template Toolkit
-[36113](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36113) Port default RENEWAL notice to Template Toolkit syntax
-[36125](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36125) Port default HOLD_SLIP notice to Template Toolkit syntax
-[36126](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36126) Port default HOLD notice to Template Toolkit syntax
+[35925](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35925) Port default NEW_SUGGESTION, REJECTED, ACCEPTED, and ORDERED notices to Template Toolkit<br />
+[36106](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36106) Port default PREDUE and DUE notices to Template Toolkit<br />
+[36113](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36113) Port default RENEWAL notice to Template Toolkit syntax<br />
+[36125](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36125) Port default HOLD_SLIP notice to Template Toolkit syntax<br />
+[36126](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36126) Port default HOLD notice to Template Toolkit syntax<br />
 [36608](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36608) Port default TO_PROCESS and AVAILABLE notices to Template Toolkit syntax
 
 ## Asiakkaat
