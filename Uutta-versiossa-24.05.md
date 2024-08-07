@@ -225,6 +225,10 @@ Jotta käyttäjä voi lähettää sähköpostiviestejä, pitää hänellä olla 
 
 [18397](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18397) Add recipient/sender information to notices tab in staff interface
 
+Tämä muutos lisää asiakkaan Ilmoitukset-välilehdelle Toimitushuomautus-sarakkeeseen tiedon lähettäjästä ja vastaanottajasta (osoite).
+
+Huom! Käännökset From ja To kääntyvät Alkaen ja Päättyen, koska niihin tarttuu raporteissa käytettäviä käännöksiä.
+
 This enhancement adds from, to and cc addresses to the ‘Delivery note’ column in the patron’s notices table, once the notice is sent.
 
 ### Viesteihin ID
