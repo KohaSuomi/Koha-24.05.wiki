@@ -215,11 +215,11 @@ Vapaasisältöinen viesti:
 ![kuva](https://github.com/user-attachments/assets/ae9187b6-4f0b-444e-a671-313f66013dd3)
 
 Lähetetyt viestit näkyvät asiakkaan Ilmoitukset-välilehdellä:
-![kuva](https://github.com/user-attachments/assets/5bc9640d-b27e-41cd-80ed-c1cf6f30cb07)
+![kuva](https://github.com/user-attachments/assets/3310055f-23fb-4215-9f87-6e3ab22d2520)
 
-This new feature allows staff with appropriate permissions, send_messages_to_borrowers, to email patrons from the patron details pages.
 
-Notice templates can be defined, and used for defaults, using the new Patrons (custom message) module.
+Jotta käyttäjä voi lähettää sähköpostiviestejä, pitää hänellä olla käyttäjäoikeus send_messages_to_borrowers.
+
 
 ### Ilmoitukset-välilehdelle näkyviin lähettäjä- ja vastaanottajatieto
 
