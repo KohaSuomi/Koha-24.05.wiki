@@ -10,7 +10,7 @@ Pvm | Huomautus
 31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet.
 31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Noutomuistutuksen piilotus tiedot-sivulta.
 31.7.2024 | Lisätty Tiedonhaun vapaaehtoisiin Piilota inventaarionumero-sarake nidehaun tuloksissa.
-
+7.8.2024 | Lisätty Muita-osion suositeltaviin Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa.
 
 ## Asiakastiedot
 
@@ -632,6 +632,12 @@ Tai vaihtoehtoisesti levennetään otsikkokenttiä vain asiakkaan muokkauksessa:
 ```
 /* Levennä otsikkokenttiä asiakkaan muokkauksessa */
 body#pat_memberentrygen fieldset.rows label { width: 13rem; }
+```
+
+Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esikatsele SQL -vaihtoehto, koska modaalissa olevat napit eivät kaikki noudata käyttäjäoikeuksia. Liittyy [tikettiin #1346](https://github.com/KohaSuomi/Koha/issues/1346).
+```
+/* Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa */
+body#rep_guided_reports_start.rep a.preview_sql { display: none; }
 ```
 
 ### Vapaaehtoiset
