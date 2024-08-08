@@ -8,6 +8,10 @@ Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja In
 
 * Muista käydä muuttamassa *staffClientBaseURL* -asetukseen tuotannon osoite, jotta kielen vaihto ei heitä käyttäjiä aina etusivulle.
 
+### Käy läpi JS-liitännäiset
+
+Käy läpi kaikki JS-liitännäiset ja poista niihin liittyvät rimpsut IntranetUserJS-järjestelmäasetuksesta, jotta ne eivät ole tuplasti.
+
 ## Versionvaihdon jälkeen
 
 
