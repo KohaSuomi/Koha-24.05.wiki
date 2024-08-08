@@ -282,9 +282,18 @@ Tätä voi testata poistamalla (tyhjentämällä kenttä) asiakkaalta jonkin Pre
 
 ### Rajoitustyyppi näkyviin
 
-This patch allows the display of patron restriction types and expiry dates directly in the checkout area and in the patron details as well as in the OPAC when patron restriction types are in use and also uses a newline for each restriction. Previously only the comment was displayed.
-
 [31097](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31097) Patron restriction types should display in staff interface and OPAC
+
+Rajoitustyypin kuvaus on lisätty näkyviin asiakkaan tiedoissa Rajoitukset-välilehdellä ja yläreunan Huomio-laatikossa myös rajoituksen tyyppi. Kuvauksen voi määrittää ylläpidossa Asiakasrajoitukset-osiossa.
+
+Rajoitukset-välilehdellä:
+![kuva](https://github.com/user-attachments/assets/4e2c9024-3116-49b8-9508-4e64c3857b26)
+
+Yläreunan Huomio-laatikossa:
+![kuva](https://github.com/user-attachments/assets/b7807de6-ddae-4018-9a28-985dbe7ffed3)
+
+Ylläpidossa Asiakkaiden rajoitteissa Kuvaus-kenttään määritetty teksti näkyy asiakkaan tiedoissa rajotteen tyyppinä.
+![kuva](https://github.com/user-attachments/assets/b9591c2d-4d3c-49fc-93ad-1e388ec8e84e)
 
 ### Asiakasmääre mahdollista määrittää päivämääräksi
 
