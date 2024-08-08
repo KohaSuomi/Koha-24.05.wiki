@@ -2,14 +2,14 @@ Muistettava tehdä
 
 ## Ennen versionvaihtoa
 
-
-## Versionvaihdon jälkeen
-
 ### Onko järjestelmäasetukset kunnossa?
 
 Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. 
 
 * Muista käydä muuttamassa *staffClientBaseURL* -asetukseen tuotannon osoite, jotta kielen vaihto ei heitä käyttäjiä aina etusivulle.
+
+## Versionvaihdon jälkeen
+
 
 ### Valitse mtype-indeksille auktorisoitu arvo
 
