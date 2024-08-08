@@ -5,6 +5,12 @@ Muistettava tehdä
 
 ## Versionvaihdon jälkeen
 
+### Onko järjestelmäasetukset kunnossa?
+
+Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. 
+
+* Muista käydä muuttamassa *staffClientBaseURL* -asetukseen tuotannon osoite, jotta kielen vaihto ei heitä käyttäjiä aina etusivulle.
+
 ### Valitse mtype-indeksille auktorisoitu arvo
 
 mtype-indeksille eli aineistotyypeille pitää valita auktorisoiduksi arvoksi MTYPE, jotta tiedonhaussa näkyy Fasetin kohdalla auktorisoidun arvon kuvaus eikä tunniste.
