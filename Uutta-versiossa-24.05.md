@@ -276,6 +276,10 @@ Asiakkaan rajoituksiin tehdyt muutokset, kuten lisäys, päivitys ja poistaminen
 
 [26597](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26597) Transfer information from guarantor when adding a guarantor to an existing patron
 
+Takaajaa lisätessä PrefillGuaranteeField-järjestelmäasetukseen valitut tiedot kopioidaan olemassa olevalle asiakkalle takaajalta, jos kyseisiä tietoja ei ole ennestään taattavalla asiakkaalla. Esim. lapselle kopioidaan sähköpostiosoite, jos se on valittuna asetuksessa ja lapsella ei ole ennestään sähköpostiosoitetta. Asetus ei muuta tietoja, jos kentissä on ennestään tietoa.
+
+Tätä voi testata poistamalla (tyhjentämällä kenttä) asiakkaalta jonkin PrefillGuaranteeField-järjestelmäasetukseen määritetyn tiedon ja lisäämällä sitten asiakkaalle uusi huoltaja. Kentän tieto pitäisi täyttyä takaajan vastaavan kentän tiedolla.
+
 ### Rajoitustyyppi näkyviin
 
 This patch allows the display of patron restriction types and expiry dates directly in the checkout area and in the patron details as well as in the OPAC when patron restriction types are in use and also uses a newline for each restriction. Previously only the comment was displayed.
