@@ -287,19 +287,36 @@ Tätä voi testata poistamalla (tyhjentämällä kenttä) asiakkaalta jonkin Pre
 Rajoitustyypin kuvaus on lisätty näkyviin asiakkaan tiedoissa Rajoitukset-välilehdellä ja yläreunan Huomio-laatikossa myös rajoituksen tyyppi. Kuvauksen voi määrittää ylläpidossa Asiakasrajoitukset-osiossa.
 
 Rajoitukset-välilehdellä:
+
 ![kuva](https://github.com/user-attachments/assets/4e2c9024-3116-49b8-9508-4e64c3857b26)
 
 Yläreunan Huomio-laatikossa:
+
 ![kuva](https://github.com/user-attachments/assets/b7807de6-ddae-4018-9a28-985dbe7ffed3)
 
 Ylläpidossa Asiakkaiden rajoitteissa Kuvaus-kenttään määritetty teksti näkyy asiakkaan tiedoissa rajotteen tyyppinä.
+
 ![kuva](https://github.com/user-attachments/assets/b9591c2d-4d3c-49fc-93ad-1e388ec8e84e)
 
 ### Asiakasmääre mahdollista määrittää päivämääräksi
 
-This makes it possible to add patron attribute fields as dates. The field will then display as any other date field including the calendar widget.
-
 [32610](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32610) Add ability to specify patron attribute as a date
+
+Asiakasmääreen voi määrittää päivämääräksi, jolloin määrettä lisätessä näytetään kalenteri, josta voi valita halutun päivämäärän. Jos päivämääräksi määritettyjä määreitä ei voi toistaa tai linkittää auktorisoituihin arvoihin.
+
+Ylläpidossa:
+
+![kuva](https://github.com/user-attachments/assets/c928b6a9-7f42-4ac7-8373-081e723c52b1)
+
+Asiakkaan muokkauksessa:
+
+![kuva](https://github.com/user-attachments/assets/6d9bfaca-dcc3-4aa6-a85c-f1b62ca2cfa8)
+
+Asiakkaan tiedot-sivulla:
+
+![kuva](https://github.com/user-attachments/assets/41db9dd1-966d-411b-b3b0-46bb9eb2caff)
+
+
 
 ### Päivämäärien syöttöön lisää syöttömuotoja
 
