@@ -10,7 +10,7 @@ Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja In
 
 ### Käy läpi JS-liitännäiset
 
-Käy läpi kaikki JS-liitännäiset ja poista niihin liittyvät rimpsut IntranetUserJS-järjestelmäasetuksesta, jotta ne eivät ole tuplasti.
+Käy läpi kaikki JS-liitännäiset ja poista niitä vastaavat rimpsut IntranetUserJS-järjestelmäasetuksesta, jotta ne eivät ole tuplasti.
 
 ## Versionvaihdon jälkeen
 
