@@ -16,3 +16,9 @@ Mene Ylläpito -> Hakukoneen asetukset (Elasticsearch) -> Nimeketietueet -> Rull
 Se näyttää tältä tiedonhaussa valinnan jälkeen
 
 ![353799923-ea08eaa6-f953-40a5-8de3-3ce1dfdf7b01](https://github.com/user-attachments/assets/7d9b4776-48b0-4e0a-a952-817d2550fee8)
+
+### Järjestä fasetit haluttuun järjestykseen
+
+Jos joudutaan tekemään täydellinen uudelleenindeksointi, menevät fasettien järjestys hukkaan. Ne pitää järjestää uudelleen haluttuun järjestykseen indeksoinnin jälkeen.
+
+Mene Ylläpito -> Hakukoneen asetukset (Elasticsearch) -> Nimeketietueet -> Rullaa ihan alas Fasettien asetuksiin -> Vedä hiirellä fasetit oikeaan järjestykseen -> Tallenna
