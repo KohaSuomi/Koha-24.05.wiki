@@ -336,23 +336,24 @@ Asiakkaan tiedot-sivulla:
 
 ### Päivämäärien syöttöön lisää syöttömuotoja
 
-This makes entering dates directly into the date field a bit more flexible by allowing to omit the delimiters (‘/’ or ‘-‘, or ‘.’) for the set date format.
-
 [33703](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33703) Entering dates should be more flexible accepting different entry formats
+
+Päivämääriä voi syöttää nyt käyttäen seuraavia erottimia: ‘/’ tai ‘-‘ tai ‘.’
 
 ### Tekstiviesti numeroon -kenttä pois näkyvistä, jos numeroa ei ole
 
+[35356](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35356) SMS number field shows on moremember.pl even when null
+
 Tiedot-sivulla piilotetaan Tekstiviesti numeroon -otsikko, jos asiakkaalla ei ole kyseisessä kentässä numeroa.
 
-[35356](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35356) SMS number field shows on moremember.pl even when null
 
 ## Liitännäiset
 
-### Uusi liitännäistyyppi
-
-This adds a new type of administrative plugin that supplements the existing tool and report plugins. When installed, an entry for this plugin will be shown on the administration module start page.
+### Uusi liitännäistyyppi ylläpito-liitännäinen
 
 [36206](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36206) Administrative plugins
+
+Liitännäisille on lisätty uusi liitännäistyyppi ylläpito-liitännäinen.
 
 ## REST API
 
