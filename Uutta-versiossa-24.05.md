@@ -387,10 +387,6 @@ Kun raportin tulokset ladataan CSV-muotoon, poistetaan tuloksista HTML-muotoilut
 
 ### Usean vaihtoehdon valintamahdollisuus IN-funktiossa
 
-This enhancement adds the ability for report runtime parameters to allow selecting multiple options from the list of authorized values.
-
-Usage: WHERE branchcode IN <<Select branches|branches:in>>
-
 [35746](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35746) Multiple selections for parameters used in the IN function
 
 Tallennettuihin raportteihin on lisätty tuki valita useampi vaihtoehto auktorisoitujen arvojen listalta esim.
@@ -401,12 +397,30 @@ Listalta voi valita useamman vaihtoehdon pitämällä ctrl-näppäintä alhaalla
 
 ![kuva](https://github.com/user-attachments/assets/f908a44a-b3ee-41bb-98bb-ea9e52be7dba)
 
-### Ajonaikaiseen parametriin tuki :all-vaihtoehdolle
+### Ajonaikaiseen parametrin lisäykseen mahdollisuus valita lista tai alasvetovalikko
 
 This patch adds radio checkboxes to the runtime parameter modal menu used in creating SQL reports to allow the runtime parameter to use multiple values (“… in the following list of values”) or to allow choosing all values (“… in all the values”).
 Now when you use the modal menu for inserting a runtime parameter while creating an SQL report you can simply click on the radio button for “single parameter only”, “include option for all” or “allow multiple selections” after choosing the runtime parameter you want to add.
 
 [35856](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35856) Runtime parameter modal should provide option of “:all”
+
+Kun SQL-raportille lisää valikosta ajonaikaisen parametrin ja valitsee jonkin muun vaihtoehdon kuin päivämäärän, tulee valittavaksi kolme vaihtoehtoa
+
+
+Parametrivaihtoehdot:
+Vain yksi parametri - Kyselyn lausekkeen pitäisi käyttää = -merkkiä
+Sisällytä vaihtoehto kaikille - Kyselyn lauseke pitää käyttää LIKE -käskyä
+Salli useita valintoja - Kyselyn lauseke pitää käyttää IN -käskyä
+
+![kuva](https://github.com/user-attachments/assets/4c06585f-4ac5-4881-bbff-de8536d17c1d)
+
+SELECT itemnumber,barcode,itype FROM items WHERE itype LIKE <<Nidetyyppi|itemtypes:all>> AND holdingbranch IN <<Kirjasto|branches:in>>
+
+LIKE - :all tuottaa alasvetovalikon, jossa on tarjolla auktorisoidun arvon arvot sekä Kaikki-valinta.
+
+IN - :in tuottaa laatikon, jossa on tarjolla kaikki auktorisoidun arvon arvot ja niistä voi valita yhden tai useamman pitämällä ctrl-nappia alhaalla.
+
+![kuva](https://github.com/user-attachments/assets/86ac1fea-a840-4327-993c-b4c03628917b)
 
 ### Raportin report_id tiedostonimeen, kun tuloksia ladataan
 
