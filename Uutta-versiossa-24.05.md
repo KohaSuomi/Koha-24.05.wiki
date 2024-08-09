@@ -430,48 +430,49 @@ Kun raportin tulokset lataa tiedostoksi, tulee tiedoston nimeen mukaan raportin 
 
 [26654](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26654) Add item number column to item search results and CSV export
 
+Kun nidehaussa vie hakutulokset CSV-tiedostoon, tulee mukaan jatkossa myös nidenumero eli itemnumber.
+
 ### Mahdollisuus estää hakutuloksen ohjaaminen tietueeseen, kun tuloksia on yksi
 
-This enhancement to catalog searching enables choosing what happens for a single search result (for both the OPAC and staff interface): redirect to the record details page (the current behavour), or show only one result.
-
-New system preference RedirectToSoleResult is used to manage this (enabled by default to match Koha’s current behaviour).
-
 [35728](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35728) Add option to NOT redirect to result when search returns only one record
+
+Uudella järjestelmäasetuksella RedirectToSoleResult pystyy määrittämään, siirrytäänkö suoraan tietueeseen vai näytetäänkö hakutuloslista, kun haku tuottaa vain yhden tuloksen.
 
 ### Nidehakuun uusi sarake viimisimmälle lainauspäivälle
 
 [36499](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36499) Add last checkout date column to the item search results
 
+Nidehaun tuloksiin on lisätty sarake, jossa on niteen viimeisin lainauspäivä.
+
+![kuva](https://github.com/user-attachments/assets/c6769c99-9be3-448b-9980-8dc759d09e9d)
+
 ### Nidehakuun parannettu useamman vaihtoehdon valintaa valikosta
 
-This patch modifies all multi-select fields in the item search to use the jQuery select2 framework. Previously selecting multiple values in the item search fields was unintuitive as you had to hold down Ctrl while clicking the next value. In libraries with a high amount of values (e.g. a library with hundreds of different branches or itemtypes), selecting multiple values from the long list was extra difficult and time consuming. Using select2 allows for fast selection of multiple values, better display of the selected values and even allows you to start typing the specific value you are looking for in order to find it much faster than previously possible.
-
 [36545](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36545) Use select2 to improve multi-select in item search
+
+Nidehaussa on muutettu kahden ensimmäisen osion valikot sellaiseksi, että valikon sisällöstä voi hakea ja kun valitaan useampi vaihtoehto, näkyvät ne rivillä listattuna. Tämä helpottaa ja selkeyttää useamman vaihtoehdon valintaa.
+
+![kuva](https://github.com/user-attachments/assets/d7097813-a956-4d28-a578-1b755381c27a)
 
 ### Tuki koordinaateilla haulle
 
 This lays the groundwork for geographical searching using Elasticsearch 7+. This includes:
 
-New search types for Elasticsearch search mappings to store latitude and longitude values and index them (using values from 034$s and 034$t).
-Extending the QueryBuilder to allow for building advanced Elasticsearch queries (for example, geo_distance) that cannot be represented in a simple string query.
-
-To use this new feature now in the OPAC, install and enable the HKS3GeoSearch plugin (https://github.com/HKS3/HKS3GeoSearch).
-
 [31652](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31652) Add geo-search
+
+Tämä lisäys luo pohjan koordinaateilla hakuun Elasticsearchissa. Koordinaatit tallennetaan MARC-kenttiin 034$s ja 034$t.
 
 ### Fasetit konfiguroitavaksi käyttöliittymän kautta
 
-This new feature enables facets for Elasticsearch (and Open Search) to be managed from the search engine configuration page. Prior to this, the facet fields were hard-coded in the codebase.
-
-You can add new facets when the search field options for ‘Facetable’ and ‘Searchable’ are set to “Yes”.
-
 [35138](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35138) Enable configuration of facets with Elasticsearch
+
+Jatkossa pystyy Hakukoneen asetuksissa (Elasticsearch) määrittelemään uusia fasetteja sellaisista indekseistä, joilla on Kyllä valittuna Fasetoitavissa ja Haettavissa -kohdissa. Aiemmin fasetit oli kovakoodattuja.
 
 ### Hakuindeksien lisäysmahdollisuus käyttöliittymän kautta
 
 [20388](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20388) Ability to add search fields from UI
 
-This enhancement for Elasticsearch (and Open Search) lets you add search fields using the staff interface (Administration > Catalog > Search engine configuration (Elasticsearch)). Previously, you needed to edit a YAML file on the server to change the search fields.
+Hakukoneen asetuksissa (Elasticsearch) voi jatkossa lisätä hakuindeksejä. Aiemmin lisäykset piti tehdä YAML-tiedostoon.
 
 ### Tuki määritellä uudelleenindeksoitavat bibliot rebuild_elasticsearch.pl -skriptille
 
@@ -483,14 +484,13 @@ This adds a --where parameter to the rebuild_elasticsearch.pl script that allows
 
 [36396](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36396) Link facet with authorised value category
 
-This new feature adds the ability to link an Elasticsearch facet to an authorized value category in order to display a description instead of the code.
-An example could be a code for the resource type (book, e-journal, database, etc.) if this code is in a local MARC 9xx field.
+Hakukoneen asetuksissa (Elasticsearch) voi jatkossa kytkeä Fasetin auktorisoituun arvoon. Tämä on tarpeen esim. mtype - Material type (Aineistotyypit) fasetille, jotta hakutuloksissa fasetissa näytetään aineistotyyppien kuvaukset eikä tunniste.
 
 ### Aktiivisille ja virheellisille isbn:lle yhteinen indeksi
 
 [36574](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36574) Canceled/invalid ISBN not indexed for MARC21
 
-This adds a new search index isbn-all to the default Elasticsearch search mappings that includes the valid, canceled and invalid ISBNs.
+Tämä lisää uuden hakuindeksin isbn-all Elasticsearchin hakuindekseihin. Siihen on mäpättynä validit, perutut ja virheelliset ISBN:t.
 
 ## Kohan itsepalvelulainaus
 
