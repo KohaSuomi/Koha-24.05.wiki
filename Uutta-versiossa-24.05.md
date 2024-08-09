@@ -139,6 +139,22 @@ This enhancement adds the requirement to pick a pickup location when placing a b
 
 With this change it’s possible to see the dates an item is already booked for within the calendar widget when creating a new booking. The booked dates will show with a little blue dot.
 
+### Kirjastoille aukioloajat, jotka voidaan ottaa huomioon tuntilainoja lainatessa
+
+[6796](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=6796) Overnight checkouts taking into account opening and closing hours
+
+Kirjastoille voidaan määrittää kirjastojen ylläpidossa aukaisu- ja sulkuaika, jotka voidaan ottaa huomioon tuntilainoja lainatessa. ConsiderLibraryHoursWhenIssuing-järjestelmäasetuksella määritetään, miten eräpäivä lasketaan:
+
+![kuva](https://github.com/user-attachments/assets/ff990f23-b85d-48c4-b3cf-a29448540194)
+
+Kirjastojen ylläpito:
+
+![kuva](https://github.com/user-attachments/assets/73299786-f786-4417-9d54-49ab3b38fbf5)
+
+Aukioloaikoja varten on lisätty myös uusi tietokannan taulu library_hours.
+
+Onko millään kimpalla tuntilainoja?
+
 ## Varaukset
 
 ### Varauksenteko-sivulle rakennemuutoksia
