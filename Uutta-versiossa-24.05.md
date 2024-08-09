@@ -399,17 +399,13 @@ Listalta voi valita useamman vaihtoehdon pitämällä ctrl-näppäintä alhaalla
 
 ### Ajonaikaiseen parametrin lisäykseen mahdollisuus valita lista tai alasvetovalikko
 
-This patch adds radio checkboxes to the runtime parameter modal menu used in creating SQL reports to allow the runtime parameter to use multiple values (“… in the following list of values”) or to allow choosing all values (“… in all the values”).
-Now when you use the modal menu for inserting a runtime parameter while creating an SQL report you can simply click on the radio button for “single parameter only”, “include option for all” or “allow multiple selections” after choosing the runtime parameter you want to add.
-
 [35856](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35856) Runtime parameter modal should provide option of “:all”
 
 Kun SQL-raportille lisää valikosta ajonaikaisen parametrin ja valitsee jonkin muun vaihtoehdon kuin päivämäärän, tulee valittavaksi kolme vaihtoehtoa
 
-
-Parametrivaihtoehdot:
-Vain yksi parametri - Kyselyn lausekkeen pitäisi käyttää = -merkkiä
-Sisällytä vaihtoehto kaikille - Kyselyn lauseke pitää käyttää LIKE -käskyä
+Parametrivaihtoehdot:<br />
+Vain yksi parametri - Kyselyn lausekkeen pitäisi käyttää = -merkkiä<br />
+Sisällytä vaihtoehto kaikille - Kyselyn lauseke pitää käyttää LIKE -käskyä<br />
 Salli useita valintoja - Kyselyn lauseke pitää käyttää IN -käskyä
 
 ![kuva](https://github.com/user-attachments/assets/4c06585f-4ac5-4881-bbff-de8536d17c1d)
@@ -425,6 +421,8 @@ IN - :in tuottaa laatikon, jossa on tarjolla kaikki auktorisoidun arvon arvot ja
 ### Raportin report_id tiedostonimeen, kun tuloksia ladataan
 
 [36555](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36555) Add report_id to file name when exporting report results
+
+Kun raportin tulokset lataa tiedostoksi, tulee tiedoston nimeen mukaan raportin id-numero.
 
 ## Tiedonhaku
 
