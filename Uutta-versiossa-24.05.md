@@ -359,6 +359,8 @@ Liitännäisille on lisätty uusi liitännäistyyppi ylläpito-liitännäinen.
 
 ### Mahdollisuus yhdistää tietueita APIn kautta
 
+[33036](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33036) Add route to merge bibliographic records
+
 A new endpoint of REST API /biblios to merge two bibliographic records. You need to pass parameters with a JSON file.
 Complete endpoint: /api/v1/biblios//merge
 Parametes of json file:
@@ -369,15 +371,19 @@ Parametes of json file:
 * datarecord (optional)
 * More info in the Swagger/OpenAPI specification of the API
 
-[33036](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33036) Add route to merge bibliographic records
+
 
 ## Raportit
 
 ### HTML:n poisto, kun raportti ladataan CSV-muotoisena
 
-When choosing the CSV option of downloading a report from the reports module, any HTML used for creating links etc. will automatically be removed from the exported file.
-
 [5920](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=5920) Remove HTML from downloaded reports in CSV format
+
+Kun raportin tulokset ladataan CSV-muotoon, poistetaan tuloksista HTML-muotoilut ja -linkit.
+
+![kuva](https://github.com/user-attachments/assets/9db6b459-ec79-4d7a-b832-fe273b5407ca)
+
+![kuva](https://github.com/user-attachments/assets/37258d94-ca5d-448d-a813-83c0a5be8d71)
 
 ### Usean vaihtoehdon valintamahdollisuus IN-funktiossa
 
@@ -386,6 +392,14 @@ This enhancement adds the ability for report runtime parameters to allow selecti
 Usage: WHERE branchcode IN <<Select branches|branches:in>>
 
 [35746](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35746) Multiple selections for parameters used in the IN function
+
+Tallennettuihin raportteihin on lisätty tuki valita useampi vaihtoehto auktorisoitujen arvojen listalta esim.
+
+SELECT itemnumber,barcode,itype FROM items WHERE holdingbranch IN <<Valitse sijaintikirjasto(t)|branches:in>>
+
+Listalta voi valita useamman vaihtoehdon pitämällä ctrl-näppäintä alhaalla.
+
+![kuva](https://github.com/user-attachments/assets/f908a44a-b3ee-41bb-98bb-ea9e52be7dba)
 
 ### Ajonaikaiseen parametriin tuki :all-vaihtoehdolle
 
