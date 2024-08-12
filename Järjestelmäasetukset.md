@@ -5,19 +5,26 @@
 Teksti, joka lisätään tilaustauluun englantilaisessa yhden sivun PDF-muotoisessa tilaustiedostossa. Huomioi: Käytä enteriä lisätäksesi rivinvaihtoja lauseisiin.
 Huomioi: Jotta tekstin alareuna ei leikkaudu pois tilaustaululla, älä lisää tähän asetukseen enempää kuin kolme riviä tekstiä. 
 
+Suositus: Tarpeen mukaan
 
 ### AcquisitionsDefaultEmailAddress
 
 Käytä lähettäjäosoitteena ___ kun lähetetään tilaus- ja reklamointiviestejä.
 Jos tämä jätetään tyhjäksi, käytetään ensimmäistä määriteltyä osoitetta tästä listasta: kirjaston osoite, KohaAdminEmailAddress.
 
+Suositus: jokin sopiva osoite, mikäli se on mahdollista. Huomioitava, että asetus on globaali, joten osoite pitää sopia kaikille kirjastoille/kunnille.
+
 ### AutoClaimReturnStatusOnCheckin
 
 Ratkaise palautusilmoitus automaattisesti ja muuta ratkaisuksi RETURN_CLAIM_RESOLUTION _____ -auktorisoitu arvo kun nide palautetaan.
 
+Suositus: Jos palautusilmoitukset ovat käytössä, kannattanee tämäkin ottaa käyttöön. Helpottaa manuaalista työtä, kun palautusilmoituksia ei tarvitse erikseen käydä merkitsemässä ratkaistuksi.
+
 ### AutoClaimReturnStatusOnCheckout
 
 Ratkaise palautusilmoitus automaattisesti ja muuta ratkaisuksi RETURN_CLAIM_RESOLUTION _____ -auktorisoitu arvo kun nide lainataan.
+
+Suositus: Jos palautusilmoitukset ovat käytössä, kannattanee tämäkin ottaa käyttöön. Helpottaa manuaalista työtä, kun palautusilmoituksia ei tarvitse erikseen käydä merkitsemässä ratkaistuksi.
 
 ### ConsiderLibraryHoursInCirculation
 
@@ -25,6 +32,8 @@ Kun lainataan tuntilainaperustainen nide, joka erääntyy kirjaston aukioloaikoj
 * lyhennä laina-aikaa ja aseta eräpäiväksi kirjaston sulkemisaika
 * älä huomioi kirjaston aukioloaikoja
 * pidennä laina-aikaa ja aseta eräpäiväksi kirjaston avautumisaika
+
+Suositus: Missään kirjastossa/kimpassa ei taida olla tuntilainat käytössä, joten ei suositusta.
 
 ### DefaultLongOverduePatronCategories
 
@@ -34,7 +43,8 @@ Jätä tämä tyhjäksi, jos haluat käsitellä kaikkien asiakastyyppien myöhä
 (Käytetään kun longoverdue.pl-skriptiä kutsutaan ilman --category-parametria)
 Varoitus - Tämä asetusta käytetään vain, jos DefaultLongOverdueSkipPatronCategories-järjestelmäasetus on tyhjä.
 
-HUOM! longoverdue.pl ei ole käytössä Koha-Suomen kimpoissa
+
+Suositus: longoverdue.pl ei ole käytössä Koha-Suomen kimpoissa, joten tälle ei ole tarvetta.
 
 ### DefaultLongOverdueSkipPatronCategories
 
@@ -45,7 +55,7 @@ Jätä tämä tyhjäksi, jos haluat käsitellä kaikkien asiakastyyppien myöhä
 Varoitus - Tämä järjestelmäsetus ohittaa DefaultLongOverduePatronCategories -järjestelmäasetuksen, eikä sitä oteta huomioon.
 HUOM: Tämä järjestelmäasetus vaatii misc/cronjobs/longoverdue.pl ajastetun ajon. Pyydä kehittäjiä ajastamaan se. 
 
-HUOM! longoverdue.pl ei ole käytössä Koha-Suomen kimpoissa
+Suositus: longoverdue.pl ei ole käytössä Koha-Suomen kimpoissa, joten tälle ei ole tarvetta.
 
 ### DisplayMultiItemHolds
 
@@ -54,6 +64,7 @@ _____ nidevarauksen tekeminen useampaan eri niteeseen kerrallaan virkailijaliitt
 * Salli
 * Älä salli
 
+Suositus: Salli
 
 ### ESPreventAutoTruncate
 
