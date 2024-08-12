@@ -9,15 +9,15 @@ Huomioi: Jotta tekstin alareuna ei leikkaudu pois tilaustaululla, älä lisää 
 ### AcquisitionsDefaultEmailAddress
 
 Käytä lähettäjäosoitteena ___ kun lähetetään tilaus- ja reklamointiviestejä.
-Jos tämä jätetään tyhjäksi, käytetään ensimmäistä määriteltyä osoitetta tästä listasta: kirjaston osoite, [KohaAdminEmailAddress](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress).
+Jos tämä jätetään tyhjäksi, käytetään ensimmäistä määriteltyä osoitetta tästä listasta: kirjaston osoite, KohaAdminEmailAddress.
 
 ### AutoClaimReturnStatusOnCheckin
 
-Ratkaise palautusilmoitus automaattisesti ja muuta ratkaisuksi [RETURN_CLAIM_RESOLUTION](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION) _____ -auktorisoitu arvo kun nide palautetaan.
+Ratkaise palautusilmoitus automaattisesti ja muuta ratkaisuksi RETURN_CLAIM_RESOLUTION _____ -auktorisoitu arvo kun nide palautetaan.
 
 ### AutoClaimReturnStatusOnCheckout
 
-Ratkaise palautusilmoitus automaattisesti ja muuta ratkaisuksi [RETURN_CLAIM_RESOLUTION](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION) _____ -auktorisoitu arvo kun nide lainataan.
+Ratkaise palautusilmoitus automaattisesti ja muuta ratkaisuksi RETURN_CLAIM_RESOLUTION _____ -auktorisoitu arvo kun nide lainataan.
 
 ### ConsiderLibraryHoursInCirculation
 
@@ -89,8 +89,34 @@ Huomioi: Tekijöiden ja muiden tekijöiden tunnisteet - osakentässä (024$2) k�
 
 Älä tee varausta / Tee varaus kun tilaus tehdään hankintaehdotuksen pohjalta.
 
-* PurgeListShareInvitesOlderThan
-* RESTAPIRenewalBranch
+### PurgeListShareInvitesOlderThan
+
+cleanup_database.pl -ajastettu ajo poistaa automaattisesti hyväksymättömät yksityisten listojen jaot päivän jälkeen.
+
+Esimerkki: [14] Poistaa hyväksymättömät yksityiset listajaot, jotka ovat vanhempia kuin 14 päivää.
+
+Varoitus: Hyväksymättömät yksityisten listojen jaot poistetaan käyttäen näitä prioriteettejä:
+
+* Ensimmäinen prioriteetti: Käytä --list-invites -parametriä, kun cleanup_datebase.pl ajastettu ajo käynnistetään, --list-invites -parametrin määrittäessä päivien määrän.
+* Toinen prioriteetti: Käytä PurgeListShareInvitesOlderThan -järjestelmäasetusta, kun siihen on määritetty arvo.
+* Kolmas prioriteetti: Käytä oletusarvoa 14 päivää, kun cleanup_database.pl -ajastettu ajo ajetaan --list-invites -parametrilla ilman arvoa JA PurgeListShareInvitesOlderThan -järjestelmäasetus on tyhjä.
+
+HUOM: Tämä järjestelmäasetus vaatii misc/cronjobs/cleanup_database.pl -cronjobin. Pyydä ylläpitäjiä ajastamaan se. 
+
+HUOM2: Vaatii Kohan oman verkkokirjaston käytön
+
+### RESTAPIRenewalBranch
+
+Käytä _____ REST APIn kautta tehdyn uusinnan kirjastokoodina tilastoinnissa. 
+
+* 'APIRenew'
+* API-käyttäjän kotikirjastoa
+* **niteen lainannutta kirjastoa**
+* niteen kotikirjastoa
+* NULL
+* asiakkaan kotikirjastoa
+
+
 * RedirectToSoleResult
 * SCOBatchCheckoutsValidCategories
 * SMSSendAdditionalOptions
