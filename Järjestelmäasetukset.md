@@ -158,11 +158,14 @@ Suositus: Tutkittava, tukeeko Koha-Suomen omaa räätälöityä itsepalvelulaina
 
 Jos SMS:Send-ajuri vaatii muitakin asetuksia kuin käyttäjänimen ja salasanan, lisää ne alle YAML-muotoisina avain/arvopareina: 
 
+Suositus: Ei tiedossa tarvetta tälle tällä hetkellä
+
 ### SerialsDefaultEmailAddress
 
-Käytä lähettäjäosoitteena kun lähetetään reklamaatioita kausijulkaisuista.
-Jos tämä jätetään tyhjäksi, käytetään ensimmäistä määriteltyä osoitetta tästä listasta: kirjaston sähköpostiosoite, [KohaAdminEmailAddress](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress).
+Käytä lähettäjäosoitteena _____ kun lähetetään reklamaatioita kausijulkaisuista.
+Jos tämä jätetään tyhjäksi, käytetään ensimmäistä määriteltyä osoitetta tästä listasta: kirjaston sähköpostiosoite, KohaAdminEmailAddress.
 
+Suositus: Kimpan päätöksen mukaan. Huomioitava kuitenkin, että kyseessä ns. globaali asetus eli osoitteen on käytävä kaikille kimpan kirjastoille.
 
 ### StaffLoginLibraryBasedOnIP
 
@@ -171,20 +174,29 @@ Aseta henkilökunnan kirjautumiskirjasto automaattisesti, jos heidän nykyinen I
 * Ei
 * Kyllä
 
+Suositus: Kimpan päätöksen mukaan ja testattava hyvin ennen käyttöönottoa. Vaatinee yhteistyötä myös kunnan IT-osaston kanssa, kun selvitetään tarvittavat IP-osoitteet.
+
 ### StaffLoginRestrictLibraryByIP
 
-Rajoita kirjautumisessa Kirjasto-valikon sisältö käyttäjän tietokoneen IP-osoitteen perusteella. Rajoita kirjastoihin, jotka ovat kirjastojen ylläpidossa kirjastolle määritetyn IP-osoiteavaruuden sisällä ja kirjastoihin, joilla ei ole IP-osoiterajoitusta: _____ Linkki kirjastojen ylläpitoon](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/branches.pl) Käyttäjät voivat valita kirjautumiskirjastonsa vain, jos heillä on "loggedinlibrary"-käyttäjäoikeus. Tämä asetus ohittaa StaffLoginLibraryBasedOnIP-järjestelmäasetuksen. Jos useammalla kirjastoyksiköllä on sama IP-osoite, käytetään aakkosissa ensimmäistä kirjastoyksikköä.
+Rajoita kirjautumisessa Kirjasto-valikon sisältö käyttäjän tietokoneen IP-osoitteen perusteella. Rajoita kirjastoihin, jotka ovat kirjastojen ylläpidossa kirjastolle määritetyn IP-osoiteavaruuden sisällä ja kirjastoihin, joilla ei ole IP-osoiterajoitusta: _____ Linkki kirjastojen ylläpitoon. Käyttäjät voivat valita kirjautumiskirjastonsa vain, jos heillä on "loggedinlibrary"-käyttäjäoikeus. Tämä asetus ohittaa StaffLoginLibraryBasedOnIP-järjestelmäasetuksen. Jos useammalla kirjastoyksiköllä on sama IP-osoite, käytetään aakkosissa ensimmäistä kirjastoyksikköä.
 
 * Ei
 * Kyllä
+
+Suositus: Kimpan päätöksen mukaan ja testattava hyvin ennen käyttöönottoa. Vaatinee yhteistyötä myös kunnan IT-osaston kanssa, kun selvitetään tarvittavat IP-osoitteet.
+
 
 ### UpdateItemLostStatusWhenPaid
 
 Päivitä niteen tilaksi _____ kun maksut maksetaan. 
 
+Suositus: Kimpan päätöksen mukaan. Vaatii sen, että käytössä on myös DefaultLongOverdueChargeValue -järjestelmäasetus.
+
 ### UpdateItemLostStatusWhenWriteoff
 
 Päivitä niteen tilaksi _____ kun maksut poistetaan. 
+
+Suositus: Kimpan päätöksen mukaan. Vaatii sen, että käytössä on myös DefaultLongOverdueChargeValue -järjestelmäasetus.
 
 ### WaitingNotifyAtCheckout
 
@@ -193,10 +205,10 @@ _____ henkilökuntaa lainattaessa, jos asiakkaalla on noudettavia varauksia.
 * Älä huomauta
 * Huomauta
 
-HUOM! Tämä asetus ei toimi oikein. Se huomauttaa kaikkia asiakkaita, vaikka heillä ei olisi noudettavia varauksia.
+Suositus: Tämä asetus ei toimi oikein. Se huomauttaa kaikkia asiakkaita, vaikka heillä ei olisi noudettavia varauksia. Ei käyttöön ennen kuin toiminto on korjattu versioon 24.05.
 
 ## Poistetut järjestelmäasetukset
 
-* ILLModuleCopyrightClearance moved into HTML customizations
-* AutoLocation replaced by StaffLoginLibraryBasedOnIP
-* OPACAuthorIdentifiers replaced by OPACAuthorIdentifiersAndInformation
+* ILLModuleCopyrightClearance siirretty HMTL-muokkauksiin
+* AutoLocation korvattu asetuksella StaffLoginLibraryBasedOnIP
+* OPACAuthorIdentifiers korvattu asetuksella OPACAuthorIdentifiersAndInformation
