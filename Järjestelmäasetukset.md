@@ -68,17 +68,23 @@ Suositus: Salli
 
 ### ESPreventAutoTruncate
 
-Lista hakukentistä (indekseistä) (erotettuna | tai , -merkeillä), joita ei saa katkaista automaattisesti Elasticsearchissä vaikka [QueryAutoTruncate](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate) olisi päällä: _____
+Lista hakukentistä (indekseistä) (erotettuna | tai , -merkeillä), joita ei saa katkaista automaattisesti Elasticsearchissä vaikka QueryAutoTruncate olisi päällä: _____
 
 Esim. barcode|control-number|control-number-identifier|date-of-acquisition|date-of-publication|date-time-last-modified|identifier-standard|isbn|issn|itype|lc-card-number|number-local-acquisition|other-control-number|record-control-number
 
+Suositus: pitää testata vielä, miten vaikuttaa esim. isbn/issn-hakuihin.
+
 ### EmailFieldSelection
 
-Kun [EmailFieldPrimary](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary) on asetettu 'valittuja sähköpostiosoitteita', lähetä sähköpostit kaikkiin sähköpostiosoitteisiin valituista kentistä: _____
+Kun EmailFieldPrimary -järjestelmäasetukseen on asetettu 'valittuja sähköpostiosoitteita', lähetä sähköpostit kaikkiin sähköpostiosoitteisiin valituista kentistä: _____
+
+Suositus: testattava
 
 ### HoldRatioDefault
 
 Aseta Varauksia per nide -raportin varausten suhteeksi oletuksena _____. 
+
+Suositus: kimpan päätöksen mukaan
 
 ### OPACAuthorIdentifiersAndInformation
 
