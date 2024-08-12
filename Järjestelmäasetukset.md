@@ -102,9 +102,13 @@ Näytä nämä tekijöiden ja muiden tekijöiden tiedot verkkokirjaston perustie
 
 Huomioi: Tekijöiden ja muiden tekijöiden tunnisteet - osakentässä (024$2) käytettävät koodit ovat tällä hetkellä: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID).
 
+Suositus: Koskee Kohan verkkokirjastoa, ei tarpeellinen
+
 ### PlaceHoldsOnOrdersFromSuggestions
 
 Älä tee varausta / Tee varaus kun tilaus tehdään hankintaehdotuksen pohjalta.
+
+Suositus: Tilauksia taidetaan tehdä aika vähän käyttäen pohjana Kohaan tallennettuja hankintaehdotuksia, joten tarve lienee aika marginaalinen. Kimpan päätöksen mukaan.
 
 ### PurgeListShareInvitesOlderThan
 
@@ -120,7 +124,7 @@ Varoitus: Hyväksymättömät yksityisten listojen jaot poistetaan käyttäen n�
 
 HUOM: Tämä järjestelmäasetus vaatii misc/cronjobs/cleanup_database.pl -cronjobin. Pyydä ylläpitäjiä ajastamaan se. 
 
-HUOM2: Vaatii Kohan oman verkkokirjaston käytön
+Suositus: Vaatii Kohan oman verkkokirjaston käytön, joten ei tarpeen.
 
 ### RESTAPIRenewalBranch
 
@@ -133,6 +137,7 @@ Käytä _____ REST APIn kautta tehdyn uusinnan kirjastokoodina tilastoinnissa.
 * NULL
 * asiakkaan kotikirjastoa
 
+Suositus: pitää testata, korvaako tämä Koha-Suomen muutoksen [OpacRenewalBranch-asetukseen liittyen](https://github.com/KohaSuomi/Koha-24.05/issues/22)
 
 ### RedirectToSoleResult
 
@@ -141,10 +146,13 @@ ______ hakutulos teoksen tietoihin verkkokirjastossa ja virkailijaliittymässä,
 * Ohjaa
 * Älä ohjaa
 
+Suositus: Kimpan päätöksen mukaan. Kummassakin vaihtoehdossa on omat hyvät puolensa.
 
 ### SCOBatchCheckoutsValidCategories
 
 Asiakastyypit, joille on sallittu erälainaus Kohan itsepalvelulainauksessa: _____
+
+Suositus: Tutkittava, tukeeko Koha-Suomen omaa räätälöityä itsepalvelulainaus-toimintoa. Erälainaus tarvitsee kaveriksi RFID-tarrat. Kimpan päätöksen mukaan.
 
 ### SMSSendAdditionalOptions
 
