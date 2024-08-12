@@ -117,15 +117,58 @@ Käytä _____ REST APIn kautta tehdyn uusinnan kirjastokoodina tilastoinnissa.
 * asiakkaan kotikirjastoa
 
 
-* RedirectToSoleResult
-* SCOBatchCheckoutsValidCategories
-* SMSSendAdditionalOptions
-* SerialsDefaultEmailAddress
-* StaffLoginLibraryBasedOnIP
-* StaffLoginRestrictLibraryByIP
-* UpdateItemLostStatusWhenPaid
-* UpdateItemLostStatusWhenWriteoff
-* WaitingNotifyAtCheckout
+### RedirectToSoleResult
+
+______ hakutulos teoksen tietoihin verkkokirjastossa ja virkailijaliittymässä, jos haku palauttaa vain yhden tuloksen. 
+
+* Ohjaa
+* Älä ohjaa
+
+
+### SCOBatchCheckoutsValidCategories
+
+Asiakastyypit, joille on sallittu erälainaus Kohan itsepalvelulainauksessa: _____
+
+### SMSSendAdditionalOptions
+
+Jos SMS:Send-ajuri vaatii muitakin asetuksia kuin käyttäjänimen ja salasanan, lisää ne alle YAML-muotoisina avain/arvopareina: 
+
+### SerialsDefaultEmailAddress
+
+Käytä lähettäjäosoitteena kun lähetetään reklamaatioita kausijulkaisuista.
+Jos tämä jätetään tyhjäksi, käytetään ensimmäistä määriteltyä osoitetta tästä listasta: kirjaston sähköpostiosoite, [KohaAdminEmailAddress](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress).
+
+
+### StaffLoginLibraryBasedOnIP
+
+Aseta henkilökunnan kirjautumiskirjasto automaattisesti, jos heidän nykyinen IP-osoitteensa vastaa kirjaston asetuksia: ____ Huomioi: Jos IP-osoitteet ovat osittain päällekäisiä, käytetään ensimmäistä vastaavaa. Tämä asetus ohitetaan StaffLoginRestrictLibraryByIP-järjestelmäasetuksella. Jos useammalla kirjastoyksiköllä on sama IP-osoite, käytetään aakkosissa ensimmäistä kirjastoyksikköä.
+
+* Ei
+* Kyllä
+
+### StaffLoginRestrictLibraryByIP
+
+Rajoita kirjautumisessa Kirjasto-valikon sisältö käyttäjän tietokoneen IP-osoitteen perusteella. Rajoita kirjastoihin, jotka ovat kirjastojen ylläpidossa kirjastolle määritetyn IP-osoiteavaruuden sisällä ja kirjastoihin, joilla ei ole IP-osoiterajoitusta: _____ Linkki kirjastojen ylläpitoon](https://outi-next.koha-suomi.fi/cgi-bin/koha/admin/branches.pl) Käyttäjät voivat valita kirjautumiskirjastonsa vain, jos heillä on "loggedinlibrary"-käyttäjäoikeus. Tämä asetus ohittaa StaffLoginLibraryBasedOnIP-järjestelmäasetuksen. Jos useammalla kirjastoyksiköllä on sama IP-osoite, käytetään aakkosissa ensimmäistä kirjastoyksikköä.
+
+* Ei
+* Kyllä
+
+### UpdateItemLostStatusWhenPaid
+
+Päivitä niteen tilaksi _____ kun maksut maksetaan. 
+
+### UpdateItemLostStatusWhenWriteoff
+
+Päivitä niteen tilaksi _____ kun maksut poistetaan. 
+
+### WaitingNotifyAtCheckout
+
+_____ henkilökuntaa lainattaessa, jos asiakkaalla on noudettavia varauksia. 
+
+* Älä huomauta
+* Huomauta
+
+HUOM! Tämä asetus ei toimi oikein. Se huomauttaa kaikkia asiakkaita, vaikka heillä ei olisi noudettavia varauksia.
 
 ## Poistetut järjestelmäasetukset
 
