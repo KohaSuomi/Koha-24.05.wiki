@@ -121,6 +121,8 @@ Huom! Tämä toimii ainakin sandboxissa väärin. Ilmoitus tulee kaikille asiakk
 
 1.8.2024: Tähän on korjaus bugissa [37055](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37055), tällä hetkellä viety versioon 24.11.
 
+Pääkäyttäjien viikkopalaveri 13.8.2024: Tälle ominaisuudelle ei ole kiireellistä tarvetta ottaa käyttöön, joten odotetaan versioon 24.11.
+
 This enhancement adds a new system preference, WaitingNotifyAtCheckout, that generates a pop-up in the circulation module alerting staff that the patron they are checking out items to also has holds waiting for them.
 
 ### Noutoa odottavien varausten raportin taulukoille voi määrittää oletusjärjestämissarakkeen
