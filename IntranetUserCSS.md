@@ -11,6 +11,7 @@ Pvm | Huomautus
 31.7.2024 | Lisätty Asiakastietojen vapaaehtoisiin Noutomuistutuksen piilotus tiedot-sivulta.
 31.7.2024 | Lisätty Tiedonhaun vapaaehtoisiin Piilota inventaarionumero-sarake nidehaun tuloksissa.
 7.8.2024 | Lisätty Muita-osion suositeltaviin Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa.
+16.8.2024 | Muutettu toisen Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti -rimpsun kuvaus muotoon  Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön
 
 ## Asiakastiedot
 
@@ -597,13 +598,13 @@ body#circ_request.catalog div#requestspecific_filter:after {
 ```
 
 ```
-/* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti */
+/* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti */
 body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
 ```
 
 Uusi versioon 24.05
 ```
-/* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti */
+/* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön */
 body#circ_waitingreserves.circ a#holdscancelled-tab { display: none; }
 ```
 
