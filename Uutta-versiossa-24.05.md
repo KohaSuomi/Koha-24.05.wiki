@@ -478,15 +478,17 @@ Hakukoneen asetuksissa (Elasticsearch) voi jatkossa lisätä hakuindeksejä. Aie
 
 ### Tuki määritellä uudelleenindeksoitavat bibliot rebuild_elasticsearch.pl -skriptille
 
- [35345](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35345) Pass custom SQL to rebuild_elasticsearch.pl to determine which records to index
+[35345](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35345) Pass custom SQL to rebuild_elasticsearch.pl to determine which records to index
 
-This adds a --where parameter to the rebuild_elasticsearch.pl script that allows to flexibly select the records for reindexing with SQL. Examples would be the authority type or ranges and lists of biblionumbers and authids.
+Tämä lisää --where -parametrin rebuild_elasticsearch.pl skriptiin, jolloin sillä voi joustavammin valita SQL:llä, mitä tietueita indeksoidaan. Esimerkiksi auktoriteettityyppejä tai biblionumber-välejä.
 
 ### Fasetin kytkeminen auktorisoituun arvoon
 
 [36396](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36396) Link facet with authorised value category
 
 Hakukoneen asetuksissa (Elasticsearch) voi jatkossa kytkeä Fasetin auktorisoituun arvoon. Tämä on tarpeen esim. mtype - Material type (Aineistotyypit) fasetille, jotta hakutuloksissa fasetissa näytetään aineistotyyppien kuvaukset eikä tunniste.
+
+Tämä ominaisuus on riippuvainen Bugista 35138 – configuration of facets with Elasticsearch
 
 ### Aktiivisille ja virheellisille isbn:lle yhteinen indeksi
 
@@ -500,11 +502,9 @@ Tämä lisää uuden hakuindeksin isbn-all Elasticsearchin hakuindekseihin. Siih
 
 [32256](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32256) Self checkout batch mode
 
-This new feature allows more than one item to be scanned and processed at once in Koha’s self-checkout module. This feature uses the existing BatchCheckouts and BatchCheckoutsValidCategories system preferences to determine if batch checkouts should be allowed.
+Tämä toiminnallisuus mahdollistaa erälainauksen käyttämisen Kohan itsepalvelulainauksessa. Toiminto käyttää järjestelmäasetuksia BatchCheckouts ja BatchCheckoutsValidCategories määrittämään, onko erälainaus sallittua.
 
-NOTE: The items in the batch are handled one-by-one, so if any item in the batch requires confirmation (for example, to be renewed or returned) or is impossible to check out, the process will stop at that item. Any items earlier in the list will be processed, but any items coming after in the list will be ignored.
-
-This feature depends on Bug 35138 – configuration of facets with Elasticsearch
+Huomioi: Niteet käsitellään yksi kerrallaan, joten jos vastaan tulee nite, jonka lainaus vaatii kuittauksen, pysähtyy lainausprosessi siihen. Sitä aiemmat niteet tulee käsiteltyä, mutta sen jälkeiset jätetään huomiotta.
 
 ## Kausijulkaisut
 
