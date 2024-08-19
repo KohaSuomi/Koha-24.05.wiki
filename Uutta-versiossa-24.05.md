@@ -512,7 +512,13 @@ Huomioi: Niteet käsitellään yksi kerrallaan, joten jos vastaan tulee nite, jo
 
 [32392](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32392) Ability to skip forward serial issues when receiving double (or more) issue
 
-This adds a new button to the serial collection page that allows to create a new issue while skipping several issues in between. The skipped issues will not be created. This can help when multiple issues need to be combined into one.
+
+
+Tämä lisää kausijulkaisujen ylläpidossa kausijulkaisun numerohistoria-sivulle uuden napin _Ohita numerot ja luo seuraava_, jolla pystyy uutta numeroa luodessa ohittamaan määritetyn määrän numeroita. Ohitettuja numeroita ei luoda. Tämä helpottaa, kun pitää yhdistää useampi numero yhdeksi.
+
+![kuva](https://github.com/user-attachments/assets/95f29db1-01d4-45f2-8f57-114d7b1b96a2)
+
+![kuva](https://github.com/user-attachments/assets/d0226d9f-af2d-4837-847f-b769304503fa)
 
 ### Numerointikaavaan tuki julkaisupäivälle
 
