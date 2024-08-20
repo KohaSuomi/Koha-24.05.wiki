@@ -552,6 +552,7 @@ Vähän niteitä
 * Haku ja sarakkeiden suodatus toimii kirjastojen/hyllypaikkojen/kokoelmakoodien tunnisteilla, ei niiden kuvauksilla (ainakin tällä hetkellä).
 * Tila-sarakkeen mukaan ei pysty hakemaan/suodattamaan.
 * Jos niteitä on vähän, Haku-laatikko ei tule automaattisesti näkyviin, vaan pitää ensin klikata Näytä rajaukset -linkkiä.
+* Jos yhdelläkään teoksen niteellä ei ole jonkin sarakkeen tietoa, piilottuu sarake automaattisesti. Esim. alemmassa kuvassa Kokoelma-sarake.
 
 ### Asiakashaut modaaliin popparin sijaan
 
