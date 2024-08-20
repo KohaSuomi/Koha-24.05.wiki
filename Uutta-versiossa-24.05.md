@@ -512,19 +512,17 @@ Huomioi: Niteet käsitellään yksi kerrallaan, joten jos vastaan tulee nite, jo
 
 [32392](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32392) Ability to skip forward serial issues when receiving double (or more) issue
 
-
-
 Tämä lisää kausijulkaisujen ylläpidossa kausijulkaisun numerohistoria-sivulle uuden napin _Ohita numerot ja luo seuraava_, jolla pystyy uutta numeroa luodessa ohittamaan määritetyn määrän numeroita. Ohitettuja numeroita ei luoda. Tämä helpottaa, kun pitää yhdistää useampi numero yhdeksi.
 
 ![kuva](https://github.com/user-attachments/assets/95f29db1-01d4-45f2-8f57-114d7b1b96a2)
 
 ![kuva](https://github.com/user-attachments/assets/d0226d9f-af2d-4837-847f-b769304503fa)
 
-### Numerointikaavaan tuki julkaisupäivälle
+### Numerointikaavaan tuki julkaisupäivän "osille"
 
 [35646](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35646) Allow using the publication date parts for serial numbering
 
-This adds some new placeholders to be used within the numbering pattern of a subscription: {Year}, {Day}, {DayName}, {Month}, {MonthName}. They will be automatically replaced with the corresponding value derived from the publication date of the issue when its received.
+Tämä muutos lisää numerointikaavoihin uusia "paikanvaraajia": {Year}, {Day}, {DayName}, {Month}, {MonthName}. Ne korvautuvat automaattisesti niitä vastaavilla tiedoilla julkaisupäivästä, kun numero otetaan vastaan.
 
 ## Virkailijaliittymä
 
@@ -532,13 +530,28 @@ This adds some new placeholders to be used within the numbering pattern of a sub
 
 [30623](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30623) Copy permissions from one user to another
 
-This enhancement makes it a lot easier to create staff users with similar or identical permission profiles by allowing it to copy the permission settings from one user to another.
+Tämä toiminto mahdollistaa käyttäjäoikeuksien kopioimisen käyttäjältä toiselle.
+
+![kuva](https://github.com/user-attachments/assets/0903d3ee-014f-4f28-be9f-a60bbddf3463)
 
 ### Niteiden nouto REST APIn kautta tietueen perustiedot-näytöllä
 
 [33568](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33568) Use the REST API to display items on the biblio detail view
 
-This enhancement completely rewrites the display of the items table on the bibliographic record detail view.The filtering, ordering and pagination of this table are now done using the REST API endpoint which will fix performance issues for records with many items.
+Nidetietojen haku tietueen perustiedot-näytölle on uudistettu täysin ja se tapahtuu nyt REST-apin kautta. Nidetaulun suodatus, järjestely ja sivutus tehdään APIn avulla.
+
+Paljon niteitä
+![kuva](https://github.com/user-attachments/assets/adda5c5b-0ff6-4275-befc-a78ba0db25a0)
+
+Vähän niteitä
+![kuva](https://github.com/user-attachments/assets/f9e51731-36e7-407f-a297-e6c21d4581e1)
+
+
+* Jos niteitä on paljon, sivutetaan ne.
+* Näytettävien niteiden määrän/sivu voi valita nidetaulukon yläpuolelta.
+* Haku ja sarakkeiden suodatus toimii kirjastojen/hyllypaikkojen/kokoelmakoodien tunnisteilla, ei niiden kuvauksilla (ainakin tällä hetkellä).
+* Tila-sarakkeen mukaan ei pysty hakemaan/suodattamaan.
+* Jos niteitä on vähän, Haku-laatikko ei tule automaattisesti näkyviin, vaan pitää ensin klikata Näytä rajaukset -linkkiä.
 
 ### Asiakashaut modaaliin popparin sijaan
 
