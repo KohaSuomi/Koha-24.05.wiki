@@ -604,6 +604,10 @@ Tämä lisää "Takaisin ylös" -napin Kohan oikeaan alareunaan. Se tulee näkyv
 
 [36582](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36582) Add option to set library, desk, and register from user menu
 
+Käyttäjä-valikkoon oikeaan yläreunaan on lisätty mahdollisuus vaihtaa kirjautumiskirjasto. Lisäksi siellä onnistuu tiskin ja kassan vaihto, mutta ne ominaisuudet eivät ole meillä käytössä.
+
+![kuva](https://github.com/user-attachments/assets/9e64f72b-81cb-4efa-be02-3fa76f35381e)
+
 ## Ylläpito
 
 ### Tietuelähteet
@@ -620,5 +624,11 @@ Tietuelähteille on Ylläpidossa oma osionsa, jossa ne voi määrittää. Tietue
 
 [25159](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25159) Action logs should be stored in JSON (and as a diff of the change)
 
-This is the first step to improve and standardize the way we log information in the action log tables. In order to achieve this a new column diff is added to the action_logs table. This is used to store a diff of the changes to an object in JSON syntax.
+Tämä on ensimmäinen askel parantaa ja standardisoida tapaa, miten tietoja tallennetaan action logs -tauluun. Sinne on lisätty uusi diff-sarake, johon tallennetaan JSON-muodossa tieto, mitä tietoja muuttui miksikin. diff-sarakkeen tiedon näkee tällä hetkellä vain SQL-raportilla katsottuna.
+
+![kuva](https://github.com/user-attachments/assets/aa4c3edb-5c30-4816-b196-cf3d910ef2df)
+
+
+![kuva](https://github.com/user-attachments/assets/17fbad9f-4407-4d13-8811-5d32aed63323)
+
 
