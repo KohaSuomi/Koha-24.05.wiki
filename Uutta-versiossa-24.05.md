@@ -107,39 +107,51 @@ Lainaus ja palautus -osiossa Siirto-toiminnossa on mahdollista tulostaa kuljetus
 
 This improves the confirmation message when multiple holds are cancelled to include the number of holds to be cancelled.
 
+Tämä muutos ei näy meillä, koska meillä on käytössä oma varausten sivutus. Meillä kuitenkin on lisätty poiston vahvistuspoppariin tieto, mitkä varaukset poistetaan:
+
+![kuva](https://github.com/user-attachments/assets/386b207c-901b-4fe4-bf61-ed9ef53bafca)
+
+Varausten tunnisteet tulevat näkyviin poppariin sitä mukaa, kun niitä poistetaan.
+
 ### Ennakkovaraukset näkyviin asiakkaan tietoihin
 
 [33737](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33737) Add bookings to patron details
 
-This enhancement exposes a patron’s bookings in their details page in the staff interface.
+Tämä muutos lisää asiakkaan Tiedot-sivulle näkyviin Lainat-osioon uuden välilehden _Ennakkovaraukset_. IntranetUserCSS-wikissä on piilotus tälle välilehdelle.
 
 ### Huomauta virkailijaa noudettavista varauksista lainatessa
 
 [34668](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34668) Notify staff with a pop-up about waiting holds for a patron when checking out
 
-Huom! Tämä toimii ainakin sandboxissa väärin. Ilmoitus tulee kaikille asiakkaille aina lainatessa, vaikka asiakkaalla ei olisi edes varausta.
+Tämä lisää uuden järjestelmäasetuksen WaitingNotifyAtCheckout, jolla voi valita, huomautetaanko virkailijaa popparilla asiakkaan noudettavista varauksista.
+
+Huom! Tämä toimii tällä hetkellä väärin. Ilmoitus tulee kaikille asiakkaille aina lainatessa, vaikka asiakkaalla ei olisi edes varausta.
 
 1.8.2024: Tähän on korjaus bugissa [37055](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37055), tällä hetkellä viety versioon 24.11.
 
 Pääkäyttäjien viikkopalaveri 13.8.2024: Tälle ominaisuudelle ei ole kiireellistä tarvetta ottaa käyttöön, joten odotetaan versioon 24.11.
 
-This enhancement adds a new system preference, WaitingNotifyAtCheckout, that generates a pop-up in the circulation module alerting staff that the patron they are checking out items to also has holds waiting for them.
-
 ### Noutoa odottavien varausten raportin taulukoille voi määrittää oletusjärjestämissarakkeen
 
 [36096](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36096) Add ability to select default sort and display length for tables on ‘Holds awaiting pickup’ page
+
+Tämä lisää mahdollisuuden määrittää oletussarakkeen järjestämiselle Noudettavissa olevat varaukset -raportille Lainat ja palautukset -osiossa.
+
+![kuva](https://github.com/user-attachments/assets/3a3e88dd-4392-4b2c-ade8-d3486e37ca4b)
+
+![kuva](https://github.com/user-attachments/assets/9ea37320-0c66-4660-8912-fb0172bd60b5)
 
 ### Ennakkovaraukselle lisätty noutopaikka
 
 [36120](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36120) Add pickup locations to bookings
 
-This enhancement adds the requirement to pick a pickup location when placing a booking.
+Tämä lisää mahdollisuuden valita ennakkovaraukselle noutopaikan.
 
 ### Ennakkovarausta tehdessä näkee kalenterissa ajat, jolloin nide on jo ennakkovarattu
 
 [36373](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36373) Show existing bookings in datepicker
 
-With this change it’s possible to see the dates an item is already booked for within the calendar widget when creating a new booking. The booked dates will show with a little blue dot.
+Tämä lisää mahdollisuuden nähdä ennakkovarausta tehdessä kalenterissa, milloin niteeseen kohdistuu jo ennakkovaraus. Varatut ajat näkyvät pienillä sinisillä palloilla.
 
 ### Kirjastoille aukioloajat, jotka voidaan ottaa huomioon tuntilainoja lainatessa
 
@@ -187,6 +199,8 @@ Uudella ‘HoldRatioDefault’-järjestelmäasetuksella voi määrittää Varauk
 
 [31981](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31981) Add classes to each NEEDSCONFIRM message for easier styling in circ/circulation.tt
 
+Tämä lisää erilaisille “needs confirmation” -viesteille viestikohtaisen tunnisteen, jolloin niihin on helpompi kohdistaa erilaisia CSS- ja JQuery-muutoksia.
+
 This patch adds a unique class to each “needs confirmation” message shown in circulation. Previously the only selector for any circulation message needing confirmation was #circ_needsconfirmation, so CSS or jQuery targeting only a single specific message was not easy to do.With this patch you can directly target the new unique class selector for the specific message found behind the class element .needsconfirm.
 
 ### Varausjono-raportin luontiin optimointia
@@ -199,7 +213,10 @@ Meillä ei käytetä tätä, mutta mielenkiinnosta muistiin.
 
 [36559](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36559) Transport cost matrix update helpers
 
-With a lot of columns and rows the transport cost matrix got hard to edit. This patch makes it so that the header column and row are fixed and will always remain visible while editing.
+Jos kuljetusten painomatriisissa on paljon rivejä ja sarakkeita, on sitä hankala muokata. Tämä muuttaa taulukon sellaiseksi, että otsikkorivit ja -sarakkeet pysyvät näkyvillä, kun taulukkoa rullaa alas tai oikealle.
+
+![kuva](https://github.com/user-attachments/assets/50b177c1-3e38-4fe8-aa96-b9ed7d98759c)
+
 
 ## Viestit
 
