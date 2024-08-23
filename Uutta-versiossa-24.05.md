@@ -283,6 +283,14 @@ This implements a style field for each template to allow for advanced CSS custom
 
 ## Asiakkaat
 
+### Asiakashaut modaaliin popparin sijaan
+
+[35329](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35329) Move patron searches to a modal
+
+Asiakashaut, jotka olivat aiemmin popup-ikkunassa on nyt muutettu modaaleiksi. Esimerkiksi: takaajan lisääminen huollettavalle
+
+![kuva](https://github.com/user-attachments/assets/2cd02195-8969-4f02-8cbb-3a0333dc5d02)
+
 ### Muutokset rajoituksiin lokittumaan
 
 [25996](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25996) Changes to restrictions should be logged
@@ -347,6 +355,14 @@ Päivämääriä voi syöttää nyt käyttäen seuraavia erottimia: ‘/’ tai 
 [35356](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35356) SMS number field shows on moremember.pl even when null
 
 Tiedot-sivulla piilotetaan Tekstiviesti numeroon -otsikko, jos asiakkaalla ei ole kyseisessä kentässä numeroa.
+
+### Kortti kadonnut -rajoitusilmoituksen kohdalle muokkaa-nappi
+
+[36440](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36440) Add edit buttons for patron flags in attention box
+
+Tämä lisää asiakkaan huomautuksissa Kortti kadonnut -rajoitusilmoituksen kohdalle muokkaa-napin, josta pääsee suoraan muokkaamaan kyseistä tietoa.
+
+![kuva](https://github.com/user-attachments/assets/c42b079d-e1c9-4e6a-a909-2cbb1fe12780)
 
 
 ## Liitännäiset
@@ -428,6 +444,27 @@ Kun raportin tulokset lataa tiedostoksi, tulee tiedoston nimeen mukaan raportin 
 
 ## Tiedonhaku
 
+### Niteiden nouto REST APIn kautta tietueen perustiedot-näytöllä
+
+[33568](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33568) Use the REST API to display items on the biblio detail view
+
+Nidetietojen haku tietueen perustiedot-näytölle on uudistettu täysin ja se tapahtuu nyt REST-apin kautta. Nidetaulun suodatus, järjestely ja sivutus tehdään APIn avulla.
+
+Paljon niteitä
+![kuva](https://github.com/user-attachments/assets/adda5c5b-0ff6-4275-befc-a78ba0db25a0)
+
+Vähän niteitä
+![kuva](https://github.com/user-attachments/assets/f9e51731-36e7-407f-a297-e6c21d4581e1)
+
+
+* Jos niteitä on paljon, sivutetaan ne.
+* Näytettävien niteiden määrän/sivu voi valita nidetaulukon yläpuolelta.
+* Haku ja sarakkeiden suodatus toimii kirjastojen/hyllypaikkojen/kokoelmakoodien tunnisteilla, ei niiden kuvauksilla (ainakin tällä hetkellä).
+* Tila-sarakkeen mukaan ei pysty hakemaan/suodattamaan.
+* Jos niteitä on vähän, Haku-laatikko ei tule automaattisesti näkyviin, vaan pitää ensin klikata Näytä rajaukset -linkkiä.
+* Jos yhdelläkään teoksen niteellä ei ole jonkin sarakkeen tietoa, piilottuu sarake automaattisesti. Esim. alemmassa kuvassa Kokoelma-sarake.
+
+
 ### Nidenumero eli itemnumber mukaan csv-tiedostoon nidehaussa
 
 [26654](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26654) Add item number column to item search results and CSV export
@@ -496,6 +533,14 @@ Tämä ominaisuus on riippuvainen Bugista 35138 – configuration of facets with
 
 Tämä lisää uuden hakuindeksin isbn-all Elasticsearchin hakuindekseihin. Siihen on mäpättynä validit, perutut ja virheelliset ISBN:t.
 
+### Nidetilat erillisille riveille
+
+[35707](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35707) Item statuses in the holdings table on biblio details should appear one per line
+
+Jos niteellä on useampi näytettävä "tila", näytetään ne tietueen perustiedot-näytön kokoelma-taulukossa jatkossa eri riveillä selkeyttäen täten näkymää.
+
+![kuva](https://github.com/user-attachments/assets/d86bb898-af5d-4114-9b50-ca719160fb01)
+
 ## Kohan itsepalvelulainaus
 
 ### Erälainaus
@@ -534,55 +579,26 @@ Tämä toiminto mahdollistaa käyttäjäoikeuksien kopioimisen käyttäjältä t
 
 ![kuva](https://github.com/user-attachments/assets/0903d3ee-014f-4f28-be9f-a60bbddf3463)
 
-### Niteiden nouto REST APIn kautta tietueen perustiedot-näytöllä
-
-[33568](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33568) Use the REST API to display items on the biblio detail view
-
-Nidetietojen haku tietueen perustiedot-näytölle on uudistettu täysin ja se tapahtuu nyt REST-apin kautta. Nidetaulun suodatus, järjestely ja sivutus tehdään APIn avulla.
-
-Paljon niteitä
-![kuva](https://github.com/user-attachments/assets/adda5c5b-0ff6-4275-befc-a78ba0db25a0)
-
-Vähän niteitä
-![kuva](https://github.com/user-attachments/assets/f9e51731-36e7-407f-a297-e6c21d4581e1)
 
 
-* Jos niteitä on paljon, sivutetaan ne.
-* Näytettävien niteiden määrän/sivu voi valita nidetaulukon yläpuolelta.
-* Haku ja sarakkeiden suodatus toimii kirjastojen/hyllypaikkojen/kokoelmakoodien tunnisteilla, ei niiden kuvauksilla (ainakin tällä hetkellä).
-* Tila-sarakkeen mukaan ei pysty hakemaan/suodattamaan.
-* Jos niteitä on vähän, Haku-laatikko ei tule automaattisesti näkyviin, vaan pitää ensin klikata Näytä rajaukset -linkkiä.
-* Jos yhdelläkään teoksen niteellä ei ole jonkin sarakkeen tietoa, piilottuu sarake automaattisesti. Esim. alemmassa kuvassa Kokoelma-sarake.
 
-### Asiakashaut modaaliin popparin sijaan
-
-[35329](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35329) Move patron searches to a modal
-
-The patron searches that formerly used a pop-up windows have been moved into a modal. Examples: patron search for routing lists, manager search for suggestions, guarantor search.
 
 ### Lähetettävät kuljetukset -raportti piiloon, jos Kiertokokoelma-toiminto on epäaktivoitu
 
 [35389](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35389) Hide ‘Transfers to send’ on circulation home page when stock rotation is disabled
 
-Currently, Transfers to send (on circulation) is only relevant when you enable StockRotation. To lower confusion, we hide the option if you did not enable that sytem preference.
+Lähetettävät kuljetukset -raportti on tarpeen vain, jos järjestelmäasetus StockRotation on aktivoitu. Jos se ei ole päällä, piilotetaan jatkossa Lähetettävät kuljetukset -raportti Lainaus ja palautus -sivulta.
 
-### Nidetilat erillisille riveille
 
-[35707](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35707) Item statuses in the holdings table on biblio details should appear one per line
-
-This fixes the display of item status column in the staff interface holdings table for a record. If there is more than one status to display, they are now displayed on separate lines, instead of running together as one continuous line.
 
 ### Takaisin ylös -nappula
 
 [35810](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35810) Add back to top button to the staff interface
 
-This adds a ‘back to the top’ button to the staff interface, similar to the one in the OPAC, that appears in the bottom right corner when scrolling down on pages.
+Tämä lisää "Takaisin ylös" -napin Kohan oikeaan alareunaan. Se tulee näkyville, kun rullaa sivua tarpeeksi alaspäin.
 
-Tämä näkyy meillä vasemmalla alhaalla, kun mennään ihan sivun loppuun.
+![kuva](https://github.com/user-attachments/assets/83f75eee-b1cc-4ce6-a31e-37f8acd7f7dd)
 
-### Kortti kadonnut -rajoitusilmoituksen kohdalle muokkaa-nappi
-
-[36440](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36440) Add edit buttons for patron flags in attention box
 
 ### Käyttäjä-valikkoon mahdollisuus vaihtaa kirjasto
 
