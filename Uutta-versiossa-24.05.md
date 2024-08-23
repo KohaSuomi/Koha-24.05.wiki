@@ -627,8 +627,3 @@ Tietuelähteille on Ylläpidossa oma osionsa, jossa ne voi määrittää. Tietue
 Tämä on ensimmäinen askel parantaa ja standardisoida tapaa, miten tietoja tallennetaan action logs -tauluun. Sinne on lisätty uusi diff-sarake, johon tallennetaan JSON-muodossa tieto, mitä tietoja muuttui miksikin. diff-sarakkeen tiedon näkee tällä hetkellä vain SQL-raportilla katsottuna.
 
 ![kuva](https://github.com/user-attachments/assets/aa4c3edb-5c30-4816-b196-cf3d910ef2df)
-
-
-![kuva](https://github.com/user-attachments/assets/17fbad9f-4407-4d13-8811-5d32aed63323)
-
-
