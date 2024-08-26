@@ -1,6 +1,6 @@
 ## 1. Käy läpi järjestelmäasetukset
 
-Pääkäyttäjät: Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttää apuna [Järjestelmäasetukset](https://github.com/KohaSuomi/Koha-24x/wiki/J%C3%A4rjestelm%C3%A4asetukset) -wikiä.
+Pääkäyttäjät: Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttää apuna [Järjestelmäasetukset](https://github.com/KohaSuomi/Koha-24.05/wiki/J%C3%A4rjestelm%C3%A4asetukset) -wikiä.
 
 ## 2. Testaa yhteisön ominaisuudet
 
