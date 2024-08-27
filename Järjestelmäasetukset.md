@@ -146,6 +146,8 @@ Käytä _____ REST APIn kautta tehdyn uusinnan kirjastokoodina tilastoinnissa.
 
 *Suositus*: pitää testata, korvaako tämä Koha-Suomen muutoksen [OpacRenewalBranch-asetukseen liittyen](https://github.com/KohaSuomi/Koha-24.05/issues/22)
 
+Tuntuisi korvaavan, joten suositus tähän Niteen lainannutta kirjastoa (tai OpacRenewalBranch-asetuksen mukaisesti, jos siinä jotain muuta perustellusti)
+
 ### RedirectToSoleResult
 
 ______ hakutulos teoksen tietoihin verkkokirjastossa ja virkailijaliittymässä, jos haku palauttaa vain yhden tuloksen. 
