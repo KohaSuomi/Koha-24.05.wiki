@@ -74,6 +74,13 @@ Esim. barcode|control-number|control-number-identifier|date-of-acquisition|date-
 
 *Suositus*: pitää testata vielä, miten vaikuttaa esim. isbn/issn-hakuihin.
 
+Tarviiko lisätä mtype? 
+* cd hakee myös cdrom
+* muu / muupainate
+* video / videokas / videopeli
+
+Muita tarpeen lisätä?
+
 ### EmailFieldSelection
 
 Kun EmailFieldPrimary -järjestelmäasetukseen on asetettu 'valittuja sähköpostiosoitteita', lähetä sähköpostit kaikkiin sähköpostiosoitteisiin valituista kentistä: _____
