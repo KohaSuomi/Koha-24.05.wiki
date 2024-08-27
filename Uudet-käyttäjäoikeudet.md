@@ -14,6 +14,8 @@
 
 * Antaa oikeuden hakea, listata ja katsella asiakkaita, mutta ei muokata niitä.
 
+HUOM! Jos käyttäjillä on ollut view_borrower_infos_from_any_libraries -oikeus, jotta näkisivät varausjonossa, kenelle varaus on, niin tämä oikeus korvaa sen. Käyttäjille pitää jatkossa antaa tämä oikeus.
+
 ## manage_record_sources
 
 * Antaa oikeuden muokata ylläpidossa Tietuelähteitä
