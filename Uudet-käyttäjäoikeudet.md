@@ -24,7 +24,7 @@ HUOM! Jos käyttäjillä on ollut view_borrower_infos_from_any_libraries -oikeus
 
 * Lähettää viestejä asiakkaille asiakastietojen Lisää viesti -toiminnossa.
 
-set_record_sources
+## set_record_sources
 
 * Antaa oikeuden asettaa tietuelähteen tunnisteen tietueelle.
 
