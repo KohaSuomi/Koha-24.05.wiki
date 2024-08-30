@@ -12,6 +12,7 @@ Pvm | Huomautus
 31.7.2024 | Lisätty Tiedonhaun vapaaehtoisiin Piilota inventaarionumero-sarake nidehaun tuloksissa.
 7.8.2024 | Lisätty Muita-osion suositeltaviin Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa.
 16.8.2024 | Muutettu toisen Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti -rimpsun kuvaus muotoon  Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön
+30.8.2024 | Lisätty Tiedonhaun vapaaehtoisiin Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle.
 
 ## Asiakastiedot
 
@@ -541,6 +542,11 @@ body#catalog_results.catalog img { max-width: 200px; }
 /* Isoiksi kirjaimiksi MARC21-kenttien otsikot */
 body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfield  {
         text-transform: uppercase; }
+```
+
+```
+/* Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle. */ 
+body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Vuosilukuja ei voi katkaista, jos käyttää <>-operaattoreita"; color:red; }
 ```
 
 ## Varaukset
