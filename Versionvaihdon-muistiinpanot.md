@@ -4,7 +4,7 @@
 * Otetaan checksum pois päältä
 * Pysäytetään prod-roolissa olevat kontit
 * Kopioidaan koha-next rootfs uudeksi koha-prod:iksi (koha-prod-next)
-* Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.22x
+* Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.23x
 * Nimetään koha-prod-next koha-prod:iksi
 * Nostetaan prod-kontit
 * Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
