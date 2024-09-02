@@ -1,15 +1,42 @@
-Tehdään seuraavat muutokset versionvaihdon yhteydessä:
+# Työjärjestys
 
-Asennetaan seuraavat uudet perl-moduulit:
+* Disabloidaan tuotannon cronit ettei ne yritä pinkoa pystyyn liian aikaisin kontin noston jälkeen
+* Otetaan checksum pois päältä
+* Pysäytetään prod-roolissa olevat kontit
+* Kopioidaan koha-next rootfs uudeksi koha-prod:iksi (koha-prod-next)
+* Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.22x
+* Nimetään koha-prod-next koha-prod:iksi
+* Nostetaan prod-kontit
+* Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
+  * jos ei, luodaan avain htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/' ja lisätään konfiin <bcrypt_setting>/<encryption_key>
+* Päivitetään tietokanta ajamalla `koha-suomi-utility/migration/updatedatabase22x_23x.pl`
+* Varmistetaan, että käännökset tulevat oikeasta haarasta
+* Varmistetaan, että konfissa on päivitetyt Elasticsearch-konfiguraatiotiedostolinkitykset ennen indeksointia.
+* Resetoidaan mäppäykset ja ajetaan uudelleenindeksoinnit.
+* Kopioidaan järjestelmäasetukset nexteiltä tuotantoon.
+* Päivitetään KOHA_MASTER asetus enviin.
+* Tarkistetaan tuotantojen `staffClientBaseURL` asetus ja vaihdetaan niihin oikeat osoitteet jos tarve.
+
+# Cronit
+
+* pysäytetään viestiliikenne su-iltana
+* ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
+* **Lisätään myöhemmin!** Kimppojen asiakasviestien käynnistäminen-tiketit 
+* ajetaan maksut
+* muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
+
+# Tehdään seuraavat muutokset versionvaihdon yhteydessä:
+
+**Asennetaan seuraavat uudet perl-moduulit:**
 * Algorithm::Munkres
 * HTML::FromANSI::Tiny
 
-Seuraavat moduulit voidaan tiputtaa:
+**Seuraavat moduulit voidaan tiputtaa:**
 * JSON::XS
 
-Siivotaan koha-conf.xml:stä seuraavat asetukset:
+**Siivotaan koha-conf.xml:stä seuraavat asetukset:**
 * finnaprefix
 
-Tehdään kantoihin seuraavat muutokset:
+**Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
 * Päivitetään items.datelastseen arvoksi "NULL", jos arvo on aiempi kuin "1921-01-01"
 * Päivitetään items.datelastborrowed arvoksi "NULL", jos arvo on "0000-00-00"
