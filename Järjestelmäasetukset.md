@@ -1,5 +1,7 @@
 ## Uudet järjestelmäasetukset
 
+Järjestelmäasetukset käytiin läpi pääkäyttäjien viikkopalaverissa 3.9.2024. [Tallenne löytyy Youtubesta Koha-Suomen kanavalta Live-videoista](https://www.youtube.com/live/KEd-2Mj1Mv8?si=8LKFUTiSBVIrh482).
+
 ### 1PageOrderPDFText
 
 Teksti, joka lisätään tilaustauluun englantilaisessa yhden sivun PDF-muotoisessa tilaustiedostossa. Huomioi: Käytä enteriä lisätäksesi rivinvaihtoja lauseisiin.
