@@ -13,6 +13,7 @@ Pvm | Huomautus
 7.8.2024 | Lisätty Muita-osion suositeltaviin Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa.
 16.8.2024 | Muutettu toisen Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti -rimpsun kuvaus muotoon  Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön
 30.8.2024 | Lisätty Tiedonhaun vapaaehtoisiin Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle.
+9.9.2024 | Muokattu Inventaarionumeron piilotusrimpsua, koska se piilotti virheellisesti nidetyyppi-sarakkeen sisällön.
 
 ## Asiakastiedot
 
@@ -496,9 +497,10 @@ span.results_summary.actionnote { display: none; }
 #catalog_advsearch #subtype { display:none; }
 ```
 
+Muuttunut versioon 24.05
 ```
 /* Piilota inventaarionumero-sarake nidehaun tuloksissa */
-body#catalog_itemsearch.catalog td:nth-child(13) { display: none; }
+body#catalog_itemsearch.catalog td:nth-child(14) { display: none; }
 body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 ```
 
