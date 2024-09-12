@@ -37,6 +37,8 @@
 **Siivotaan koha-conf.xml:stä seuraavat asetukset:**
 * finnaprefix
 
+**Siivotaan tietokantatriggereiden omistajuudet tiketin [1321](https://github.com/KohaSuomi/Koha/issues/1321) mukaan.
+
 **Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
 * Päivitetään items.datelastseen arvoksi "NULL", jos arvo on aiempi kuin "1921-01-01"
 * Päivitetään items.datelastborrowed arvoksi "NULL", jos arvo on "0000-00-00"
