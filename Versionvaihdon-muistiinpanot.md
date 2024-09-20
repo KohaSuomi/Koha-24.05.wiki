@@ -49,5 +49,5 @@
 
 # Muuta
 
-* EditX-plugin pullittava (EAN-täsmäytys)
+* EditX-plugin pullittava (EAN-täsmäytys) ja kannoista pudotettava EAN-triggeri
 * IntranetJS-pluginit asennettava tuotantoihin. Konfiguraatiot tulevat nexteiltä.
