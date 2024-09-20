@@ -27,6 +27,7 @@
 
 # Plugarit
 * Seuraavat plugarit vaihdetaan käyttämään tuotantohaaraa 24.xx: 
+* Tarratulostusplugin 24-branchiin (js-skriptit mukana)
 
 # Tehdään seuraavat muutokset versionvaihdon yhteydessä:
 
@@ -48,6 +49,5 @@
 
 # Muuta
 
-Tarratulostusplugin 24-branchiin (js-skriptit mukana)
-EditX-plugin pullittava (EAN-täsmäytys)
-IntranetJS-pluginit asennettava tuotantoihin. Konfiguraatiot tulevat nexteiltä.
+* EditX-plugin pullittava (EAN-täsmäytys)
+* IntranetJS-pluginit asennettava tuotantoihin. Konfiguraatiot tulevat nexteiltä.
