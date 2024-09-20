@@ -25,6 +25,9 @@
 * ajetaan maksut
 * muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
 
+# Plugarit
+* Seuraavat plugarit vaihdetaan käyttämään tuotantohaaraa 24.xx: 
+
 # Tehdään seuraavat muutokset versionvaihdon yhteydessä:
 
 **Asennetaan seuraavat uudet perl-moduulit:**
@@ -37,7 +40,7 @@
 **Siivotaan koha-conf.xml:stä seuraavat asetukset:**
 * finnaprefix
 
-**Siivotaan tietokantatriggereiden omistajuudet tiketin [1321](https://github.com/KohaSuomi/Koha/issues/1321) mukaan.
+**Siivotaan** tietokantatriggereiden omistajuudet tiketin [1321](https://github.com/KohaSuomi/Koha/issues/1321) mukaan.
 
 **Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
 * Päivitetään items.datelastseen arvoksi "NULL", jos arvo on aiempi kuin "1921-01-01"
