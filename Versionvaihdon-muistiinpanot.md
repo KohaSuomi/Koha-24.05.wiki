@@ -45,3 +45,9 @@
 **Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
 * Päivitetään items.datelastseen arvoksi "NULL", jos arvo on aiempi kuin "1921-01-01"
 * Päivitetään items.datelastborrowed arvoksi "NULL", jos arvo on "0000-00-00"
+
+# Muuta
+
+Tarratulostusplugin 24-branchiin (js-skriptit mukana)
+EditX-plugin pullittava (EAN-täsmäytys)
+IntranetJS-pluginit asennettava tuotantoihin. Konfiguraatiot tulevat nexteiltä.
