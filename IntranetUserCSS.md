@@ -14,6 +14,7 @@ Pvm | Huomautus
 16.8.2024 | Muutettu toisen Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti -rimpsun kuvaus muotoon  Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön
 30.8.2024 | Lisätty Tiedonhaun vapaaehtoisiin Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle.
 9.9.2024 | Muokattu Inventaarionumeron piilotusrimpsua, koska se piilotti virheellisesti nidetyyppi-sarakkeen sisällön.
+3.10.2024 | Lisätty Tiedonhaun suositeltaviin Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot
 
 ## Asiakastiedot
 
@@ -472,6 +473,12 @@ body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { displ
 /* Rivien otsikot boldilla perustiedot-näytöllä. Selkeyttää näkymää. */
 .results_summary .label { color: #333; font-weight: bold }
 body#catalog_detail.catalog h5.author { font-weight: bold }
+```
+
+```
+/* Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot */
+#catalog_results #searchresults a.nimeke { font-weight: bold }
+#bibliodetails #components a.nimeke { font-weight:bold; }
 ```
 
 ### Vapaaehtoiset
