@@ -475,6 +475,8 @@ body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { displ
 body#catalog_detail.catalog h5.author { font-weight: bold }
 ```
 
+
+Liittyy tikettiin [#1395](https://github.com/KohaSuomi/Koha/issues/1395)
 ```
 /* Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot */
 #catalog_results #searchresults a.nimeke { font-weight: bold }
