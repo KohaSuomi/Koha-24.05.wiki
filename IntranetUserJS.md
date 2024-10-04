@@ -1,5 +1,6 @@
 Lista IntranetUserJS-järjestelmäasetukseen laitettavista JS-rimpsuista, joita ei muuteta liitännäisiksi.
 
+```
 /// ALKU  ///
 /* Lisää huollettava monivalintanappi */
 $(document).ready(function() {
@@ -29,7 +30,9 @@ $(document).ready(function() {
     }
   }    
 });
+```
 
+```
 // Lisää käyttäjäoikeudet monivalintanappi sivulla /cgi-bin/koha/members/member-flags.pl? Pudotusvalikkonappi lisätään lomakkeen yläreunaan ennen Tallenna-nappia.
 $(document).ready(function() {
   if ( "body#pat_member-flags.pat" ){
@@ -123,7 +126,9 @@ $(document).ready(function() {
   }
 });
 //LOPPU
+```
 
+```
 // Muuttaa Z39.50/SRU pop-up -ikkunan koon isommaksi (90% näytön korkeudesta ja leveydestä) sivulla /cgi-bin/koha/cataloguing/z3950_search.pl?
   if (document.location.href.indexOf('z3950_search.pl')>-1){
     window.resizeTo((screen.width * 0.9), (screen.height * 0.9));
@@ -133,7 +138,9 @@ $(document).ready(function() {
    $('#cat_z3950_search .col-xs-6 .rows').css('overflow-y', 'scroll');
   });
 //LOPPU
+```
 
+```
 // Nidehaun tyhjennys linkki.
 function tyhjenna_valinnat() {
  window.location.reload(true);
@@ -142,19 +149,25 @@ $(document).ready(function() {
   $('body#catalog_itemsearch div#toolbar').append('<div class="btn-group"><a onclick="tyhjenna_valinnat(); return false;" href="#" class="btn btn-sm btn-link" id="nidehakuTyhjenna"><i class="fa fa-trash"></i><span> Tyhjennä kentät</span></a></div>');
 });
 //LOPPU
+```
 
+```
 // Piilota Perheen lainat -välilehti
 $(document).ready(function() {
   $("#relatives-issues-tab").parent().hide();
 });
 //LOPPU
+```
 
+```
 // Piilota Uusi/Renew-vaihtoehto yläpalkista. Uusinnan pystyy tekemään tällä ilman kirjastokorttia, pelkällä nidenumerolla. Joissain kimpoissa tämä on kiellettyä.
 $(document).ready(function () {
   $( "li a[aria-controls='renew_search']" ).parent().hide();
 });
 //LOPPU
+```
 
+```
 /* Piilota viestin tekijän nimi asiakkaan Tiedot-näytöllä. Huom! Piilottaa vain virkailijaliittymässä näytettävän viestin tekijätiedon. */
 $("#messages .circ-hlt a").remove();
 $("#messages .circ-hlt").each(function( index ){
@@ -162,7 +175,9 @@ $("#messages .circ-hlt").each(function( index ){
   $(this).text(str);
 });
 /// LOPPU ///
+```
 
+```
 /// Siirretään asiakkaan lainaus- ja tiedot-sivuille odottavat varaukset valikon alle ///
 
 $( document ).ready(function() {
@@ -205,7 +220,9 @@ $( document ).ready(function() {
 });
 
 /// LOPPU ///
+```
 
+```
 // Tarkan haun aineistotyyppivalintojen tyhjennys sivulla /cgi-bin/koha/catalogue/search.pl 
 if ($('body#catalog_advsearch').length){ 
   function poista_mtype_valinnat() {
@@ -216,7 +233,9 @@ if ($('body#catalog_advsearch').length){
   });
 }
 //LOPPU
+```
 
+```
 // Tietueen niteet välilehdellä tehtävien muokkausten esto. /cgi-bin/koha/catalogue/moredetail.pl
 $(document).ready(function() {
   if ( $("body#catalog_moredetail.catalog").length ){
@@ -231,7 +250,9 @@ $(document).ready(function() {
   }
 });
 //LOPPU
+```
 
+```
 /// ALKU  ///
 //Vain koosteilmoitus-kentät ei aktiiviseksi. lisätty 2.6.
 $(document).ready(function(){ 
@@ -246,7 +267,9 @@ $(document).ready(function(){
   }
 });
 //LOPPU
+```
 
+```
 // Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun
 $(document).ready(function () {
   if (window.location.href.indexOf("members/memberentry.pl") > -1) {
@@ -261,13 +284,17 @@ $(document).ready(function () {
   }
 });
 ///LOPPU///
+```
 
+```
 // Palautusilmoitus-välilehden piilotus asiakkaan tiedoissa ja lainoissa
 $(document).ready(function(){ 
   $("a#return-claims-tab").parent().hide();
 });
 /// LOPPU ///
+```
 
+```
 //Asiakkaan äidinkielen ja käyttökielen piilotus muokkaus-näytöltä
 $( document ).ready(function() {
   $( '#pat_memberentrygen #memberentry_patron_attributes #patron_attr_3' ).parents( 'li' ).remove();
@@ -277,5 +304,5 @@ $( document ).ready(function() {
   $( '#pat_memberentrygen #memberentry_patron_attributes #patron_attr_7' ).parents( 'li' ).remove();
 });
 /// LOPPU ///
-
+```
 
