@@ -4,13 +4,13 @@ Muistettava tehdä
 
 ### Onko järjestelmäasetukset kunnossa?
 
-Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. 
+Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. Huomioi, että osa JS-rimpsuista on muutettu CSS-rimpsuiksi.
 
 * Muista käydä muuttamassa *staffClientBaseURL* -asetukseen tuotannon osoite, jotta kielen vaihto ei heitä käyttäjiä aina etusivulle.
 
 ### Käy läpi JS-liitännäiset
 
-Käy läpi kaikki JS-liitännäiset ja poista niitä vastaavat rimpsut IntranetUserJS-järjestelmäasetuksesta, jotta ne eivät ole tuplasti.
+Käy läpi kaikki JS-liitännäiset ja poista niitä vastaavat rimpsut IntranetUserJS-järjestelmäasetuksesta, jotta ne eivät ole tuplasti sekä liitännäisessä että asetuksessa. [IntranetUserJS-wikiin](https://github.com/KohaSuomi/Koha-24.05/wiki/IntranetUserJS) on lisätty JS-rimpsut, joita ei muuteta liitännäiseksi. 
 
 ## Versionvaihdon jälkeen
 
