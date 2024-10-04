@@ -128,6 +128,7 @@ $(document).ready(function() {
 //LOPPU
 ```
 
+Tämä ei ole enää välttämätön versiossa 24.05. Tiedot asettuu paremmin popupiin.
 ```
 // Muuttaa Z39.50/SRU pop-up -ikkunan koon isommaksi (90% näytön korkeudesta ja leveydestä) sivulla /cgi-bin/koha/cataloguing/z3950_search.pl?
   if (document.location.href.indexOf('z3950_search.pl')>-1){
@@ -151,6 +152,7 @@ $(document).ready(function() {
 //LOPPU
 ```
 
+Tämä ei ole tarpeen, piilotettu [IntranetUserCSS:llä](https://github.com/KohaSuomi/Koha-24.05/wiki/IntranetUserCSS#vapaaehtoiset).
 ```
 // Piilota Perheen lainat -välilehti
 $(document).ready(function() {
@@ -159,6 +161,7 @@ $(document).ready(function() {
 //LOPPU
 ```
 
+Tämä ei liene enää tarpeellinen, piilotettu [IntranetUserCSS:llä](https://github.com/KohaSuomi/Koha-24.05/wiki/IntranetUserCSS)
 ```
 // Piilota Uusi/Renew-vaihtoehto yläpalkista. Uusinnan pystyy tekemään tällä ilman kirjastokorttia, pelkällä nidenumerolla. Joissain kimpoissa tämä on kiellettyä.
 $(document).ready(function () {
@@ -252,6 +255,7 @@ $(document).ready(function() {
 //LOPPU
 ```
 
+Onko tarpeellinen? Koosteilmoitus-sarake piilotettu [IntranetUserCSS:llä](https://github.com/KohaSuomi/Koha-24.05/wiki/IntranetUserCSS).
 ```
 /// ALKU  ///
 //Vain koosteilmoitus-kentät ei aktiiviseksi. lisätty 2.6.
@@ -294,6 +298,7 @@ $(document).ready(function(){
 /// LOPPU ///
 ```
 
+Mihin tätä tarvitaan? Voisiko asiakasmääreet vai poistaa, jos ne eivät ole tarpeellisia?
 ```
 //Asiakkaan äidinkielen ja käyttökielen piilotus muokkaus-näytöltä
 $( document ).ready(function() {
