@@ -1,6 +1,13 @@
 Lista IntranetUserJS-järjestelmäasetukseen laitettavista JS-rimpsuista, joita ei muuteta liitännäisiksi.
 
 ```
+$(document).ready(function () {
+  if (window.location.href.indexOf("tools/tools-home.pl") > -1) {
+    $('span:contains("IntranetUserJS")').closest('.plugin_link').hide();
+}});
+``
+
+```
 /// ALKU  ///
 /* Lisää huollettava monivalintanappi */
 $(document).ready(function() {
