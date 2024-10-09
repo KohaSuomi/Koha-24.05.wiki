@@ -281,9 +281,16 @@ This allows staff to easily trace issues with message content back to their sour
 
 [33478](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33478) Customise the format of notices when they are printed
 
-Ei ehkä tarpeellinen?
-
 This implements a style field for each template to allow for advanced CSS customisations of printed notices and slips. There are links to insert selectors as helpers. Styles can be applied for an individual notice or all notices at once.
+
+Tämä muutos lisää Ilmoitukset ja kuitit -toimintoon viestipohjan muokkaukseen uuden "välilehden" Format/Materiaali (poimii selkeästi kuvailuun liittyvän käännöksen itselleen). Välilehdellä voi määrittää CSS-määritykset esim. tulostettaville kuiteille.
+
+Esim.
+![kuva](https://github.com/user-attachments/assets/76cf1838-a217-4ea5-a822-18c164970aba)
+
+Kentän yläpuolelta olevista linkeistä voi valita, mihin kaikkeen (h1, p,) sääntöjä käytetään.
+
+Jos sama säännöt käy kaikkiin tulosteisiin, voi laittaa rastin kohtaan _Käytä muotoiluasetuksia kaikkiin ilmoituksiin tälle kielelle:_
 
 ### WELCOME-viestille fallback-viestityypiksi print
 
