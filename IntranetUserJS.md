@@ -170,7 +170,7 @@ $(document).ready(function() {
 //LOPPU
 ```
 
-Tämä Uusi/renex-vaihtoedon piilotus ei liene enää tarpeellinen, se on nykyään piilotettu [IntranetUserCSS:llä](https://github.com/KohaSuomi/Koha-24.05/wiki/IntranetUserCSS)
+Tämä Uusi/renew-vaihtoehdon piilotus ei liene enää tarpeellinen, se on nykyään piilotettu [IntranetUserCSS:llä](https://github.com/KohaSuomi/Koha-24.05/wiki/IntranetUserCSS)
 ```
 // Piilota Uusi/Renew-vaihtoehto yläpalkista. Uusinnan pystyy tekemään tällä ilman kirjastokorttia, pelkällä nidenumerolla. Joissain kimpoissa tämä on kiellettyä.
 $(document).ready(function () {
