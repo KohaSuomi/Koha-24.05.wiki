@@ -331,6 +331,8 @@ Tätä voi testata poistamalla (tyhjentämällä kenttä) asiakkaalta jonkin Pre
 
 Rajoitustyypin kuvaus on lisätty näkyviin asiakkaan tiedoissa Rajoitukset-välilehdellä ja yläreunan Huomio-laatikossa myös rajoituksen tyyppi. Kuvauksen voi määrittää ylläpidossa Asiakasrajoitukset-osiossa.
 
+Huom! PatronRestrictionTypes-järjestelmäasetus pitää olla päällä, jotta rajoitustyypin saa valittua.
+
 Rajoitukset-välilehdellä:
 
 ![kuva](https://github.com/user-attachments/assets/4e2c9024-3116-49b8-9508-4e64c3857b26)
