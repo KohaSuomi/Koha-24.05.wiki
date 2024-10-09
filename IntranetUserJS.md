@@ -1,6 +1,7 @@
 Lista IntranetUserJS-järjestelmäasetukseen laitettavista JS-rimpsuista, joita ei muuteta liitännäisiksi.
 
 ```
+/// Piilota IntranetJS-pluginit työkalut-näkymästä työkaluliitännäisten listasta 
 $(document).ready(function () {
   if (window.location.href.indexOf("tools/tools-home.pl") > -1) {
     $('span:contains("IntranetUserJS")').closest('.plugin_link').hide();
