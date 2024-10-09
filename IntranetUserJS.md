@@ -5,7 +5,8 @@ $(document).ready(function () {
   if (window.location.href.indexOf("tools/tools-home.pl") > -1) {
     $('span:contains("IntranetUserJS")').closest('.plugin_link').hide();
 }});
-``
+```
+
 
 ```
 /// ALKU  ///
