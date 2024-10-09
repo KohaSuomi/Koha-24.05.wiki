@@ -289,6 +289,8 @@ This implements a style field for each template to allow for advanced CSS custom
 
 [35279](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35279) Add fallback for WELCOME notice to allow ‘print’ when patrons are missing email address
 
+Tämä lisää mahdollisuuden lähettää tervetuloilmoitus paperikirjeenä sellaisille henkilöille, joilla ei ole sähköpostiosoitetta. Tuloste-muotoinen viesti ei muodostu uusille lisätyille asiakkaille. Jos asiakkaan tiedoista valitsee Muita toimintoja -valikosta _Lähetä tervetulosähköposti_, niin Tuloste-muotoinen viesti muodostuu, mikäli sille on määritetty WELCOME-viestipohjaan sisältö Print/Tuloste-osioon. Jos viestipohjan Print/Tuloste-osio on tyhjä, viestiä ei muodostu myöskään Lähetä tervetulosähköposti -nappulaa painettaessa.
+
 ### Viestipohjia muutettu tukemaan Template Toolkitia
 
 [35925](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35925) Port default NEW_SUGGESTION, REJECTED, ACCEPTED, and ORDERED notices to Template Toolkit<br />
