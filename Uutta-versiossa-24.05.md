@@ -371,6 +371,8 @@ Asiakkaan tiedot-sivulla:
 
 Päivämääriä voi syöttää nyt käyttäen seuraavia erottimia: ‘/’ tai ‘-‘ tai ‘.’
 
+Tähän näyttäisi kuitenkin vaikuttavan se, mitä on valittuna dateformat-järjestelmäasetukseen. Päivämääräkentät hyväksyvät vain tuohon asetukseen valitun mukaisen välimerkin.
+
 ### Tekstiviesti numeroon -kenttä pois näkyvistä, jos numeroa ei ole
 
 [35356](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35356) SMS number field shows on moremember.pl even when null
