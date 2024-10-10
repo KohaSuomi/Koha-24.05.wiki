@@ -1,3 +1,4 @@
+OUTI-kirjastojen asetukset
 ```
 a#account.nav-link { display: none; }
 
@@ -71,3 +72,108 @@ box-shadow: 5px 5px 7px 0px rgba(0,0,0,0.35);
 
 body#sco_main.sco button.dt-button.buttons-copy.buttons-html5, button.dt-button.buttons-csv.buttons-html5, button.dt-button.buttons-print { display: none; }
 ```
+
+Vaara-kirjastojen asetukset
+```
+.navbar {
+	display: none;
+}
+
+
+/*
+#opacheader {
+	display: none;
+}
+*/
+
+/* Lainaus-boksin ulkoasumuutokset */
+div#sco_entry_checkout.sco_entry.col {
+  background-color: rgb(81, 163, 226);
+  margin: 25px 25px 55px 55px;
+  padding: 25px 25px 25px 25px;
+  -webkit-border-radius: 10px;
+-moz-border-radius: 10px;
+border-radius: 10px;
+-webkit-box-shadow: 5px 5px 7px 0px rgba(0,0,0,0.35); 
+box-shadow: 5px 5px 7px 0px rgba(0,0,0,0.35);
+}
+
+.sco_entry.col-5 h4 {
+ font-size: 25px;
+ color: darkslategrey;
+}
+
+
+/* Palautus-boksin ulkoasumuutokset */
+div#sco_entry_checkin.sco_entry.col {
+  background-color: rgb(179, 222, 122);
+  margin: 25px 25px 55px 55px;
+  padding: 25px 25px 25px 25px;
+  -webkit-border-radius: 10px;
+-moz-border-radius: 10px;
+border-radius: 10px;
+-webkit-box-shadow: 5px 5px 7px 0px rgba(0,0,0,0.35); 
+box-shadow: 5px 5px 7px 0px rgba(0,0,0,0.35);
+}
+
+.sco_entry.col h4 {
+ font-size: 25px;
+ color: darkslategrey;
+}
+
+
+/* Lainaa tai uusi nide -boksin ulkoasumuutokset */
+#newcheckout {
+  background-color: rgb(81, 163, 226);
+  max-width: 650px;
+  padding: 25px 25px 25px 25px;
+  -webkit-border-radius: 5px;
+-moz-border-radius: 5px;
+border-radius: 5px;
+-webkit-box-shadow: 5px 5px 7px 0px rgba(0,0,0,0.35); 
+box-shadow: 5px 5px 7px 0px rgba(0,0,0,0.35);
+}
+
+/* Lainaa tai uusi nide -boksin otsikon väri ja koko */
+.sco_entry h2 {
+ font-size: 25px;
+ color: darkslategrey;
+}
+
+/* Piilota Maksut-välilehti */
+#account {
+ display: none;
+}
+
+
+/* ? 
+label {
+
+  white-space:nowrap;
+}
+*/
+
+/* ?
+#uibarcode {
+  			
+            width: 116%;
+  
+        }
+
+*/
+
+/* Olet kirjautunut sisään.. -boksin taustaväri */
+.alert.alert-info {
+  			background-color:rgb(15, 241, 111);
+
+  
+        }
+
+/*  .alert.alert-info::after {content: "  Kirjautumisen jälkeen istunto katkaistaan 40 sekunnin kuluttua. Kirjaudu sisään uudelleen tarvittaessa.";}
+
+
+
+/* Piilota Kopioi-, Tulosta- ja CSV-napit */
+
+body#sco_main.sco button.dt-button.buttons-copy.buttons-html5, button.dt-button.buttons-csv.buttons-html5, button.dt-button.buttons-print { display: none; }
+
