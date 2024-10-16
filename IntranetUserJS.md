@@ -1,6 +1,8 @@
 Lista IntranetUserJS-järjestelmäasetukseen laitettavista JS-rimpsuista, joita ei muuteta liitännäisiksi.
 
-9.10.2024: Nidelistan/item-listauksen siirto niteen muokkauksen alapuolelle -rimpsua ei plugarisoida (ei toimi liitännäisenä), mutta sivu toimii nykyään hyvin ilman sitäkin. Testailetteko ilman rimpsua ja jos huomaatte ongelmia, niin katsotaan sitten, tarvitaanko jonkinlaista rimpsua.
+Pvm | Huomautus
+---|---
+9.10.2024 | Nidelistan/item-listauksen siirto niteen muokkauksen alapuolelle -rimpsua ei plugarisoida (ei toimi liitännäisenä), mutta sivu toimii nykyään hyvin ilman sitäkin. Testailetteko ilman rimpsua ja jos huomaatte ongelmia, niin katsotaan sitten, tarvitaanko jonkinlaista rimpsua.
 
 ---
 
