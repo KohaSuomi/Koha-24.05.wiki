@@ -324,3 +324,16 @@ $( document ).ready(function() {
 /// LOPPU ///
 ```
 
+```
+// Muu nimi (other name) -kentän piilottaminen määritellyiltä asiakastyypeiltä:
+$(document).ready(function () {
+    if ( window.location.pathname == '/cgi-bin/koha/members/memberentry.pl' ) {
+        var categories = ["YHTEISO", "KAUKOLAINA", "AUTOM", "EITILASTO", "VIRKAILIJA", "API"];
+        if ( ( window.location.search.includes('?op=add') && categories.some(cat => window.location.search.includes(cat)) ) || ( ( window.location.search.includes('?op=edit_form') || window.location.search.includes('?op=duplicate') ) && categories.some(cat => $('.patroncategory')[0].innerHTML.includes(cat)) ) ) {
+            // Piilottaa li-elementin, jonka sisällä on label ja input
+            $('#othernames').parent().hide();
+        }
+    }
+});
+/// LOPPU ///
+```
