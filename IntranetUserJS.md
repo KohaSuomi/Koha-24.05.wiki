@@ -3,6 +3,7 @@ Lista IntranetUserJS-järjestelmäasetukseen laitettavista JS-rimpsuista, joita 
 Pvm | Huomautus
 ---|---
 9.10.2024 | Nidelistan/item-listauksen siirto niteen muokkauksen alapuolelle -rimpsua ei plugarisoida (ei toimi liitännäisenä), mutta sivu toimii nykyään hyvin ilman sitäkin. Testailetteko ilman rimpsua ja jos huomaatte ongelmia, niin katsotaan sitten, tarvitaanko jonkinlaista rimpsua.
+16.10.2024 | Muu nimi (other name) -kentän piilottaminen määritellyiltä asiakastyypeiltä. Lisätty listalle.
 
 ---
 
