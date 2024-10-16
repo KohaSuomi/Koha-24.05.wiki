@@ -463,6 +463,10 @@ Muuttunut versioon 24.05
 /* Piilota asiakashausta valikosta Lajittelu-vaihtoehdot */
 body#pat_member.pat select.searchfieldstype_filter option[value='sort1'] { display:none; }
 body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { display:none; }
+
+/* Piilota yläpalkin asiakashausta valikosta Lajittelu-vaihtoehdot */
+div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort1'] { display:none; }
+div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort2'] { display:none; }
 ```
 
 ## Tiedonhaku
