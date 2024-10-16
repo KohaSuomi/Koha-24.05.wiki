@@ -23,6 +23,7 @@ HUOM! Jos käyttäjillä on ollut view_borrower_infos_from_any_libraries -oikeus
 ## send_messages_to_borrowers
 
 * Lähettää viestejä asiakkaille asiakastietojen Lisää viesti -toiminnossa.
+* Oikeutta ei lisätä versionvaihdossa automaattisesti eli se on lisättävä käsin niille, joille se halutaan lisätä.
 
 ## set_record_sources
 
