@@ -14,7 +14,8 @@ Pvm | Huomautus
 16.8.2024 | Muutettu toisen Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti -rimpsun kuvaus muotoon  Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön
 30.8.2024 | Lisätty Tiedonhaun vapaaehtoisiin Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle.
 9.9.2024 | Muokattu Inventaarionumeron piilotusrimpsua, koska se piilotti virheellisesti nidetyyppi-sarakkeen sisällön.
-3.10.2024 | Lisätty Tiedonhaun suositeltaviin Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot
+3.10.2024 | Lisätty Tiedonhaun suositeltaviin Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot.
+17.10.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta.
 
 ## Asiakastiedot
 
@@ -220,9 +221,14 @@ body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(4),
 body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(5) { display: none; }
 ```
 
-Uusi version 24.05. Liittyy tikettiin #138
+Uusi version 24.05. Liittyy [tikettiin #138](https://github.com/KohaSuomi/Koha-24.05/issues/138).
 
 ```
+/* Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta */
+body#pat_moremember.pat li#patron-flags-gonenoaddress { display:none; }
+body#pat_moremember.pat li#patron-flags-lostcard { display:none; }
+```
+
 ## Maksut
 
 ### Suositeltavat
