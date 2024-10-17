@@ -220,6 +220,9 @@ body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(4),
 body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(5) { display: none; }
 ```
 
+Uusi version 24.05. Liittyy tikettiin #138
+
+```
 ## Maksut
 
 ### Suositeltavat
