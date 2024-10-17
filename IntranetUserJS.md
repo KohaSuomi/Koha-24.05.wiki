@@ -4,7 +4,7 @@ Pvm | Huomautus
 ---|---
 9.10.2024 | Nidelistan/item-listauksen siirto niteen muokkauksen alapuolelle -rimpsua ei plugarisoida (ei toimi liitännäisenä), mutta sivu toimii nykyään hyvin ilman sitäkin. Testailetteko ilman rimpsua ja jos huomaatte ongelmia, niin katsotaan sitten, tarvitaanko jonkinlaista rimpsua.
 16.10.2024 | Muu nimi (other name) -kentän piilottaminen määritellyiltä asiakastyypeiltä. Lisätty listalle.
-
+17.10.2024 | Lisää huollettava monivalintanappi rimpsun linkit korjattu. Linkkien op=add on muuttunut muotoon op=add_form.
 ---
 
 ```
@@ -25,9 +25,9 @@ $(document).ready(function() {
     var asiakasnumero = editpatron_url.get('borrowernumber');
     var kayttokieli = 'Suomi';
 
-    var lapsiLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add&categorycode=LAPSI&guarantor_id=" + asiakasnumero;
-    var omatoimilapsiLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add&categorycode=LAOMATOIMI&guarantor_id=" + asiakasnumero;
-    var muuHuollettavaLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add&categorycode=HUOLLETTAV&guarantor_id=" + asiakasnumero;
+    var lapsiLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add_form&categorycode=LAPSI&guarantor_id=" + asiakasnumero;
+    var omatoimilapsiLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add_form&categorycode=LAOMATOIMI&guarantor_id=" + asiakasnumero;
+    var muuHuollettavaLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add_form&categorycode=HUOLLETTAV&guarantor_id=" + asiakasnumero;
     var lisaaHuollettavaNappi = "<div class='btn-group'><button class='btn btn-default dropdown-toggle' data-toggle='dropdown'><i class='fa fa-plus'></i><span id='huollettavaKaannos'> Lisää huollettava.</span> <span class='caret'></span></button><ul class='dropdown-menu'><li><a href=" + lapsiLinkki + ">Lapsi</a></li><li><a href=" + omatoimilapsiLinkki + ">Lapsi, omatoimi sallittu</a></li><li><a href=" + muuHuollettavaLinkki + ">Huollettava, muu kuin lapsi</a></li></ul></div>";
 
 
