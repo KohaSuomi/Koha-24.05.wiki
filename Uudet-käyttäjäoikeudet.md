@@ -6,7 +6,7 @@
 
 * Koha-Suomen oikeus liittyen tulevaan Varausten erämuokkaukseen
 
-## edit_locked_records Edit locked records
+## edit_locked_records
 
 * Antaa oikeuden muokata lukittuja tietueita kuvailussa.
 
@@ -14,7 +14,9 @@
 
 * Antaa oikeuden hakea, listata ja katsella asiakkaita, mutta ei muokata niitä.
 
-HUOM! Jos käyttäjillä on ollut view_borrower_infos_from_any_libraries -oikeus, jotta näkisivät varausjonossa, kenelle varaus on, niin tämä oikeus korvaa sen. Käyttäjille pitää jatkossa antaa tämä oikeus.
+HUOM! Jos käyttäjillä on ollut view_borrower_infos_from_any_libraries -oikeus, jotta näkisivät varausjonossa, kenelle varaus on, niin tämä oikeus tarvitaan lisäksi, jotta toisen kirjaston asiakkaiden tiedot näytetään APIn kautta. 
+
+Versionvaihdossa lisätään list_borrwers-oikeus niille käyttäjille, joilla on ennestään edit_borrowers tai view_borrower_infos_from_any_libraries. [Tiketti #140](https://github.com/KohaSuomi/Koha-24.05/issues/140).
 
 ## manage_record_sources
 
