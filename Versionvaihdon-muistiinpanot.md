@@ -29,6 +29,11 @@
 * Seuraavat plugarit vaihdetaan käyttämään tuotantohaaraa 24.xx: 
 * Tarratulostusplugin 24-branchiin (js-skriptit mukana)
 
+# Nexteiltä kopioitavat tiedot
+* next-kannoista kopioidaan tuotantoon:
+  * järjestelmäasetukset
+  * JS-liitännäisten asetukset/määritykset
+
 # Tehdään seuraavat muutokset versionvaihdon yhteydessä:
 
 **Asennetaan seuraavat uudet perl-moduulit:**
