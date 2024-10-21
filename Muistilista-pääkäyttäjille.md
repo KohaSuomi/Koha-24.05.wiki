@@ -8,9 +8,13 @@ Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja In
 
 * Muista käydä muuttamassa *staffClientBaseURL* -asetukseen tuotannon osoite, jotta kielen vaihto ei heitä käyttäjiä aina etusivulle.
 
+Järjestelmäasetukset kopioidaan nexteiltä tuotantoon.
+
 ### Käy läpi JS-liitännäiset
 
 Käy läpi kaikki JS-liitännäiset ja poista niitä vastaavat rimpsut IntranetUserJS-järjestelmäasetuksesta, jotta ne eivät ole tuplasti sekä liitännäisessä että asetuksessa. [IntranetUserJS-wikiin](https://github.com/KohaSuomi/Koha-24.05/wiki/IntranetUserJS) on lisätty JS-rimpsut, joita ei muuteta liitännäiseksi. 
+
+JS-liitännäisten asetukset kopioidaan nexteiltä tuotantoon.
 
 ## Versionvaihdon jälkeen
 
