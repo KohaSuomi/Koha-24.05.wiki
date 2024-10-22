@@ -16,6 +16,7 @@ Pvm | Huomautus
 9.9.2024 | Muokattu Inventaarionumeron piilotusrimpsua, koska se piilotti virheellisesti nidetyyppi-sarakkeen sisällön.
 3.10.2024 | Lisätty Tiedonhaun suositeltaviin Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot.
 17.10.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta.
+22.10.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi ja Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys.
 
 ## Asiakastiedot
 
@@ -571,6 +572,19 @@ body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfi
 ```
 /* Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle. */ 
 body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Vuosilukuja ei voi katkaista, jos käyttää <>-operaattoreita"; color:red; }
+```
+
+Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
+```
+/* Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi. Valikot tulevat näkyville, kun klikkaa Näytä rajaukset -linkkiä */
+body#catalog_detail.catalog select.dt-select-filter { max-width: 200px; }
+```
+
+Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
+```
+/* Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys, jotta taulukko ei veny kovin pitkäksi. */
+body#catalog_detail.catalog th#holdings_status.status.sorting_disabled { min-width: 250px; }
+body#catalog_detail.catalog th#otherholdings_status.status.sorting_disabled { min-width: 250px; }
 ```
 
 ## Varaukset
