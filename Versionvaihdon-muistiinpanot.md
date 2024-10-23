@@ -28,12 +28,11 @@
 # Plugarit
 * Seuraavat plugarit vaihdetaan käyttämään tuotantohaaraa 24.xx: 
 * Tarratulostusplugin 24-branchiin (js-skriptit mukana)
-* intranetUser-plugarien asetukset pitää saada nextiltä tuotantoon.
 
 # Nexteiltä kopioitavat tiedot
 * next-kannoista kopioidaan tuotantoon:
   * järjestelmäasetukset
-  * JS-liitännäisten asetukset/määritykset
+  * intranetJS-liitännäisten asetukset/määritykset
 
 # Tehdään seuraavat muutokset versionvaihdon yhteydessä:
 
