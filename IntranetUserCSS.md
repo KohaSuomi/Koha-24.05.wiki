@@ -18,6 +18,7 @@ Pvm | Huomautus
 17.10.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta.
 22.10.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi ja Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys.
 24.10.2024 | Muokattu Tiedonhaun vapaaehtoisissa Säädä Kokoelmat-taulukon Tila-sarakkeelle minimileveys -rimpsua toisenlaiseksi ja lisätty rimpsu, jolla voi määrittää Nidetyyppi-sarakkeelle muista poikkeava maksimileveys eli se säädetään kapeammaksi kuin muut sarakkeet.
+24.10.2024 | Lisätty Muita-osion suositeltuihin Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi.
 
 ## Asiakastiedot
 
@@ -691,6 +692,13 @@ Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esik
 ```
 /* Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa */
 body#rep_guided_reports_start.rep a.preview_sql { display: none; }
+```
+
+```
+/* Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi */
+.dropdown-menu > li > form > a {
+  display: block;
+}
 ```
 
 ### Vapaaehtoiset
