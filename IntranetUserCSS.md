@@ -694,6 +694,7 @@ Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esik
 body#rep_guided_reports_start.rep a.preview_sql { display: none; }
 ```
 
+Huom! Tähän on tulossa yhteisössä uudemmassa versiossa korjaus, joten tästä voitaneen luopua seuraavassa versionpäivityksessä (ei tässä 24.05:een päivityksessä siis)
 ```
 /* Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi */
 .dropdown-menu > li > form > a {
