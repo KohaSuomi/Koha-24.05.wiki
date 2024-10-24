@@ -222,7 +222,7 @@ Jos kuljetusten painomatriisissa on paljon rivejä ja sarakkeita, on sitä hanka
 
 ### Viestien lähetys asiakkaalle useampaan sähköpostiosoitteeseen 
 
-[31652](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31652)]
+[12802](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=12802)
 
 Kohassa asiakkaalle voi tallentaa useamman sähköpostiosoitteen, mutta tähän mennessä vain yhteen niistä on voinut lähettää asiakkaan viestit. Myöskään ei ole voinut valita, mihin osoitteeseen viestit lähetetään. Nyt on mahdollista lähettää viestit useampaan osoitteeseen ja valita, mihin osoitteeseen/osoitteisiin viestit lähetetään.
 
