@@ -17,6 +17,7 @@ Pvm | Huomautus
 3.10.2024 | Lisätty Tiedonhaun suositeltaviin Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot.
 17.10.2024 | Lisätty Asiakastietojen vapaaehtoisiin Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta.
 22.10.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi ja Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys.
+24.10.2024 | Muokattu Tiedonhaun vapaaehtoisissa Säädä Kokoelmat-taulukon Tila-sarakkeelle minimileveys -rimpsua toisenlaiseksi ja lisätty rimpsu, jolla voi määrittää Nidetyyppi-sarakkeelle muista poikkeava maksimileveys eli se säädetään kapeammaksi kuin muut sarakkeet.
 
 ## Asiakastiedot
 
@@ -580,11 +581,18 @@ Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-
 body#catalog_detail.catalog select.dt-select-filter { max-width: 200px; }
 ```
 
+Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139) ja voi laittaa yllä olevan alasvetovalikoiden säädön lisäksi, jos haluaa säätää Kokoelmat-taulukon nidetyyppi-saraketta kapeammaksi kuin muita sarakkeita.
+```
+/* Säädä Nidetyyppi-sarakkeen maksimileveys lisäksi kapeammaksi kuin muilla sarakkeilla "Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi" -rimpsussa. */
+body#catalog_detail.catalog th#holdings_itype { max-width: 100px; }
+body#catalog_detail.catalog th#holdings_itype select.dt-select-filter { max-width: 100px; }
+```
+
+
 Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
 ```
 /* Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys, jotta taulukko ei veny kovin pitkäksi. */
-body#catalog_detail.catalog th#holdings_status.status.sorting_disabled { min-width: 250px; }
-body#catalog_detail.catalog th#otherholdings_status.status.sorting_disabled { min-width: 250px; }
+body#catalog_detail.catalog td.status { min-width: 250px;}
 ```
 
 ## Varaukset
