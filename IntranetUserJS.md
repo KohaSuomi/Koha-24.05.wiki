@@ -5,6 +5,7 @@ Pvm | Huomautus
 9.10.2024 | Nidelistan/item-listauksen siirto niteen muokkauksen alapuolelle -rimpsua ei plugarisoida (ei toimi liitännäisenä), mutta sivu toimii nykyään hyvin ilman sitäkin. Testailetteko ilman rimpsua ja jos huomaatte ongelmia, niin katsotaan sitten, tarvitaanko jonkinlaista rimpsua.
 16.10.2024 | Muu nimi (other name) -kentän piilottaminen määritellyiltä asiakastyypeiltä. Lisätty listalle.
 17.10.2024 | Lisää huollettava monivalintanappi rimpsun linkit korjattu. Linkkien op=add on muuttunut muotoon op=add_form.
+25.10.2024 | Lisätty Lisää huollettava monivalintanappi -rimpsun yhteyteen lastulaisten keräämä listaus eri flageista.
 ---
 
 ```
@@ -15,6 +16,8 @@ $(document).ready(function () {
 }});
 ```
 
+Avuksi tämän JS-rimpsun muokkaamiseen lastulaisten keräämä listaus eri flageista:
+[Kohan virkailijaoikeudet ja IDt.xlsx](https://github.com/user-attachments/files/17522023/Kohan.virkailijaoikeudet.ja.IDt.xlsx)
 
 ```
 /// ALKU  ///
