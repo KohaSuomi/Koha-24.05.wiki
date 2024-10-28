@@ -13,7 +13,7 @@
 * Varmistetaan, että käännökset tulevat oikeasta haarasta
 * Varmistetaan, että konfissa on päivitetyt Elasticsearch-konfiguraatiotiedostolinkitykset ennen indeksointia.
 * Resetoidaan mäppäykset ja ajetaan uudelleenindeksoinnit.
-  * mappings.yaml-tiedostoon on lisätty uusi indeksi isbn-all
+  * mappings.yaml-tiedostoon on lisätty uusi indeksi isbn-all ja uusia mäppäyksiä canceled-issn: 490z, incorrect-issn: 490y, issn: 490x
 * Kopioidaan järjestelmäasetukset nexteiltä tuotantoon.
 * Päivitetään KOHA_MASTER asetus enviin.
 * Tarkistetaan tuotantojen `staffClientBaseURL` asetus ja vaihdetaan niihin oikeat osoitteet jos tarve.
