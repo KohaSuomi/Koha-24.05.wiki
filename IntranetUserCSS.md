@@ -19,6 +19,7 @@ Pvm | Huomautus
 22.10.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi ja Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys.
 24.10.2024 | Muokattu Tiedonhaun vapaaehtoisissa Säädä Kokoelmat-taulukon Tila-sarakkeelle minimileveys -rimpsua toisenlaiseksi ja lisätty rimpsu, jolla voi määrittää Nidetyyppi-sarakkeelle muista poikkeava maksimileveys eli se säädetään kapeammaksi kuin muut sarakkeet.
 24.10.2024 | Lisätty Muita-osion suositeltuihin Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi.
+30.10.2024 | Lisätty Asiakastietojen suositeltuihin Piilota asiakkaan Lainaus-sivulla Muokkaa-nappi Kortti kadonnut -ilmoituksen perästä.
 
 ## Asiakastiedot
 
@@ -93,6 +94,12 @@ div#patron-messaging-prefs td:nth-child(5) {
 /* Piilota Poista myöhästymismaksut palautettaessa -täppä */
 #circ_circulation #issues-table label[for="exemptfine"] { display:none; }
 #circ_circulation #issues-table input#exemptfine { display:none; }
+```
+
+Uusi versioon 24.05. Liittyy [tikettiin #128](https://github.com/KohaSuomi/Koha-24.05/issues/128).
+```
+/* Piilota asiakkaan Lainaus-sivulla Muokkaa-nappi Kortti kadonnut -ilmoituksen perästä, koska tietoja ei voi sitä kautta tallentaa sotu-avaimen tarkistuksen vuoksi */
+body#circ_circulation.circ a[href*="&step="] { display: none; }
 ```
 
 ### Vapaaehtoiset
@@ -224,13 +231,14 @@ body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(4),
 body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(5) { display: none; }
 ```
 
-Uusi version 24.05. Liittyy [tikettiin #138](https://github.com/KohaSuomi/Koha-24.05/issues/138).
+Uusi versioon 24.05. Liittyy [tikettiin #138](https://github.com/KohaSuomi/Koha-24.05/issues/138).
 
 ```
 /* Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta */
 body#pat_moremember.pat li#patron-flags-gonenoaddress { display:none; }
 body#pat_moremember.pat li#patron-flags-lostcard { display:none; }
 ```
+
 
 ## Maksut
 
