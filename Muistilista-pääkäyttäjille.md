@@ -16,6 +16,10 @@ Käy läpi kaikki JS-liitännäiset ja poista niitä vastaavat rimpsut IntranetU
 
 JS-liitännäisten asetukset kopioidaan nexteiltä tuotantoon.
 
+### Poista tiketin #588 CSS-rimpsu
+
+Poista [tiketin #588](https://github.com/KohaSuomi/Koha/issues/588) rimpsu pois käytöstä IntranetUserCSS:stä, jotta käyttäjät saavat varaustaulukon näkyville Varaukset-sivulla.
+
 ## Versionvaihdon jälkeen
 
 
