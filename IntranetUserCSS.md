@@ -20,6 +20,7 @@ Pvm | Huomautus
 24.10.2024 | Muokattu Tiedonhaun vapaaehtoisissa Säädä Kokoelmat-taulukon Tila-sarakkeelle minimileveys -rimpsua toisenlaiseksi ja lisätty rimpsu, jolla voi määrittää Nidetyyppi-sarakkeelle muista poikkeava maksimileveys eli se säädetään kapeammaksi kuin muut sarakkeet.
 24.10.2024 | Lisätty Muita-osion suositeltuihin Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi.
 30.10.2024 | Lisätty Asiakastietojen suositeltuihin Piilota asiakkaan Lainaus-sivulla Muokkaa-nappi Kortti kadonnut -ilmoituksen perästä.
+6.11.2024 | Lisätty Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen HoldsAutoFill ei ole päällä -kohtaan uusi rivi, joka palauttaa Ilmoitus asiakkaalle -tiedon näkyville, jos aiemmat rivit piilottavat sen spostiosoitteen/puhnron puuttumisen vuoksi.
 
 ## Asiakastiedot
 
@@ -327,6 +328,7 @@ body#circ_returns.circ.modal-open ul li:nth-child(5) { display: none; }  /* Kulj
 body#circ_returns.circ.modal-open li.patronaddress1 { display: none; } /* Osoite piiloon */
 body#circ_returns.circ.modal-open li.patroncity { display: none; } /* Osoite piiloon */
 body#circ_returns.circ.modal-open a#boremail { display: none; } /* Varaus palautuskirjastossa, sähköpostiosoite piiloon */
+body#circ_returns.circ div.modal-content li.notification_method { display: inline-block !important; } /* Palautetaan näkyville Ilmoitus asiakkaalle, jos kaksi ensimmäistä piilotusta piilottavat sen puhelinnumeron ja/tai sähköpostin puuttumisen takia */
 ```
 
 ```
