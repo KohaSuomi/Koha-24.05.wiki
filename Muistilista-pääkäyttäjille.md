@@ -46,3 +46,11 @@ Mene Ylläpito -> Hakukoneen asetukset (Elasticsearch) -> Nimeketietueet -> Rull
 Varauksentekosivulla on aiemmin piilotettu kovakoodauksella asiakashaun tulostaulukosta syntymäaika, osoite ja puhelinnumero, jotta vähennetään turhia asiakastietojen katseluja. Taulukossa ei ollut aiemmin mahdollisuutta ylläpidossa säätää sarakkeiden näkyvyyttä. Nyt tuo mahdollisuus on, joten käykää päivityksen jälkeen säätämässä piiloon nuo kolme saraketta klikkaamalla Configure/Määrittele-nappia saatuanne ensin varaussivun asiakashaussa tuloksia. Oikea kohta on table_borrowers. Sarakkeet kannattaa piilottaa niin, että käyttäjät eivät saa niitä itse näkyville, eli lisätään myös oikeanpuoleiseen sarakkeeseen rastit.
 
 ![kuva](https://github.com/user-attachments/assets/66a48fd2-e148-4305-bb36-f065be3ad9d4)
+
+### Käy tarvittaessa muuttamassa Kokoelmat-taulukossa näytettävien niteiden määrän oletusarvo
+
+Tietueen perustiedot-sivulla näytetään oletuksena Kokoelmat-taulukossa 20 nidettä. Käy tarvittaessa muuttamassa oletusmäärä Taulujen asetukset -sivulla toiseksi. Sinne pääsee joko Ylläpidon kautta tai klikkaamalla perustiedot-sivulla Määrittele-nappia nidetaulukon oikeasta yläreunasta. Tee määritys sekä  holdings_table että otherholdings_table -kohtaan, jos kimpassa on Kokoelmat jaettu kirjautuneen kirjaston ja muiden kirjastojen mukaan kahdelle välilehdelle.
+
+Liittyy [tikettiin #148](https://github.com/KohaSuomi/Koha-24.05/issues/148) 
+
+![kuva](https://github.com/user-attachments/assets/ce167490-a964-4160-8b2f-04e7a0525a20)
