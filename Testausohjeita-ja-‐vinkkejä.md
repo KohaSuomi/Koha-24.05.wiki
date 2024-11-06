@@ -8,7 +8,7 @@ Pääkäyttäjät: Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttä
 
 Tarkista mm. seuraavia asioita: 
 
-* toimiiko kuvailuja näkyvätkö tarvittavat kentät 
+* toimiiko kuvailu ja näkyvätkö tarvittavat kentät 
 * toimiiko kiinteämittaisten kenttien editorit 
 * tarkista musiikkiaineistosta, että osakohteet ovat sidottu emoon 
 * auktoriteetteja pystyy luomaan, muokkaamaan ja poistamaan 
