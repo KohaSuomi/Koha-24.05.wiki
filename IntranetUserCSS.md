@@ -21,6 +21,7 @@ Pvm | Huomautus
 24.10.2024 | Lisätty Muita-osion suositeltuihin Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi.
 30.10.2024 | Lisätty Asiakastietojen suositeltuihin Piilota asiakkaan Lainaus-sivulla Muokkaa-nappi Kortti kadonnut -ilmoituksen perästä.
 6.11.2024 | Lisätty Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen HoldsAutoFill ei ole päällä -kohtaan uusi rivi, joka palauttaa Ilmoitus asiakkaalle -tiedon näkyville, jos aiemmat rivit piilottavat sen spostiosoitteen/puhnron puuttumisen vuoksi.
+7.11.2024 | Piilota kirjautumistunnusosio asiakaslomakkeelta -kohdasta puuttui varsinainen rimpsu. Lisätty.
 
 ## Asiakastiedot
 
@@ -141,6 +142,7 @@ body#pat_moremember.pat li#patron-checkprev { display: none; }
 Salasana vanhenee -kenttä näkyy asiakkaan muokkauksessa vain superlibrarian-oikeuksilla, joten sen piilottaminen ei ole normikäyttäjien kannalta tarpeen. Kenttä noudattaa triggerillä asiakkaan vanhenemispäivää, joten kentän sisällön muuttaminen on turhaa sen palautuessa aina tallennettaessa vastaamaan tilin vanhenemispäivää. Kentän näkymisestä ei kuitenkaan ole haittaa, joten sen voi halutessaan piilottaa.
 ```
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
+body#pat_memberentrygen.pat #memberentry_userid.rows { display:none; }
 ```
 
 ```
