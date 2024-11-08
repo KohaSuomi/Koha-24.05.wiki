@@ -6,6 +6,8 @@ Pvm | Huomautus
 16.10.2024 | Muu nimi (other name) -kentän piilottaminen määritellyiltä asiakastyypeiltä. Lisätty listalle.
 17.10.2024 | Lisää huollettava monivalintanappi rimpsun linkit korjattu. Linkkien op=add on muuttunut muotoon op=add_form.
 25.10.2024 | Lisätty Lisää huollettava monivalintanappi -rimpsun yhteyteen lastulaisten keräämä listaus eri flageista.
+8.11.2024 | Lisätty Estä näytön viertystä jumimasta -rimpsu. Se kannattaa kaikkien lisätä.
+
 ---
 
 ```
@@ -14,6 +16,16 @@ $(document).ready(function () {
   if (window.location.href.indexOf("tools/tools-home.pl") > -1) {
     $('span:contains("IntranetUserJS")').closest('.plugin_link').hide();
 }});
+```
+
+Kaikkien kannattaa lisätä tämä, jotta vieritys toimii oikein kaikilla näytöillä (eri kokoisilla), eikä jumitu kesken näytön vierityksen. Liittyy tikettiin #106
+```
+/// Estä näytön viertystä jumimasta
+$(document).ready(function() {
+  if (typeof dataTablesDefaults !== 'undefined') {
+  	dataTablesDefaults.fixedHeader = false;
+  }
+});
 ```
 
 Avuksi tämän JS-rimpsun muokkaamiseen lastulaisten keräämä listaus eri flageista:
