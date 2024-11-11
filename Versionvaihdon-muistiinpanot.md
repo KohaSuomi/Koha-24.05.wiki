@@ -44,6 +44,7 @@
 **Seuraavat moduulit voidaan tiputtaa:**
 * JSON::XS
 
+**TEHTY TESTIEN PÄIVITYKSEN YHTEYDESSÄ**
 **Siivotaan koha-conf.xml:stä seuraavat asetukset:**
 * finnaprefix
 
