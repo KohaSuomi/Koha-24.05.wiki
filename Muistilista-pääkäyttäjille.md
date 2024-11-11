@@ -6,7 +6,7 @@ Muistettava tehdä
 
 Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. Huomioi, että osa JS-rimpsuista on muutettu CSS-rimpsuiksi.
 
-* Muista käydä muuttamassa *staffClientBaseURL* -asetukseen tuotannon osoite, jotta kielen vaihto ei heitä käyttäjiä aina etusivulle.
+* *staffClientBaseURL* -asetuksen sisältö muutetaan versionvaihdon ajoissa automaattisesti tuotannon osoitteeksi.
 
 Järjestelmäasetukset kopioidaan nexteiltä tuotantoon.
 
