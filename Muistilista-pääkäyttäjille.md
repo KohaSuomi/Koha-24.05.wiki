@@ -18,6 +18,11 @@ JS-liitännäisten asetukset kopioidaan nexteiltä tuotantoon.
 
 Poista [tiketin #588](https://github.com/KohaSuomi/Koha/issues/588) rimpsu pois käytöstä IntranetUserCSS:stä, jotta käyttäjät saavat varaustaulukon näkyville Varaukset-sivulla.
 
+
+### Ota Finnasta pois päältä kirjautuminen
+
+Ota kirjautuminen pois käytöstä Finnasta ennen h-hetkeä eli versionvaihdon aloitusta su 17.11.2024 klo 19. Se onnistuu Finnan hallintaliittymässä "tunnistautuminen kirjastokortilla" -kohdasta. Rasti pois oman kimpan kohdalta.
+
 ## Versionvaihdon jälkeen
 
 
