@@ -57,3 +57,7 @@ Tietueen perustiedot-sivulla näytetään oletuksena Kokoelmat-taulukossa 20 nid
 Liittyy [tikettiin #148](https://github.com/KohaSuomi/Koha-24.05/issues/148) 
 
 ![kuva](https://github.com/user-attachments/assets/ce167490-a964-4160-8b2f-04e7a0525a20)
+
+### Tarkista IntranetUserJS: Validate mobile numbers and uncheck messaging preferences -liitännäisen määritys
+
+Tarkista _IntranetUserJS: Validate mobile numbers and uncheck messaging preferences_ -liitännäisen määrityksestä, että puhelinnumeron tarkistukseen käytettävä regex on oikein. Testeissä niistä tippui kenoviivat pois, eikä ole varmaa, ehditäänkö ongelma korjata. Vertaa regexiä nextin versioon ja tarvittaessa kopioi ja liitä se sieltä tuotantoon.
