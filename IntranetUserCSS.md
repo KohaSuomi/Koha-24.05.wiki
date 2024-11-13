@@ -23,6 +23,7 @@ Pvm | Huomautus
 6.11.2024 | Lisätty Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen HoldsAutoFill ei ole päällä -kohtaan uusi rivi, joka palauttaa Ilmoitus asiakkaalle -tiedon näkyville, jos aiemmat rivit piilottavat sen spostiosoitteen/puhnron puuttumisen vuoksi.
 7.11.2024 | Piilota kirjautumistunnusosio asiakaslomakkeelta -kohdasta puuttui varsinainen rimpsu. Lisätty.
 8.11.2024 | Siirretty Ei-tarpeellisiin "Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla", koska toiminto on korjattu Koha-Suomen versioon.
+13.11.2024 | Palautettu Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla -rimpsu Varausten Suositeltuihin, koska korjaus ei toiminutkaan toivotulla tavalla. Selvittelyä jatketaan versionvaihdon jälkeen.
 
 ## Asiakastiedot
 
@@ -613,6 +614,11 @@ body#catalog_detail.catalog td.status { min-width: 250px;}
 
 ### Suositeltavat
 
+/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
+body#circ_request.catalog label[for="always_show_holds"] { display:none; }
+body#circ_request.catalog input#always_show_holds { display:none; }
+body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
+
 ```
 /* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
 body#circ_request.catalog div.browse { display: none; }
@@ -800,8 +806,3 @@ Salasana vanhenee -kenttä näkyy vain superlibrarian-oikeuksilla, joten sen pii
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
 body#pat_memberentrygen.pat fieldset#memberentry_userid.rows { display: none; }
 
-Ei enää tarpeen, varaus-sivulla korjattu valinta/napin toiminta:
-/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
-body#circ_request.catalog label[for="always_show_holds"] { display:none; }
-body#circ_request.catalog input#always_show_holds { display:none; }
-body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
