@@ -614,10 +614,13 @@ body#catalog_detail.catalog td.status { min-width: 250px;}
 
 ### Suositeltavat
 
+```
 /* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
 body#circ_request.catalog label[for="always_show_holds"] { display:none; }
 body#circ_request.catalog input#always_show_holds { display:none; }
 body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
+
+```
 
 ```
 /* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
