@@ -15,7 +15,7 @@
 * Resetoidaan mäppäykset ja ajetaan uudelleenindeksoinnit.
   * kohasuomi-mappings-next.yaml-tiedostoon on lisätty uusi indeksi isbn-all ja uusia mäppäyksiä canceled-issn: 490z, incorrect-issn: 490y, issn: 490x, tuotannon mäppäystiedosto on siis päivitettävä yhtenäiseksi next-mäppäystiedoston kanssa ennen uudelleenindeksointia
 * Kopioidaan järjestelmäasetukset ja js-plugarien asetukset nexteiltä tuotantoon.
-* Tarkistetaan, että plugit ovat symlinkattu /svar/lib/plugins polkuun ja muutetaan asetuksiin uusi polku, sudo /home/koha/koha-suomi-utility/misc/update_plugin_path.sh
+* Tarkistetaan, että plugit ovat symlinkattu /svar/lib/plugins polkuun ja muutetaan asetuksiin uusi polku, `sudo koha-suomi-utility/misc/update_plugin_path.sh`
 * Päivitetään KOHA_MASTER asetus enviin.
 * Tarkistetaan tuotantojen `staffClientBaseURL` asetus ja vaihdetaan niihin oikeat osoitteet jos tarve.
 
