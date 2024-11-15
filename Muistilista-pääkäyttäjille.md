@@ -58,6 +58,23 @@ Liittyy [tikettiin #148](https://github.com/KohaSuomi/Koha-24.05/issues/148)
 
 ![kuva](https://github.com/user-attachments/assets/ce167490-a964-4160-8b2f-04e7a0525a20)
 
+### Liitännäiset
+#### Muutos liitännäisten käsittelyssä palvelimilla
+
+Liitännäiset tullaan jatkossa asentamaan hakemistoon, joka on jaettu kaikkien tietyssä roolissa olevien kontainereiden kesken. Tämä tarkoittaa sitä, että kun tähän hakemistoon viedään uusi liitännäinen, se asentuu jokaiseen kimppaan automaattisesti. Liitännäiset, joita kimpassa ei haluta käyttää, tulee käydä ottamassa pois käytöstä sivulla Ylläpito->Liitännäiset->Toiminnot->Poista käytöstä.
+
+Muutoksen tarkoitus on yksinkertaistaa liitännäisten asentamista ja käsittelyä palvelimella.
+
+#### Liitännäisten kopiointi nexteiltä
+
+Liitännäiset kopioidaan nexteiltä automaattisesti tuotantoihin. Kopioinnissa otetaan huomioon vain ne liitännäiset joita tuotannossa ei ole aiemmin ollut. Kopiointi ei siis vaikuta tuotannossa jo olevien liitännäisten asetuksiin eikä näiden liitännäisten asetuksien tarvitse olla nexteillä täysin kunnossa.
+
+#### Ohjeet liitännäisten tarkistamiseen:
+1. Käy läpi asennetut liitännäiset ja varmista, että ne vastaavat testiltä löytyviä liitännäisiä.
+2. Ota käyttöön ne liitännäiset, jotka kimpassasi ovat olleet aiemminkin käytössä. Ota huomioon, että osa näistä liitännäisistä on voinut poistua käytöstä.
+3. Poista käytöstä ne liitännäiset joille ei ole tarvetta. 
+4. Tarkista liitännäisten asetukset varsin js-liitännäisten osalta.
+
 ### Tarkista IntranetUserJS: Validate mobile numbers and uncheck messaging preferences -liitännäisen määritys
 
 Tarkista _IntranetUserJS: Validate mobile numbers and uncheck messaging preferences_ -liitännäisen määrityksestä, että puhelinnumeron tarkistukseen käytettävä regex on oikein.
