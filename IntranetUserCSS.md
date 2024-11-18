@@ -794,15 +794,20 @@ Tämä siirretty osaksi Sotu-siilon liitännäistä.
 /* Kirjoitussuojaa sotu-avain kenttä asiakkaan muokkauksessa. Vaihda patron_attr-kohtaan sopiva numero kimpan mukaan. */
 body#pat_memberentrygen.pat textarea#patron_attr_3 { pointer-events: none; }
 
+---
+
 /* Säädä Lisää viesti -popupissa valikon leveys kapeammaksi lainaus- ja tiedot-näytöillä */
 body#pat_moremember.pat.modal-open select#select_patron_messages { width: 556px; }
 body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556px; }
 
+---
 
 Ei tarpeen enää, piilota Tarkista osoite -valinta BorrowerUnwantedFields-asetuksella, koska siitä ei saa tulla lainauskieltoa.
 
 /* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
 #pat_memberentrygen #memberentry_account_flags { display:none; }
+
+---
 
 Salasana vanhenee -kenttä näkyy vain superlibrarian-oikeuksilla, joten sen piilottaminen ei ole normikäyttäjien kannalta tarpeen.
 
