@@ -74,3 +74,7 @@ Liitännäiset kopioidaan nexteiltä automaattisesti tuotantoihin. Kopioinnissa 
 ### Tarkista IntranetUserJS: Validate mobile numbers and uncheck messaging preferences -liitännäisen määritys
 
 Tarkista _IntranetUserJS: Validate mobile numbers and uncheck messaging preferences_ -liitännäisen määrityksestä, että puhelinnumeron tarkistukseen käytettävä regex on oikein.
+
+### Raporttien linkit muuttuneet
+
+Raporttien osoite on muuttunut, joten jos olette lisänneet suoria linkkejä ajettaviin raportteihin, niin ne pitää korjata. Myös käyttäjiä kannattaa hoksauttaa päivittämään mahdolliset kirjanmerkit selaimistaan.
