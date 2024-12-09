@@ -29,46 +29,52 @@ Pvm | Huomautus
 
 ### Suositeltavat
 
+x
 ```
 /* Säädä Viesti asiakkaalle -viestin väriä */
 #messages.circmessage span { color:#009900; font-weight: bold;}
 #messages.circmessage span.circ-hlt { color:#cc0000; }
 ```
 
+x
 ```
 /* Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio */ 
 #patron-alternative-contact,
 #patron-alternative-contact + div { display:none; }
 ```
 
-
+x
 ```
 /* Piilota asiakkaan tiedot -sivulta Alternate address/ Vaihtoehtoinen osoite -osio */
 #patron-alternate-address,
 #patron-alternate-address + div { display:none; }
 ```
 
+x
 ```
 /* Piilota asiakkaan muokkauksessa Yhteystiedot-boksista Näkyy kuljetuskuitissa -vihjeet näkyvistä */ 
 fieldset#memberentry_contact.rows div.hint { display: none; }
 ```
 
+x
 ```
 /* Piilota asiakkaan tiedot -näytöltä osioiden muokkaa-napit. Jatkossa muokkaus onnistuu vain yläreunan Muokkaa-napista */
 body#pat_moremember a[href*="&step="] { display: none; }
 ```
 
+x
 ```
 /* Piilota Ei asiakas -takaaja -kohta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
 ```
 
+x
 ```
 /* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
 body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
 ```
 
-
+x
 ```
 /*Käyttäjänimi-kentän piilotus salasananvaihto-sivulla*/
 /* /cgi-bin/koha/members/member-password.pl?member=?????? */
@@ -77,6 +83,7 @@ form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
 }
 ```
 
+x
 Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126). Jos on käytössä sitten muita sarakkeita (esim. suomi.fi), niin muuta sulkeissa olevaa lukua sen mukaan. Yo. piilottaa 5. sarakkeen.
 ```
 /* Piilota Kooste-sarake Kohan viestiasetustaulusta Tiedot-sivulla ja asiakkaan muokkauksessa. */
@@ -88,6 +95,7 @@ div#patron-messaging-prefs td:nth-child(5) {
 }
 ```
 
+x
 ```
 /* Asiakkaan tiedot -sivulla lainat-taulu */
 /* Piilota Poista myöhästymismaksut palautettaessa -täppä */
@@ -108,18 +116,21 @@ body#circ_circulation.circ a[href*="&step="] { display: none; }
 
 ### Vapaaehtoiset
 
+x
 ```
 /* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
 body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
 body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
 ```
 
+x
 ```
 /* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
 #patron-privacyguarantor + li { display: none; }
 #patron-privacyguarantor { display: none; }
 ```
 
+x
 Muuttunut (täydennetty) versioon 24.05
 ```
 /* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
@@ -130,12 +141,14 @@ body#pat_notices.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: non
 body#pat_statistics.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
 ```
 
+x
 ```
 /* Piilota Tarkasta edelliset lainat -kohta Kirjastonhallinta-osiosta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
 body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 ```
 
+x
 ```
 /* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */
 body#pat_moremember.pat li#patron-checkprev { display: none; }
@@ -147,28 +160,32 @@ Salasana vanhenee -kenttä näkyy asiakkaan muokkauksessa vain superlibrarian-oi
 body#pat_memberentrygen.pat #memberentry_userid.rows { display:none; }
 ```
 
+x
 ```
 /* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
 body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
 ```
 
+x
 ```
 /* Noutomuistutuksen piilotus asiakkaan muokkauksesta */
 body#pat_memberentrygen #memberentry_messaging_prefs table tbody tr:last-child { display:none; }
 ```
 
-
+x
 ```
 /* Noutomuistutuksen piilotus tiedot-sivulta */
 body#pat_moremember #patron-messaging-prefs table tbody tr:last-child { display:none; }
 ```
 
+x
 ```
 /* Piilota asiakkaan ikä tiedot-näytöllä */
 body#pat_moremember.pat span.age_years { display: none; }
 ```
 
+x
 ```
 /* Asiakkaan viestiasetukset, ennakkoilmoituksen viive-vaihtoehdoista arvot 0 ja 8-30 piiloon */
 body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value='9'], [value='10'],
@@ -176,11 +193,13 @@ body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value
  [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
 ```
 
+x
 ```
 /* Piilota asiakastietojen Muita toimintoja -valikosta Päivitä lapsi aikuiseksi */ 
 body#pat_moremember.pat a#updatechild { display: none; }
 ```
 
+x
 ```
 /* Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista */
 div#add_message_form #message_type option[value='B'] { display:none; }
@@ -192,37 +211,44 @@ Uusi versioon 24.05
 div#add_message_form #message_type option[value='E'] { display:none; }
 ```
 
+x
 ```
 /* Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa */
 body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 ```
 
+x
 ```
 /* Varaustunnisteen ja sotuavaimen kenttien korkeus yhdeksi riviksi. Tarkista, että attribuuttien arvot vastaavat oman kimpan arvoja. */
 #patron_attr_3 { height: 2em; }
 #patron_attr_2 { height: 2em; }
 ```
 
+x
 ```
 /* Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta. Voi olla tarpeen, jos kaikki määreet on siirretty toiseen kohtaan lomakkeella. Huomioi, että jotkin määreet saatetaan näyttää vain tietyillä asiakastyypeillä, jolloin piilotusta ei voi tehdä. */
 body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
 ```
 
+x
 ```
 /* Piilota Perheen lainat -välilehti */
 #relatives-issues-tab { display: none; }
 ```
 
+x
 ```
 /* Piilota Taattavien maksut -välilehti asiakkaan Tiedot-välilehdellä. */
 #guarantees_finesandcharges-tab { display: none; }
 ```
 
+x
 ```
 /* Piilota taattavien maksut Tiedot-sivun Taattavat-osiosta */
 #pat_moremember li.guarantees-fines { display: none; }
 ```
 
+x
 Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kaikille asiakkaille reklamaatiot-välilehdehti. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
 ```
 /* Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta*/
@@ -249,6 +275,7 @@ body#pat_moremember.pat li#patron-flags-lostcard { display:none; }
 
 ### Suositeltavat
 
+x
 ```
 /* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
 li.manualcredit { display: none; }
@@ -300,6 +327,7 @@ body#pat_paycollect ul.nav-pills { display: none;}
 
 ### Suositeltavat
 
+x
 Suositeltava, parantaa suorituskykyä. (Voi myös testata [LoadCheckoutsTableDelay-järjestelmäasetusta](https://github.com/KohaSuomi/Koha-23x/wiki/Uutta-23.x%E2%80%90versiossa#n%C3%A4yt%C3%A4-aina-lainat-reaaliaikaisesti--valintaan-mahdollisuus-lis%C3%A4t%C3%A4-viive))
 ```
 /* Piilota Näytä aina lainat reaaliaikaisesti / Always show checkouts immediately -täppä. Piilottaa sekä lainaus- että tiedot-näytöltä. */
@@ -309,6 +337,7 @@ body#pat_moremember.pat input#issues-table-load-immediately { display: none; }
 body#pat_moremember.pat label[for="issues-table-load-immediately"] { display: none; }
 ```
 
+x
 ```
 /* Piilota Uusinta-nappi Lainaus ja palautus -näkymässä */
 body#circ_circulation-home a[href="/cgi-bin/koha/circ/renew.pl"] {
@@ -316,7 +345,7 @@ display: none;
 }
 ```
 
-
+x
 ```
 /* Piilota Palautukset-sivulla palautusasetukset - varmista, ettei piilota muita vastaavia asetussäätöjä. */
 body#circ_returns.circ i.fa-solid.fa-sliders { display: none; }
@@ -325,6 +354,7 @@ body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
 body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none; }
 ```
 
+x
 ```
 /* Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen HoldsAutoFill ei ole päällä. */
 body#circ_returns.circ.modal-open ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
@@ -335,6 +365,7 @@ body#circ_returns.circ.modal-open a#boremail { display: none; } /* Varaus palaut
 body#circ_returns.circ div.modal-content li.notification_method { display: inline-block !important; } /* Palautetaan näkyville Ilmoitus asiakkaalle, jos kaksi ensimmäistä piilotusta piilottavat sen puhelinnumeron ja/tai sähköpostin puuttumisen takia */
 ```
 
+x
 ```
 /* Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä on automaattinen varauksen kiinni jääminen HoldsAutoFill */ 
 body#circ_returns.circ div.dialog.message.hold-auto-filled ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
@@ -354,11 +385,13 @@ body#circ_returns.circ.modal-open button.btn.btn-default.deny { display: initial
 body#circ_returns.circ.modal-open button.btn.btn-default.submit.openWin { display: initial; }
 ```
 
+x
 Jos käytössä on nidepaketit, kannattaa edelliseen rimpsuun lisätä vielä loppuun tämä, jotta nidepaketin palautuksessa näkyvät Vahvista palautus ja Merkkaa puuttuvat niteet kadonneiksi -napit.
 ```
 body#circ_returns.circ.modal-open div#bundle-needsconfirmation-modal.modal.fade.audio-alert-action.block.in button.btn.btn-default { display: initial; } /* Tuo näkyville nidepaketin palautuksessa Vahvista palautus ja merkkaa puuttuvat niteet kadonneiksi -nappi. Se piilottuu ensimmäisen rimpsun vuoksi */
 ```
 
+x
 Jos niteen kuljetuksen vahvistuspopparista puuttuu yllä olevien rimpsujen vuoksi OK- ja Tulosta kuitti -napit, saa ne näkyville tällä:
 ```
 body#circ_returns.circ.modal-open div#item-transfer-modal.modal.fade.audio-alert-action.noblock.in button.btn.btn-default { display: initial; } /* Tuo näkyville Ok- ja Tulosta kuitti -napit kun nide pitää kuljettaa palautuksessa. Se piilottuu ensimmäisen rimpsun vuoksi */
@@ -366,17 +399,20 @@ body#circ_returns.circ.modal-open div#item-transfer-modal.modal.fade.audio-alert
 
 ### Vapaaehtoiset
 
-Tämä tulostaa nykyään oikean asiaakkaan tiedoilla ja oikealla viimeisellä noutopäivällä olevan infokuitin. Eli sen asiakkaan, jolle varaus on noudettavissa.
+x
+Tämä tulostaa nykyään oikean asiakkaan tiedoilla ja oikealla viimeisellä noutopäivällä olevan infokuitin. Eli sen asiakkaan, jolle varaus on noudettavissa.
 ```
 /* Piilota Älä lainaa ja tulosta kuitti -nappula, jos yritetään lainata noudettava varaus toiselle asiakkaalle kuin varaajalle */
 body#circ_circulation.circ button.print { display: none; }
 ```
 
+x
 ```
 /* Säädä Laskutettu-merkintä palautuksessa huomautuksessa isommaksi */
 p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
 ```
 
+x
 Jos Palauta-sarake on piilossa, kannattaa myös Palauta valitut niteet -nappula piilottaa
 ```
 /* Piilota Palauta valitut niteet -nappula asiakkaan lainat -taulussa */
@@ -384,6 +420,7 @@ body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none
 body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
 ```
 
+x
 ```
 /* Piilota Myöhässä -raportti Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/overdue.pl"] {
@@ -391,6 +428,7 @@ display: none;
 }
 ```
 
+x
 ```
 /* Piilota Myöhässä ja maksuja -raportti Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/branchoverdues.pl"] {
@@ -398,12 +436,14 @@ display: none;
 }
 ```
 
+x
 Otsikko kannattaa piilottaa, jos asetukseen laittaa yllä olevat raporttien piilotukset.
 ```
 /* Piilota Overdues/Myöhässä-otsikko Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { display: none; }
 ```
 
+x
 ```
 /* Piilota Myöhässä-osio Lainaus ja palautus -sivuvalikosta, jos se on käytössä */
 body.circ div#navmenulist h5:nth-of-type(4),
@@ -411,13 +451,8 @@ body.circ div#navmenulist a[href="/cgi-bin/koha/circ/overdue.pl"],
 body.circ div#navmenulist a[href="/cgi-bin/koha/circ/branchoverdues.pl"] { display: none; }
 ```
 
-```
-/* Piilota Myöhässä-osio Lainaus ja palautus -sivuvalikosta */
-body.circ div#navmenulist h5:nth-of-type(4),
-body.circ div#navmenulist a[href="/cgi-bin/koha/circ/overdue.pl"],
-body.circ div#navmenulist a[href="/cgi-bin/koha/circ/branchoverdues.pl"] { display: none; }
-```
 
+x
 ```
 /* Piilota Varausjono-linkki Lainaus ja palautus -sivulla */
 a.circ-button[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] { display: none;}
@@ -426,6 +461,7 @@ a.circ-button[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] { display: none;}
 div#navmenulist a[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] {display: none;}
 ```
 
+x
 ```
 /* Uusinta-linkin piilotus Lainaus ja palautus -osion vasemman reunan valikosta */
 div#navmenulist a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
@@ -447,6 +483,7 @@ Uusi versioon 24.05
 
 ### Suositeltavat
 
+x
 ```
 /* Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi ja harvemmaksi */
 #pcard_members_search div.browse a,
@@ -456,6 +493,7 @@ body#pat_member.pat div.browse a {
 }
 ```
 
+x
 ```
 /* Säädä Selaa sukunimen mukaan -kohdan kirjaimien taustaväri toiseksi, kun hiiri viedään kirjaimen kohdalle */
 #pcard_members_search .browse a:hover,
@@ -464,12 +502,13 @@ body#pat_member.pat div.browse a {
 }
 ```
 
-
+x
 ```
 /* Piilota asiakashaun määrävalikosta "Kaikki"-vaihtoehto*/
 #memberresultst_length select option:last-child { display: none; }
 ```
 
+x
 ```
 /* Piilota Asiakkaan pikalisäys -nappi */
 body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
@@ -477,6 +516,7 @@ body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
 
 ### Vapaaehtoiset
 
+x
 Muuttunut versioon 24.05
 ```
 /* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
@@ -484,6 +524,7 @@ body#pat_member.pat .searchfieldstype option[value='full_address'] { display:non
 body#pat_member.pat .searchfieldstype_filter option[value='full_address'] { display:none; }
 ```
 
+x
 Muuttunut versioon 24.05
 ```
 /* Piilota asiakashausta valikosta Lajittelu-vaihtoehdot */
@@ -665,6 +706,7 @@ body#circ_request.catalog div#requestspecific_filter:after {
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 ```
 
+x
 ```
 /* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti */
 body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
@@ -697,6 +739,7 @@ Levennetään kaikkia otsikkokenttiä, jotta kenttien nimet mahtuvat paremmin ni
 fieldset.rows label { width: 15rem; }
 ```
 
+x
 Tai vaihtoehtoisesti levennetään otsikkokenttiä vain asiakkaan muokkauksessa:
 ```
 /* Levennä otsikkokenttiä asiakkaan muokkauksessa */
@@ -789,6 +832,7 @@ a#renew_search-tab { display: none; }
 
 ## Ei enää tarpeen
 
+x
 Tämä siirretty osaksi Sotu-siilon liitännäistä.
 
 /* Kirjoitussuojaa sotu-avain kenttä asiakkaan muokkauksessa. Vaihda patron_attr-kohtaan sopiva numero kimpan mukaan. */
@@ -802,13 +846,14 @@ body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556
 
 ---
 
+x
 Ei tarpeen enää, piilota Tarkista osoite -valinta BorrowerUnwantedFields-asetuksella, koska siitä ei saa tulla lainauskieltoa.
 
 /* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
 #pat_memberentrygen #memberentry_account_flags { display:none; }
 
 ---
-
+x
 Salasana vanhenee -kenttä näkyy vain superlibrarian-oikeuksilla, joten sen piilottaminen ei ole normikäyttäjien kannalta tarpeen.
 
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
