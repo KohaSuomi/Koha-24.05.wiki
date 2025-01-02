@@ -283,6 +283,7 @@ body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
   display: none;}
 ```
 
+x
 Muuttunut versioon 24.05
 ```
 /* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
@@ -294,6 +295,7 @@ body#pat_borraccount button.void-action { display: none; }
 
 ### Vapaaehtoiset
 
+x
 Maksutyyppien näkyvyyttä voi muokata myös Ylläpidossa Maksutyypit-osiossa. Jos maksutyypiltä ottaa pois rastin Voidaan lisätä maksu käsin? -kohdasta, niin se katoaa Lisää maksu -välilehdeltä.
 ```
 /* Piilota maksutyyppejä asiakkaan lisää maksu -toiminnosta. Muuta tarpeen mukaan muiksi maksutyypeiksi. */
@@ -301,16 +303,19 @@ body#pat_maninvoice.pat option[value='NEW_CARD'] { display:none; }
 body#pat_maninvoice.pat option[value='LOST'] { display:none; }
 ```
 
+x
 ```
 /* Maksun tietojen tulostus-napin piilotus Tapahtumat-välilehdeltä */
 body#pat_borraccount a.btn.btn-default.btn-xs.invoice-print-action { display: none; }
 ```
 
+x
 ```
 /* Maksutapahtuman tai maksun poiston kuitin tulostuksen piilotus Tapahtumat-välilehdeltä */
 body#pat_borraccount a.btn.btn-default.btn-xs.receipt-print-action { display: none; }
 ```
 
+x
 Muuttunut versioon 24.05
 ```
 /* Maksa-napin piilotus Tapahtumat-välilehdeltä */
@@ -540,13 +545,14 @@ div#header_search div#patron_search_panel div.form-extra-content select#searchfi
 
 ### Suositeltavat
 
+x
 ```
 /* Rivien otsikot boldilla perustiedot-näytöllä. Selkeyttää näkymää. */
 .results_summary .label { color: #333; font-weight: bold }
 body#catalog_detail.catalog h5.author { font-weight: bold }
 ```
 
-
+x
 Liittyy tikettiin [#1395](https://github.com/KohaSuomi/Koha/issues/1395)
 ```
 /* Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet/otsikot */
@@ -556,27 +562,32 @@ Liittyy tikettiin [#1395](https://github.com/KohaSuomi/Koha/issues/1395)
 
 ### Vapaaehtoiset
 
+x
 ```
 /* Piilota perustiedot-näytöltä kentät 336-338 */
 body#catalog_detail #content_type.results_summary { display: none; }
 ```
 
+x
 ```
 /* Piilota perustiedot-näytöltä Osakohteet ja Näytä osakohteet -kohta kuvailutietojen osiosta. */
 body#catalog_detail span.results_summary.analytics.analytic_monograph { display: none; }
 body#catalog_detail span.results_summary.analytics.analytic_undefined { display: none; }
 ```
 
+x
 ```
 /* Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä */
 span.results_summary.actionnote { display: none; }
 ```
 
+x
 ```
 /* Tarkan haun Lisärajaukset-laatikon piilotus. Jos tämän laittaa päälle, menettää valikoihin lisätyt hakuehdot */
 #catalog_advsearch #subtype { display:none; }
 ```
 
+x
 Muuttunut versioon 24.05
 ```
 /* Piilota inventaarionumero-sarake nidehaun tuloksissa */
@@ -584,30 +595,33 @@ body#catalog_itemsearch.catalog td:nth-child(14) { display: none; }
 body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 ```
 
+x
 ```
 /* Poista kansikuvasarakkeen tekstit hakutuloslistalta */
 body#catalog_results.catalog div.no-image {display: none;}
 body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
 ```
 
+x
 ```
 /* Piilota Nidetyyppi-sarake korissa */
 #cart_basket th:nth-child(3),
 #cart_basket td:nth-child(3) { display: none; }
 ```
-
+x
 Tämä piilottaa Niteet-sivulta koko Piilota Sija jonossa -kohdan eli piiloon menee Jätä pois paikallistan varausten jonosta ja Ennakkovarattavissa -kohdat. Alla vaihtoehto.
 ```
 /* Piilota Sija jonossa -kohta Niteet-sivulla */
 body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) { display: none; }
 ```
-
+x
 Tai jos haluaa piilottaa vain Ennakkovarattavissa-kohdan, niin voi käyttää tätä:
 ```
 /* Piilota Ennakkovarattavissa -kohta Niteet-sivulla */
 body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) li:nth-child(2) { display: none; }
 ```
 
+x
 ```
 /* Säädä perustiedot-näytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
 body#catalog_detail.catalog div#custom-coverimg.cover-image { height: 380px; width: 300px; }
@@ -615,11 +629,13 @@ body#catalog_detail.catalog div#biblio-cover-slider.cover-slider.cover-slides { 
 body#catalog_detail.catalog img#custom-img { height: 90%; max-width: 180% }
 ```
 
+x
 ```
 /* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
 body#catalog_results.catalog img { max-width: 200px; }
 ```
 
+x
 ```
 /* Isoiksi kirjaimiksi MARC21-kenttien otsikot */
 body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfield  {
@@ -655,6 +671,7 @@ body#catalog_detail.catalog td.status { min-width: 250px;}
 
 ### Suositeltavat
 
+x
 ```
 /* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
 body#circ_request.catalog label[for="always_show_holds"] { display:none; }
@@ -663,11 +680,13 @@ body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
 
 ```
 
+x
 ```
 /* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
 body#circ_request.catalog div.browse { display: none; }
 ```
 
+x
 ```
 /* Säädetään sitä, kuinka leveä näytön pitää olla, että taulukoista piilotetaan siirtyminen sivulta toiselle sivunumeroiden perusteella esim. varaustenteko-sivulla. Eli piilotetaan numerolinkit. */
 @media only screen and (min-width: 1000px) {
@@ -684,6 +703,7 @@ body#circ_request.catalog div.browse { display: none; }
 }
 ```
 
+x
 ```
 /* Piilota valintaruudut (1. sarake) monivarauksessa (request.pl). Tällä estetään rastien ottaminen pois, jolloin varaaminen ei onnistu. */
 #requesttitles th:first-child,
@@ -692,6 +712,7 @@ body#circ_request.catalog div.browse { display: none; }
 
 ### Vapaaehtoiset
 
+x
 Ei enää niin tärkeä, koska varauksenteko sivu on muuttunut erilaiseksi ja noutokirjastoa ei enää voi valita sivun yläreunasta. Ei tästä toki haittaakaan ole.
 ```
 /* Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus. */
@@ -701,6 +722,7 @@ body#circ_request.catalog div#requestspecific_filter:after {
 }
 ```
 
+x
 ```
 /* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
@@ -722,6 +744,7 @@ body#circ_waitingreserves.circ a#holdscancelled-tab { display: none; }
 
 ### Suositellut
 
+x
 ```
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
 tr:hover td { background-color:#f8fcf6 !important; }
@@ -733,6 +756,7 @@ body#tools_tools-home.tools div.col-sm-6 li:nth-child(1) { display: none; }
 body#tools_tools-home.tools div.col-sm-6 li:nth-child(2) { display: none; }
 ```
 
+x
 Levennetään kaikkia otsikkokenttiä, jotta kenttien nimet mahtuvat paremmin niille käytettävissä olevaan tilaan.
 ```
 /* Levennä otsikkokenttiä */
@@ -762,11 +786,13 @@ Huom! Tähän on tulossa yhteisössä uudemmassa versiossa korjaus, joten täst�
 
 ### Vapaaehtoiset
 
+x
 ```
 /* OpenDocumentin piilotus raporteista */
 body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: none;}
 ```
 
+x
 ```
 /* Kimpan logo näkyviin yläreunaan */
 /* Logon lisääminen base64-muodossa vasempaan reunaan yläpalkkiin ja Koha-logon piilotus. Logon saa muutettua base64-muotoon verkosta löytyvillä työkaluilla, hae hakukoneella image to base64 ja valitse jokin työkalu ja muunna kimpan logokuva sillä koodiksi. Kopioi koodi ja vaihda se tässä olevan koodin tilalle. */
@@ -785,6 +811,7 @@ body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: no
 }
 ```
 
+x
 Jos logo ei mahdu nätisti yläpalkkiin, voi palkkia leventää tällä. Huomioitava, että samalla levenee myös alapalkki.
 ```
 /* Musta yläpalkki leveämmäksi */
@@ -806,7 +833,7 @@ background-repeat: no-repeat;
 }
 ```
 
-
+x
 Tämä toimii vanhemmilla Firefox-versiolla kuin 121. Käytä tätä, jos et ole varma, että kaikilla käyttäjillä on uudempi versio.
 ```
 /* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Palauta niteet' */
@@ -822,7 +849,7 @@ Tämä toimii vain Firefox-versiosta 121 alkaen.
 body#tools_batchMod-edit fieldset:has(select#exclude_from_local_holds_priority),
 body#tools_batchMod-edit fieldset:has(select#mark_items_returned) { display: none; }
 ```
-
+x
 Muuttunut versioon 24.05
 ```
 /* Piilota Uusi/Renew-vaihtoehto yläpalkista */
