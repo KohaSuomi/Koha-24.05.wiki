@@ -155,6 +155,8 @@ x
 body#pat_moremember.pat li#patron-checkprev { display: none; }
 ```
 
+x
+
 Salasana vanhenee -kenttä näkyy asiakkaan muokkauksessa vain superlibrarian-oikeuksilla, joten sen piilottaminen ei ole normikäyttäjien kannalta tarpeen. Kenttä noudattaa triggerillä asiakkaan vanhenemispäivää, joten kentän sisällön muuttaminen on turhaa sen palautuessa aina tallennettaessa vastaamaan tilin vanhenemispäivää. Kentän näkymisestä ei kuitenkaan ole haittaa, joten sen voi halutessaan piilottaa.
 ```
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
