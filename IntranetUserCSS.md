@@ -649,6 +649,8 @@ body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfi
         text-transform: uppercase; }
 ```
 
+x
+
 ```
 /* Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle. */ 
 body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Vuosilukuja ei voi katkaista, jos käyttää <>-operaattoreita"; color:red; }
@@ -759,6 +761,7 @@ x
 tr:hover td { background-color:#f8fcf6 !important; }
 ```
 
+x
 ```
 /* Piilota Työkalut-sivulta linkit JS-liitännäisiin Työkaluliitännäiset-osiosta. Rimpsut piilottavat tietyn rivin, joten kun liitännäisiä tulee lisää, kopioi yksi riveistä ja muuta nth-child(1)-kohtaan sopiva rivinumemero. JS-liitännäiset pitäisi tulla peräkkäin, mutta testaamalla löytyy oikea numero. */
 body#tools_tools-home.tools div.col-sm-6 li:nth-child(1) { display: none; }
@@ -779,12 +782,14 @@ Tai vaihtoehtoisesti levennetään otsikkokenttiä vain asiakkaan muokkauksessa:
 body#pat_memberentrygen fieldset.rows label { width: 13rem; }
 ```
 
+x
 Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esikatsele SQL -vaihtoehto, koska modaalissa olevat napit eivät kaikki noudata käyttäjäoikeuksia. Liittyy [tikettiin #1346](https://github.com/KohaSuomi/Koha/issues/1346).
 ```
 /* Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa */
 body#rep_guided_reports_start.rep a.preview_sql { display: none; }
 ```
 
+x
 Huom! Tähän on tulossa yhteisössä uudemmassa versiossa korjaus, joten tästä voitaneen luopua seuraavassa versionpäivityksessä (ei tässä 24.05:een päivityksessä siis)
 ```
 /* Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi */
@@ -829,6 +834,7 @@ height: 50px;
 }
 ```
 
+x
 
 Kimpan logo kirjautumissivulle base64-muodossa. Muista tehdä koodi oman kimpan logosta ja vaihtaa se rimpsuun, tässä esimerkissä on Vaaran logo.
 ```
@@ -875,7 +881,7 @@ Tämä siirretty osaksi Sotu-siilon liitännäistä.
 body#pat_memberentrygen.pat textarea#patron_attr_3 { pointer-events: none; }
 
 ---
-
+x
 /* Säädä Lisää viesti -popupissa valikon leveys kapeammaksi lainaus- ja tiedot-näytöillä */
 body#pat_moremember.pat.modal-open select#select_patron_messages { width: 556px; }
 body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556px; }
