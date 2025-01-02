@@ -108,6 +108,7 @@ x
 #circ_circulation #issues-table input#exemptfine { display:none; }
 ```
 
+x
 Uusi versioon 24.05. Liittyy [tikettiin #128](https://github.com/KohaSuomi/Koha-24.05/issues/128).
 ```
 /* Piilota asiakkaan Lainaus-sivulla Muokkaa-nappi Kortti kadonnut -ilmoituksen perästä, koska tietoja ei voi sitä kautta tallentaa sotu-avaimen tarkistuksen vuoksi */
@@ -204,7 +205,7 @@ x
 /* Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista */
 div#add_message_form #message_type option[value='B'] { display:none; }
 ```
-
+x
 Uusi versioon 24.05
 ```
 /* Piilota Sähköposti-vaihtoehto Viestin lisäys-popupista */
@@ -255,6 +256,7 @@ Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kai
 a#return-claims-tab { display:none; }
 ```
 
+x
 Uusi versioon 24.05. Liittyy [tikettiin #1330](https://github.com/KohaSuomi/Koha/issues/1330).
 ```
 /* Piilota Lajittelu 1/2 -laatikot Takaajan haku -modaalissa. */
@@ -262,6 +264,7 @@ body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(4),
 body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(5) { display: none; }
 ```
 
+x
 Uusi versioon 24.05. Liittyy [tikettiin #138](https://github.com/KohaSuomi/Koha-24.05/issues/138).
 
 ```
@@ -322,6 +325,7 @@ Muuttunut versioon 24.05
 body#pat_borraccount button.btn.btn-default.btn-xs.pay-action { display: none; }
 ```
 
+x
 Uusi versioon 24.05
 ```
 /* Piilota Poista-välilehden linkki Maksu-sivulta kun maksetaan valittuja maksuja. */
@@ -472,12 +476,13 @@ x
 div#navmenulist a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 ```
 
-
+x
 ```
 /* Asiakaslistat välilehden piilotus Lainaus- ja Tiedot-välilehdillä. */
 a#pat_lists-tab { display:none; }
 ```
 
+x
 Uusi versioon 24.05
 ```
 /* Piilota Bookings/Ennakkovaraukset -välilehti lainauksessa/tiedot-sivulla */
@@ -647,12 +652,13 @@ body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfi
 body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Vuosilukuja ei voi katkaista, jos käyttää <>-operaattoreita"; color:red; }
 ```
 
+x
 Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
 ```
 /* Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi. Valikot tulevat näkyville, kun klikkaa Näytä rajaukset -linkkiä */
 body#catalog_detail.catalog select.dt-select-filter { max-width: 200px; }
 ```
-
+x
 Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139) ja voi laittaa yllä olevan alasvetovalikoiden säädön lisäksi, jos haluaa säätää Kokoelmat-taulukon nidetyyppi-saraketta kapeammaksi kuin muita sarakkeita.
 ```
 /* Säädä Nidetyyppi-sarakkeen maksimileveys lisäksi kapeammaksi kuin muilla sarakkeilla "Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi" -rimpsussa. */
