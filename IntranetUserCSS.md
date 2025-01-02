@@ -666,7 +666,7 @@ body#catalog_detail.catalog th#holdings_itype { max-width: 100px; }
 body#catalog_detail.catalog th#holdings_itype select.dt-select-filter { max-width: 100px; }
 ```
 
-
+x
 Uusi versioon 24.05. Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
 ```
 /* Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys, jotta taulukko ei veny kovin pitkäksi. */
@@ -740,6 +740,7 @@ x
 body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
 ```
 
+x
 Uusi versioon 24.05
 ```
 /* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön */
